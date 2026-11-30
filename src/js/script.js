@@ -535,14 +535,17 @@ window.addEventListener('DOMContentLoaded', () => {
   });
 
   /**
-   * Lead tracking. Pushes phone taps and contact form sends to the GTM data
-   * layer as phone_call_click and generate_lead events. In GTM, a GA4 Event tag
-   * on each custom event sends them to Analytics, where they count as leads in
-   * Box Score.
+   * Lead tracking. Sends phone taps and contact form sends to Google Analytics
+   * as phone_call_click and generate_lead events, where they count as leads in
+   * Box Score. The container loaded in the page head is a Google tag, which
+   * takes gtag commands (an arguments object on the data layer). A plain
+   * { event: name } push is ignored by it, so nothing reached Analytics.
    */
   const trackLead = (name, params = {}) => {
     window.dataLayer = window.dataLayer || [];
-    window.dataLayer.push({ event: name, ...params });
+    (function gtag() {
+      window.dataLayer.push(arguments);
+    })('event', name, params);
   };
 
   document.addEventListener('click', (event) => {
