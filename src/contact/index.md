@@ -99,11 +99,11 @@ description: "Get a free site audit from Line Drive Digital."
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Ongoing SEO" />
-                <span class="button button--light button--small">Ongoing SEO</span>
+                <span class="button button--light button--small">SEO</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Website management" />
-                <span class="button button--light button--small">Website management</span>
+                <span class="button button--light button--small">Website</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="One-time website build" />
