@@ -82,6 +82,7 @@
           </button>
           <nav class="nav" id="primary-nav" aria-label="Main">
             <a href="/services/" class="nav__link"{% if page.url == '/services/' %} aria-current="page"{% endif %}>Services</a>
+            <a href="/apps/" class="nav__link"{% if page.url == '/apps/' %} aria-current="page"{% endif %}>Apps &amp; AI</a>
             <a href="/work/" class="nav__link"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Work</a>
             <a href="/about/" class="nav__link"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
             <a href="/contact/" class="button button--primary button--small"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Let's talk</a>
@@ -108,10 +109,11 @@
             <div class="footer__column">
               <p class="eyebrow eyebrow--muted footer__heading">Services</p>
               <a href="{{ svc }}#scouting-report" class="footer__link">Free Scouting Report</a>
-              <a href="{{ svc }}#box-score" class="footer__link">Box Score dashboard</a>
               <a href="{{ svc }}#seo" class="footer__link">SEO Growth Starter</a>
-              <a href="{{ svc }}#websites" class="footer__link">Website management</a>
-              <a href="{{ svc }}#apps" class="footer__link">Custom apps &amp; AI</a>
+              <a href="{{ svc }}#box-score" class="footer__link">Box Score</a>
+              <a href="{{ svc }}#ongoing-seo" class="footer__link">Ongoing SEO</a>
+              <a href="{{ svc }}#websites" class="footer__link">Websites</a>
+              <a href="/apps/" class="footer__link">Custom apps &amp; AI</a>
             </div>
             <div class="footer__column">
               <p class="eyebrow eyebrow--muted footer__heading">Company</p>

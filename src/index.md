@@ -20,7 +20,7 @@ description: "SEO-focused websites, website management and custom apps that help
           work so you can turn more of those leads into clients.
         </p>
         <div class="cluster">
-          <a href="/contact/?need=free-audit" class="button button--primary">Get a free site audit</a>
+          <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
           <a href="/work/" class="button button--secondary">See our work</a>
         </div>
       </div>
@@ -168,7 +168,7 @@ description: "SEO-focused websites, website management and custom apps that help
         </svg>
         Call tracking
       </a>
-      <a href="/services/#apps" class="service-grid__item">
+      <a href="/apps/" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
@@ -179,7 +179,7 @@ description: "SEO-focused websites, website management and custom apps that help
         </svg>
         Workflow reviews
       </a>
-      <a href="/services/#apps" class="service-grid__item">
+      <a href="/apps/" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
@@ -190,7 +190,7 @@ description: "SEO-focused websites, website management and custom apps that help
         </svg>
         AI assistants
       </a>
-      <a href="/services/#apps" class="service-grid__item">
+      <a href="/apps/" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
@@ -202,7 +202,7 @@ description: "SEO-focused websites, website management and custom apps that help
         </svg>
         Custom apps
       </a>
-      <a href="/services/#apps" class="service-grid__item">
+      <a href="/apps/" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
@@ -232,7 +232,7 @@ description: "SEO-focused websites, website management and custom apps that help
       <div class="card">
         <p class="eyebrow">SEO &amp; websites</p>
         <h3 class="heading heading--md">Rank in the towns you actually serve.</h3>
-        <a href="/services/#seo" class="link">See SEO &amp; website plans <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/services/#plans" class="link">See SEO &amp; website plans <span class="link__arrow" aria-hidden="true">→</span></a>
         <div class="card__visual">
           <svg class="rank" viewBox="0 0 272 200" aria-hidden="true">
             <path class="rank__grid" d="M0 40H272M0 90H272M0 140H272M0 190H272"></path>
@@ -273,7 +273,7 @@ description: "SEO-focused websites, website management and custom apps that help
       <div class="card">
         <p class="eyebrow">AI for small business</p>
         <h3 class="heading heading--md">Put AI to work on the parts of the job nobody enjoys.</h3>
-        <a href="/services/#apps" class="link">Explore custom apps &amp; AI <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/apps/" class="link">Explore custom apps &amp; AI <span class="link__arrow" aria-hidden="true">→</span></a>
         <div class="card__visual">
           <div class="decor decor--small decor--bottom-left" aria-hidden="true"></div>
           <div class="chat">
@@ -312,7 +312,7 @@ description: "SEO-focused websites, website management and custom apps that help
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
         <p class="lead">
           Box Score is a private dashboard that shows the calls and form leads your site brings in, where they came
-          from, and what to do next to get more. It comes with every website plan and with Ongoing SEO, or on its own
+          from, and what to do next to get more. It comes with every monthly plan (Ongoing SEO and both website options), or on its own
           for $75 a month.
         </p>
         <ul class="checklist">
@@ -379,7 +379,7 @@ description: "SEO-focused websites, website management and custom apps that help
         </ul>
         <div class="cluster">
           <a href="/services/#box-score" class="button button--primary">See Box Score</a>
-          <a href="/contact/?need=free-audit" class="button button--secondary">Get a free site audit</a>
+          <a href="/contact/?need=free-audit" class="button button--secondary">Get a free audit</a>
         </div>
       </div>
       <div class="inbox">
@@ -465,7 +465,7 @@ description: "SEO-focused websites, website management and custom apps that help
           When off-the-shelf software doesn't fit, we build the tool that does — estimators, intake assistants,
           dashboards — connected to what you already use.
         </p>
-        <div><a href="/services/#apps" class="button button--light">See custom builds &amp; pricing</a></div>
+        <div><a href="/apps/" class="button button--light">See custom builds &amp; pricing</a></div>
       </div>
       <div class="estimate">
         <div class="estimate__header">
