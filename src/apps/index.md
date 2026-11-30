@@ -15,7 +15,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
       <div class="intro__aside">
         <p class="lead">
           Start with a $250 workflow review: we find the repetitive work and hand you a written plan. Then we build
-          the quick fix or the custom app that solves it, at a price agreed before any work starts.
+          the quick fix or the custom app that solves it, at a price agreed before any work starts. Every tool we build shows up in your Box Score dashboard, alongside your website and SEO if we handle those too.
         </p>
         <div><a href="/contact/?need=custom-app" class="button button--primary">Describe your idea</a></div>
       </div>

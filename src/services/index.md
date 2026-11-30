@@ -1,8 +1,8 @@
 ---
 layout: layout.html
-seoTitle: "Website & SEO Pricing | Line Drive Digital"
+seoTitle: "Website, SEO & App Pricing | Line Drive Digital"
 title: Services
-description: "Websites we design, build and run for $175/month, with Box Score included. Start with a free audit, add the $500 SEO Growth Starter, or keep your site and pick Box Score or Ongoing SEO."
+description: "Three services for local businesses: a website we build and run ($175/month), SEO (from $250/month), and custom apps and AI tools. Every one includes Box Score, your private dashboard. Start with a free audit."
 ---
 
 <section class="section section--intro">
@@ -10,18 +10,15 @@ description: "Websites we design, build and run for $175/month, with Box Score i
     <div class="intro">
       <div>
         <p class="eyebrow intro__eyebrow">Services</p>
-        <h1 class="heading heading--xl">A website that brings in calls, handled for you<span class="heading__dot">.</span></h1>
+        <h1 class="heading heading--xl">Three ways we bring you more work<span class="heading__dot">.</span></h1>
       </div>
       <div class="intro__aside">
         <p class="lead">
-          For one monthly fee we design, build and run a fast, SEO-first website for your business, then show you every
-          call and form it brings in. It starts with a free audit. Many clients also add our optional SEO Growth Starter first so
-          the new site is built on a full audit.
+          A website we build and run for you. SEO that gets you found. Apps and AI tools that save you time. Pick one
+          or combine them: each comes with Box Score, your private dashboard, so you always see what you're getting.
+          It all starts with a free audit.
         </p>
-        <div class="cluster">
-          <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
-          <a href="#websites" class="button button--secondary">See website pricing</a>
-        </div>
+        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
       </div>
     </div>
   </div>
@@ -29,187 +26,206 @@ description: "Websites we design, build and run for $175/month, with Box Score i
 
 <section id="how-it-works" class="section section--band">
   <div class="container">
-    <div class="section-header">
-      <p class="eyebrow">How it works</p>
-      <h2 class="heading heading--lg section-header__title">From free audit to a site that works for you.</h2>
-    </div>
     <div class="grid grid--3">
-      <div id="scouting-report" class="card">
-        <p class="eyebrow">Step 1 · Free</p>
-        <h3 class="heading heading--md">Scouting Report</h3>
-        <p class="text text--muted">
-          Send us your website and we'll show you where you stand. No website yet? We'll look at how you show up on
-          Google today and who you're up against.
-        </p>
-        <ul class="checklist">
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Your score out of 100</strong>
-              — how well your site works for search and for customers
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Top three issues</strong>
-              — the things costing you the most calls
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Two local competitors</strong>
-              — how you stack up against them
-            </span>
-          </li>
-        </ul>
-        <div class="card__footer">
-          <p class="price"><strong class="price__value">Free</strong> <span class="price__note">· no commitment</span></p>
-          <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
-        </div>
-      </div>
       <div class="card">
-        <p class="eyebrow">Step 2 · Optional</p>
-        <h3 class="heading heading--md">SEO Growth Starter</h3>
+        <p class="eyebrow">Website</p>
+        <h3 class="heading heading--md">We build and run your site</h3>
         <p class="text text--muted">
-          Our full audit and your Google accounts set up properly. Its fix list and competitor research become the plan
-          for your new site, so it's built to rank from day one.
+          A fast, SEO-first website designed, built, hosted and updated for you, for one monthly fee.
         </p>
         <ul class="checklist">
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Scorecard audit</strong>
-              — every page checked, with a prioritized fix list
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Google accounts</strong>
-              — Business Profile, Analytics and Search Console set up with you
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Roadmap</strong>
-              — three local competitors and your top three next steps
-            </span>
-          </li>
-        </ul>
-        <div class="card__footer">
-          <p class="price"><strong class="price__value">$500</strong> <span class="price__note">· one time, optional</span></p>
-          <div><a href="#seo" class="button button--secondary">See what's included</a></div>
-        </div>
-      </div>
-      <div class="card">
-        <p class="eyebrow">Step 3 · Every month</p>
-        <h3 class="heading heading--md">Your website</h3>
-        <p class="text text--muted">
-          We design and build your site, then host, update and look after it. Box Score shows you every lead it brings
-          in, and what to do next.
-        </p>
-        <ul class="checklist">
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Design &amp; build</strong>
-              — fast, mobile-friendly and built to rank in your towns
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Hosting &amp; updates</strong>
-              — security, backups and content changes included
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Box Score</strong>
-              — every call and form lead counted, refreshed daily
-            </span>
-          </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Design &amp; build</strong>
+                — built to rank in the towns you serve
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Hosting &amp; updates</strong>
+                — security, backups and content changes included
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Box Score included</strong>
+                — every call and form lead counted
+              </span>
+            </li>
         </ul>
         <div class="card__footer">
           <p class="price"><strong class="price__value">$175</strong> <span class="price__note">/ month</span></p>
-          <div><a href="#websites" class="button button--primary">See website plans</a></div>
+          <div><a href="#websites" class="button button--primary">See Website</a></div>
         </div>
+      </div>
+      <div class="card">
+        <p class="eyebrow">SEO</p>
+        <h3 class="heading heading--md">We get you found on Google</h3>
+        <p class="text text--muted">
+          Every month we do the work that moves you up: new pages, Business Profile upkeep and the top fixes.
+        </p>
+        <ul class="checklist">
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">The top fixes, done</strong>
+                — the highest-impact items, every month
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Service &amp; town pages</strong>
+                — for the jobs you want, where you want them
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Box Score included</strong>
+                — see what the work brought in
+              </span>
+            </li>
+        </ul>
+        <div class="card__footer">
+          <p class="price"><strong class="price__value">From $250</strong> <span class="price__note">/ month</span></p>
+          <div><a href="#ongoing-seo" class="button button--primary">See SEO</a></div>
+        </div>
+      </div>
+      <div class="card">
+        <p class="eyebrow">Apps &amp; AI</p>
+        <h3 class="heading heading--md">We build the tool that saves you time</h3>
+        <p class="text text--muted">
+          Estimates, intake, follow-ups and dashboards built around how you already work.
+        </p>
+        <ul class="checklist">
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Workflow review first</strong>
+                — a written plan, credited toward your build
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Fixed prices</strong>
+                — agreed before any work starts
+              </span>
+            </li>
+            <li class="checklist__item">
+              <svg
+                class="checklist__icon icon icon--bold"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+              </svg>
+              <span>
+                <strong class="checklist__term">Box Score included</strong>
+                — your tools in one place
+              </span>
+            </li>
+        </ul>
+        <div class="card__footer">
+          <p class="price"><strong class="price__value">From $250</strong> <span class="price__note">· review, then per project</span></p>
+          <div><a href="/apps/" class="button button--primary">See Apps &amp; AI</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="scouting-report" class="section section--band">
+  <div class="container">
+    <div class="grid grid--2">
+      <div class="plan">
+        <p class="eyebrow eyebrow--muted">Start here · Free</p>
+        <h3 class="heading heading--md">Free audit</h3>
+        <p class="plan__text">
+          Send us your website and we'll run a Scouting Report: your score out of 100, the top three issues costing
+          you calls, and how you stack up against two local competitors. No website yet? We'll show you who you're up
+          against on Google.
+        </p>
+        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
+      </div>
+      <div class="plan">
+        <p class="eyebrow eyebrow--muted">Included with every service</p>
+        <h3 class="heading heading--md">Box Score</h3>
+        <p class="plan__text">
+          Your private dashboard, refreshed daily: the leads your site brings in, your rankings, a fresh Scorecard
+          audit each month, the tools we've built you, and a ranked list of what to do next.
+        </p>
+        <div><a href="#box-score" class="button button--secondary">Want only the dashboard? $75/month</a></div>
       </div>
     </div>
   </div>
@@ -220,7 +236,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
     <div class="feature feature--top">
       <div class="decor decor--large decor--top-right" aria-hidden="true"></div>
       <div class="feature__content">
-        <p class="eyebrow">Full-Service Website Management</p>
+        <p class="eyebrow">Website</p>
         <h2 class="heading heading--lg">One monthly fee. Everything handled.</h2>
         <p class="lead">
           We design, build and run a fast, SEO-first website for your business, then track every call and form so you
@@ -342,10 +358,156 @@ description: "Websites we design, build and run for $175/month, with Box Score i
         <div class="plan">
           <p class="eyebrow eyebrow--muted">Want more calls, faster?</p>
           <p class="plan__text">
-            Add <a href="#ongoing-seo" class="link">Ongoing SEO</a> and we'll keep working your list every month: new
+            Add <a href="#ongoing-seo" class="link">SEO</a> and we'll keep working your list every month: new
             service and town pages, Business Profile upkeep and the top fixes, done for you.
           </p>
         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="plans" class="section section--band">
+  <div class="container">
+    <div class="section-header">
+      <p class="eyebrow">SEO</p>
+      <h2 class="heading heading--lg section-header__title">Get found, and keep climbing.</h2>
+      <p class="lead section-header__lead">
+        SEO works on the site you have today or on one we build you. Each month we do the work and Box Score shows
+        what it brought in. Rather do the work yourself? Take the dashboard on its own.
+      </p>
+    </div>
+    <div class="grid grid--2 reveal">
+      <div id="ongoing-seo" class="plan plan--oat">
+        <p class="eyebrow eyebrow--muted">We do the work</p>
+        <h3 class="heading heading--md">SEO</h3>
+        <p class="plan__price">
+          <strong class="plan__amount">From $250</strong>
+          <span class="plan__unit">/ month</span>
+        </p>
+        <p class="plan__text">Everything in Box Score, plus we work your list every month and show you what it brought in.</p>
+        <ul class="checklist">
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">The top items, done</strong>
+              — each month we take the highest-impact fixes from your list and do the work
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Service &amp; location pages</strong>
+              — new pages for the jobs you want and the towns you serve
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Google Business Profile upkeep</strong>
+              — posts, photos, services and review replies
+            </span>
+          </li>
+        </ul>
+        <p class="plan__note">Scoped in your free audit by how much you want worked each month. No long-term contract.</p>
+        <div><a href="/contact/?need=ongoing-seo" class="button button--primary">Talk about SEO</a></div>
+      </div>
+      <div id="box-score" class="plan plan--oat">
+        <p class="eyebrow eyebrow--muted">Just the dashboard</p>
+        <h3 class="heading heading--md">Box Score only</h3>
+        <p class="plan__price">
+          <strong class="plan__amount">$75</strong>
+          <span class="plan__unit">/ month</span>
+        </p>
+        <p class="plan__text">Your private dashboard: what your website brings in, and what to fix next.</p>
+        <ul class="checklist">
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Every lead counted</strong>
+              — form sends, website calls and Google profile calls, tracked to their source
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Rankings &amp; traffic</strong>
+              — the searches you show up for and where visitors come from, AI assistants included
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">A fresh Scorecard monthly</strong>
+              — plus site speed and health checks, so problems get caught early
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">What to do next</strong>
+              — a ranked list of improvements, with a monthly report email
+            </span>
+          </li>
+        </ul>
+        <p class="plan__note">Already included with Website, SEO and Apps &amp; AI.</p>
+        <div><a href="/contact/?need=box-score" class="button button--primary">Get Box Score</a></div>
       </div>
     </div>
   </div>
@@ -355,8 +517,8 @@ description: "Websites we design, build and run for $175/month, with Box Score i
   <div class="container">
     <div class="feature feature--top">
       <div class="feature__content">
-        <p class="eyebrow">SEO Growth Starter</p>
-        <h2 class="heading heading--lg">Get on Google the right way, once.</h2>
+        <p class="eyebrow">Optional · SEO Growth Starter</p>
+        <h2 class="heading heading--lg">New to Google? Start with a one-time setup.</h2>
         <p class="lead">
           Every account set up properly, a full audit of your site, a look at who outranks you locally, and your next
           steps in order.
@@ -462,161 +624,15 @@ description: "Websites we design, build and run for $175/month, with Box Score i
   </div>
 </section>
 
-<section id="plans" class="section section--band">
-  <div class="container">
-    <div class="section-header">
-      <p class="eyebrow">Keeping your current site?</p>
-      <h2 class="heading heading--lg section-header__title">See what it brings in, or have us grow it.</h2>
-      <p class="lead section-header__lead">
-        If your site is solid, start with the SEO Growth Starter, then pick a monthly plan. Both include Box Score, and
-        Ongoing SEO pairs with a website plan too.
-      </p>
-    </div>
-    <div class="grid grid--2 reveal">
-      <div id="box-score" class="plan plan--oat">
-        <p class="eyebrow eyebrow--muted">You see the score</p>
-        <h3 class="heading heading--md">Box Score</h3>
-        <p class="plan__price">
-          <strong class="plan__amount">$75</strong>
-          <span class="plan__unit">/ month</span>
-        </p>
-        <p class="plan__text">Your private dashboard: what your website brings in, and what to fix next.</p>
-        <ul class="checklist">
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Every lead counted</strong>
-              — form sends, website calls and Google profile calls, tracked to their source
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Rankings &amp; traffic</strong>
-              — the searches you show up for and where visitors come from, AI assistants included
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">A fresh Scorecard monthly</strong>
-              — plus site speed and health checks, so problems get caught early
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">What to do next</strong>
-              — a ranked list of improvements, with a monthly report email
-            </span>
-          </li>
-        </ul>
-        <p class="plan__note">Included with every website plan and with Ongoing SEO.</p>
-        <div><a href="/contact/?need=box-score" class="button button--primary">Get Box Score</a></div>
-      </div>
-      <div id="ongoing-seo" class="plan plan--oat">
-        <p class="eyebrow eyebrow--muted">We do the work</p>
-        <h3 class="heading heading--md">Ongoing SEO</h3>
-        <p class="plan__price">
-          <strong class="plan__amount">From $250</strong>
-          <span class="plan__unit">/ month</span>
-        </p>
-        <p class="plan__text">Everything in Box Score, plus we work your list every month and show you what it brought in.</p>
-        <ul class="checklist">
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">The top items, done</strong>
-              — each month we take the highest-impact fixes from your list and do the work
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Service &amp; location pages</strong>
-              — new pages for the jobs you want and the towns you serve
-            </span>
-          </li>
-          <li class="checklist__item">
-            <svg
-              class="checklist__icon icon icon--bold"
-              width="18"
-              height="18"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-            </svg>
-            <span>
-              <strong class="checklist__term">Google Business Profile upkeep</strong>
-              — posts, photos, services and review replies
-            </span>
-          </li>
-        </ul>
-        <p class="plan__note">Scoped in your free audit by how much you want worked each month. No long-term contract.</p>
-        <div><a href="/contact/?need=ongoing-seo" class="button button--primary">Talk about ongoing SEO</a></div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="container">
     <div class="cta reveal">
-      <p class="eyebrow eyebrow--on-dark">Custom apps &amp; AI tools</p>
+      <p class="eyebrow eyebrow--on-dark">Apps &amp; AI</p>
       <h2 class="heading heading--lg cta__title">Need a tool built around how you work?</h2>
       <p class="lead lead--on-dark cta__text">
-        Estimate builders, after-hours intake, job dashboards and automations, starting with a $250 workflow review.
+        Estimate builders, after-hours intake, job dashboards and automations, starting with a $250 workflow review. Your tools show up in Box Score with everything else.
       </p>
-      <div class="cta__actions"><a href="/apps/" class="button button--light">See custom apps &amp; pricing</a></div>
+      <div class="cta__actions"><a href="/apps/" class="button button--light">See Apps &amp; AI pricing</a></div>
     </div>
   </div>
 </section>
@@ -635,7 +651,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Not always. Your free audit tells you whether your current site can be fixed or whether a new one will pay off faster. If it can be fixed, the <a href="#seo" class="link">SEO Growth Starter</a> and a monthly plan may be all you need.
+            Not always. Your free audit tells you whether your current site can be fixed or whether a new one will pay off faster. If it can be fixed, the <a href="#seo" class="link">SEO Growth Starter</a> and <a href="#ongoing-seo" class="link">SEO</a> may be all you need.
           </p>
         </details>
         <details class="faq__item">
@@ -653,7 +669,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">Ongoing SEO</a>: we run your site and keep working your list. You pay for each plan, and Box Score comes with both, so you never pay for it twice.
+            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">SEO</a>: we run your site and keep working your list. Add Apps &amp; AI whenever a task is eating your time. You pay for each service, and Box Score comes with all of them, so you never pay for it twice.
           </p>
         </details>
         <details class="faq__item">
@@ -671,7 +687,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            The Scouting Report is free. The SEO Growth Starter is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. Keeping your current site: Box Score is $75/month and Ongoing SEO starts at $250/month, scoped in your free audit. Every monthly plan includes Box Score. Custom apps and AI tools are priced on the <a href="/apps/" class="link">apps page</a>.
+            The Scouting Report is free. The SEO Growth Starter is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. Keeping your current site: Box Score only is $75/month and SEO starts at $250/month, scoped in your free audit. Website, SEO and Apps &amp; AI all include Box Score. Apps and AI tools start with a $250 workflow review and are priced on the <a href="/apps/" class="link">apps page</a>.
           </p>
         </details>
         <details class="faq__item">

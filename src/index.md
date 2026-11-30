@@ -312,7 +312,7 @@ description: "SEO-focused websites, website management and custom apps that help
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
         <p class="lead">
           Box Score is a private dashboard that shows the calls and form leads your site brings in, where they came
-          from, and what to do next to get more. It comes with every monthly plan (Ongoing SEO and both website options), or on its own
+          from, and what to do next to get more. It comes with every service (Website, SEO and Apps &amp; AI), or on its own
           for $75 a month.
         </p>
         <ul class="checklist">
