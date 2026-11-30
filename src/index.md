@@ -232,7 +232,7 @@ description: "SEO-focused websites, website management and custom apps that help
       <div class="card">
         <p class="eyebrow">SEO &amp; websites</p>
         <h3 class="heading heading--md">Rank in the towns you actually serve.</h3>
-        <a href="/services/#plans" class="link">See SEO &amp; website plans <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/services/#websites" class="link">See website &amp; SEO plans <span class="link__arrow" aria-hidden="true">→</span></a>
         <div class="card__visual">
           <svg class="rank" viewBox="0 0 272 200" aria-hidden="true">
             <path class="rank__grid" d="M0 40H272M0 90H272M0 140H272M0 190H272"></path>
