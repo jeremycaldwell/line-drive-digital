@@ -15,7 +15,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
       <div class="intro__aside">
         <p class="lead">
           For one monthly fee we design, build and run a fast, SEO-first website for your business, then show you every
-          call and form it brings in. It starts with a free audit, and most clients add our SEO Growth Starter first so
+          call and form it brings in. It starts with a free audit. Many clients also add our optional SEO Growth Starter first so
           the new site is built on a full audit.
         </p>
         <div class="cluster">
@@ -94,7 +94,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
         </div>
       </div>
       <div class="card">
-        <p class="eyebrow">Step 2 · Recommended</p>
+        <p class="eyebrow">Step 2 · Optional</p>
         <h3 class="heading heading--md">SEO Growth Starter</h3>
         <p class="text text--muted">
           Our full audit and your Google accounts set up properly. Its fix list and competitor research become the plan
@@ -148,7 +148,7 @@ description: "Websites we design, build and run for $175/month, with Box Score i
           </li>
         </ul>
         <div class="card__footer">
-          <p class="price"><strong class="price__value">$500</strong> <span class="price__note">· one time</span></p>
+          <p class="price"><strong class="price__value">$500</strong> <span class="price__note">· one time, optional</span></p>
           <div><a href="#seo" class="button button--secondary">See what's included</a></div>
         </div>
       </div>
