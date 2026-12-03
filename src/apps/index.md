@@ -1,23 +1,23 @@
 ---
 layout: layout.html
-seoTitle: "Custom Apps & AI Tools for Small Businesses | Line Drive Digital"
-title: Custom apps & AI
-description: "Workflow reviews, quick automations and custom apps built around how your business already works. Fixed prices, AI only where it saves real time, nothing sent without your OK."
+seoTitle: "Apps & AI Tools for Local Businesses | Line Drive Digital"
+title: Apps & AI
+description: "Custom apps, automations and AI tools built around how your business works. Starts with a $500 workflow review. Fixed prices, nothing sent without your OK."
 ---
 
 <section class="section section--intro">
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Custom apps &amp; AI</p>
+        <p class="eyebrow intro__eyebrow">Apps &amp; AI</p>
         <h1 class="heading heading--xl">Tools that take the busywork off your plate<span class="heading__dot">.</span></h1>
       </div>
       <div class="intro__aside">
         <p class="lead">
-          Start with a $250 workflow review: we find the repetitive work and hand you a written plan. Then we build
-          the quick fix or the custom app that solves it, at a price agreed before any work starts. Every tool we build shows up in your Box Score dashboard, alongside your website and SEO if we handle those too.
+          Start with a $500 workflow review: we find the repetitive work and hand you a written plan. Then we build
+          the quick fix or the custom app that solves it, at a price agreed before any work starts.
         </p>
-        <div><a href="/contact/?need=custom-app" class="button button--primary">Describe your idea</a></div>
+        <div><a href="/contact/?need=workflow-review" class="button button--primary">Book a workflow review</a></div>
       </div>
     </div>
   </div>
@@ -39,10 +39,10 @@ description: "Workflow reviews, quick automations and custom apps built around h
         <p class="eyebrow eyebrow--muted">Start here</p>
         <h3 class="heading heading--sm">Workflow review</h3>
         <p class="plan__price">
-          <strong class="plan__amount">$250</strong>
+          <strong class="plan__amount">$500</strong>
           <span class="plan__unit">flat</span>
         </p>
-        <p class="plan__text">We sit down with how your business runs, find the repetitive work, and hand you a written plan.</p>
+        <p class="plan__text">We meet with you, learn how your business runs, find the repetitive work, and hand you a written plan.</p>
         <ul class="checklist">
             <li class="checklist__item">
               <svg
@@ -86,7 +86,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
               </svg>
               <span>
                 <strong class="checklist__term">Rough cost &amp; timeline</strong>
-                for each idea
+                — for each idea
               </span>
             </li>
         </ul>
@@ -225,7 +225,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
           <strong class="price__value">from $50 / month</strong>
         </p>
         <div class="cluster">
-          <a href="/contact/?need=custom-app" class="button button--light">Describe your idea</a>
+          <a href="/contact/?need=workflow-review" class="button button--light">Describe your idea</a>
           <a href="/work/" class="button button--ghost">See apps we've built</a>
         </div>
       </div>
@@ -236,7 +236,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
         </li>
         <li class="tool-list__item">
           <p class="label label--on-dark">After-hours intake</p>
-          <p class="tool-list__text">Answers questions, qualifies leads and books jobs while you're off.</p>
+          <p class="tool-list__text">Answers questions and qualifies leads while you're off, then drafts the booking for your OK.</p>
         </li>
         <li class="tool-list__item">
           <p class="label label--on-dark">Job dashboard</p>
@@ -292,7 +292,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Every build starts with a $250 workflow review, credited in full toward any build within 60 days. Quick
+            Every build starts with a $500 workflow review, credited in full toward any build within 60 days. Quick
             tools and automations run $750–$2,000, custom apps $2,500–$7,500, and hosting and support for your tools
             starts at $50/month.
           </p>
@@ -303,7 +303,7 @@ description: "Workflow reviews, quick automations and custom apps built around h
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Yes. See <a href="/services/" class="link">SEO &amp; website plans</a>.
+            Yes. See <a href="/services/" class="link">Websites &amp; SEO pricing</a>.
           </p>
         </details>
       </div>

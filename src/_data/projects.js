@@ -16,7 +16,7 @@ const projects = [
   },
   {
     name: 'M&G Creative Concrete',
-    type: 'Site rebuild + Google Business Profile',
+    type: 'Site rebuild + Google Business Profile · In progress',
     description:
       'Service pages and project galleries for a concrete contractor in Eastern Washington.',
     image: 'images/work/mg-creative-concrete.jpg',
@@ -25,19 +25,28 @@ const projects = [
   },
   {
     name: 'Business Finance Tracker',
-    type: 'Custom finance dashboard',
+    type: 'Custom finance dashboard · Built in-house',
     description: 'Clients, invoicing, timesheets and projections in one place.',
     image: 'images/work/business-finance-tracker.jpg',
     alt: 'Business Finance Tracker app dashboard',
     category: 'ai',
   },
   {
-    name: 'Scripture Study',
-    type: 'Scripture reading tracker',
+    name: 'Box Score',
+    type: 'Client dashboard · Built in-house',
     description:
-      'Read, search and bookmark scriptures, with chapter-by-chapter progress.',
-    image: 'images/work/scripture-study.jpg',
-    alt: 'Scripture Study app, Old Testament reading progress',
+      'Every Website and SEO client gets it: leads, rankings, site health and what to do next, refreshed daily. Shown with sample data.',
+    image: 'images/product/box-score-work.jpg',
+    alt: 'Box Score client dashboard with sample data for a made-up plumbing business',
+    category: 'ai',
+  },
+  {
+    name: 'Scorecard',
+    type: 'Website audit tool · Built in-house',
+    description:
+      'Scores a site out of 100, finds what costs it calls and sizes up local competitors. It powers the free audit. Shown with sample data.',
+    image: 'images/product/scorecard.jpg',
+    alt: 'Scorecard website audit with sample data: a score of 64 out of 100 and a five-part breakdown',
     category: 'ai',
   },
 ];

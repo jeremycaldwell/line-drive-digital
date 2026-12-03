@@ -11,3 +11,12 @@
   object-fit: cover;
   object-position: top;
 }
+
+/* Product screenshots (Box Score, Scorecard): each is cut to fit its slot, so
+   show it whole instead of cropping to 16:10, and give it a hairline edge so its
+   oat background doesn't run into the card behind it */
+.screenshot--framed {
+  aspect-ratio: auto;
+  border: var(--hairline) solid var(--color-oat-input);
+  border-radius: var(--radius-12);
+}
