@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Our Work | Websites & Apps for Southern Oregon Businesses"
 title: Work
-description: "Websites and AI tools built for local businesses in Southern Oregon."
+description: "Websites and custom apps built for local service businesses: service pages, Google Business Profile setup and custom dashboards."
 ---
 
 <section class="section section--intro">
@@ -10,10 +10,10 @@ description: "Websites and AI tools built for local businesses in Southern Orego
     <div class="intro">
       <div>
         <p class="eyebrow intro__eyebrow">Our work</p>
-        <h1 class="heading heading--xl">Built for the businesses down the road<span class="heading__dot">.</span></h1>
+        <h1 class="heading heading--xl">Built for local service businesses<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
-        Websites that rank in their towns, and the tools that help the people behind them get home on time.
+        Websites that rank in the towns they serve, and tools that help the people behind them get home on time.
       </p>
     </div>
     <div class="cluster cluster--spaced" role="group" aria-label="Filter projects">
@@ -39,7 +39,7 @@ description: "Websites and AI tools built for local businesses in Southern Orego
         data-filter="ai"
         aria-pressed="false"
       >
-        AI tools &amp; apps
+        Apps &amp; AI
       </button>
     </div>
   </div>
@@ -64,7 +64,7 @@ description: "Websites and AI tools built for local businesses in Southern Orego
       </p>
       <div class="cluster cluster--center cta__actions">
         <a href="/contact/" class="button button--primary">Let's talk</a>
-        <a href="/services/" class="button button--secondary">Services &amp; pricing</a>
+        <a href="/services/" class="button button--secondary">Websites &amp; SEO pricing</a>
       </div>
     </div>
   </div>

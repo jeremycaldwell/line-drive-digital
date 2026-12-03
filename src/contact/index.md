@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Free Website Audit | Contact Line Drive Digital"
 title: Contact
-description: "Get a free site audit from Line Drive Digital."
+description: "Get a free website audit, or book a $500 workflow review for apps and AI tools."
 ---
 
 <section class="section section--intro">
@@ -13,8 +13,9 @@ description: "Get a free site audit from Line Drive Digital."
         <h1 class="heading heading--xl">Let's talk about your next customer<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
-        Tell us a little about your business. We'll reply within one business day with next steps and your free audit.
-          Want to see pricing first? <a href="/services/" class="link">See services &amp; pricing</a>.
+        Tell us a little about your business. We'll reply within one business day. Website or SEO? Your audit is
+        free. Apps &amp; AI start with a $500 workflow review. Want to see pricing first?
+        See <a href="/services/" class="link">Websites &amp; SEO</a> or <a href="/apps/" class="link">Apps &amp; AI</a>.
       </p>
     </div>
   </div>
@@ -36,7 +37,7 @@ description: "Get a free site audit from Line Drive Digital."
             <path pathLength="1" d="M8 12.5l2.5 2.5L16 9.5"></path>
           </svg>
           <h2 class="heading heading--md" id="sent-heading" tabindex="-1">Message sent.</h2>
-          <p class="lead">Thanks — we'll be in touch shortly with next steps.</p>
+          <p class="lead">Thanks. We'll reply within one business day with next steps.</p>
           <button type="button" id="send-another" class="button button--light">Send another</button>
         </div>
         <form
@@ -94,15 +95,7 @@ description: "Get a free site audit from Line Drive Digital."
                 <span class="button button--light button--small">Free audit</span>
               </label>
               <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="SEO Growth Starter" />
-                <span class="button button--light button--small">SEO Growth Starter</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="Ongoing SEO" />
-                <span class="button button--light button--small">SEO</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="Website management" />
+                <input class="toggle__input" type="checkbox" name="needs" value="Website" />
                 <span class="button button--light button--small">Website</span>
               </label>
               <label class="toggle">
@@ -110,12 +103,20 @@ description: "Get a free site audit from Line Drive Digital."
                 <span class="button button--light button--small">One-time website build</span>
               </label>
               <label class="toggle">
+                <input class="toggle__input" type="checkbox" name="needs" value="SEO" />
+                <span class="button button--light button--small">SEO</span>
+              </label>
+              <label class="toggle">
+                <input class="toggle__input" type="checkbox" name="needs" value="SEO Growth Starter" />
+                <span class="button button--light button--small">SEO Growth Starter</span>
+              </label>
+              <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Box Score" />
                 <span class="button button--light button--small">Box Score</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Workflow review" />
-                <span class="button button--light button--small">Workflow review</span>
+                <span class="button button--light button--small">Workflow review · $500</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Quick tool / automation" />
@@ -170,17 +171,29 @@ description: "Get a free site audit from Line Drive Digital."
           </dl>
         </div>
         <div class="card card--rounded card--grow">
-          <div class="decor decor--small decor--bottom-right" aria-hidden="true"></div>
-          <p class="eyebrow">What happens next</p>
+          <p class="eyebrow">Websites &amp; SEO · Free audit</p>
           <ol class="numbered-list">
             <li class="numbered-list__item">
               <span>We run a free Scouting Report on your site, or check your local competition if you're starting fresh.</span>
             </li>
             <li class="numbered-list__item">
-              <span>A short call to learn how your business runs.</span>
+              <span>A short call to walk through your results.</span>
             </li>
             <li class="numbered-list__item">
-              <span>You get your results and a clear proposal.</span>
+              <span>You get a clear proposal with a fixed price.</span>
+            </li>
+          </ol>
+          {% image "images/product/scouting-report-score.jpg", "Sample Scouting Report for a made-up business: a score of 64 out of 100, needs work", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 27rem" } %}
+          <p class="eyebrow">Apps &amp; AI · $500 workflow review</p>
+          <ol class="numbered-list">
+            <li class="numbered-list__item">
+              <span>We meet, in person or by video, and walk through how your business runs.</span>
+            </li>
+            <li class="numbered-list__item">
+              <span>You get a written plan: the work worth automating, and a rough cost for each idea.</span>
+            </li>
+            <li class="numbered-list__item">
+              <span>Build with us within 60 days and the $500 counts toward the price.</span>
             </li>
           </ol>
         </div>

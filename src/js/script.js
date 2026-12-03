@@ -140,11 +140,12 @@ window.addEventListener('DOMContentLoaded', () => {
   };
 
   /**
-   * Hero lead inbox: after the headline and logo hit (4.1s, see the timing
-   * map in variables.css), a new lead arrives at the top every 6s, the others
-   * slide down, the oldest drops off, and the new lead's status moves from new, to drafted, to its
-   * outcome. Booked leads also show in the toast on the hero photo, which
-   * stays hidden until the first lead is booked.
+   * Hero Box Score lead feed: after the headline and logo hit (4.1s, see the
+   * timing map in variables.css), a new lead arrives at the top every 6s, the
+   * others slide down, the oldest drops off, and the new lead's chip moves from
+   * "New lead" to its type (form lead, website call or Google call), the three
+   * lead types Box Score tracks. Each lead also shows in the toast on the hero
+   * photo, which stays hidden until the first lead arrives.
    */
   const inbox = document.querySelector('.inbox');
 
@@ -152,51 +153,39 @@ window.addEventListener('DOMContentLoaded', () => {
     const list = inbox.querySelector('.inbox__list');
     const template = list.querySelector('.inbox__row');
     const ages = ['Just now', '6 min ago', '22 min ago', '1 hr ago'];
-    // Booked leads are AC / heat pump jobs, to match the technician in the
-    // hero photo, since they also show in its toast
+    // Mostly AC / heat pump jobs, to match the technician in the hero photo,
+    // since they also show in its toast. Google calls come from the Business
+    // Profile, which doesn't report a town.
     const leads = [
-      ['AC tune-up', 'Google search · Sutherlin', 'Booked', 'success'],
-      ['Gutter cleaning', 'Quote form · Roseburg', 'Estimate sent', 'success'],
-      ['Heat pump repair', 'After-hours chat · Winston', 'Booked', 'success'],
-      [
-        'Panel upgrade',
-        'Google Maps call · Oakland',
-        'Needs callback',
-        'danger',
-      ],
-      [
-        'AC unit not cooling',
-        'Google search · Myrtle Creek',
-        'Booked',
-        'success',
-      ],
-      [
-        'Mini-split install',
-        'Quote form · Sutherlin',
-        'Estimate sent',
-        'success',
-      ],
+      ['AC tune-up', 'Google search · Sutherlin', 'Form lead'],
+      ['Gutter cleaning', 'Google search · Roseburg', 'Website call'],
+      ['Phone call', 'Google Business Profile', 'Google call'],
+      ['Heat pump repair', 'Google search · Winston', 'Form lead'],
+      ['AC unit not cooling', 'Google search · Myrtle Creek', 'Website call'],
+      ['Mini-split install', 'Google search · Oakland', 'Form lead'],
     ];
     let next = 0;
 
-    // Hidden until the first booking (without JS or with reduced motion it
-    // just shows)
+    // Hidden until the first lead arrives (without JS or with reduced motion
+    // it just shows)
     const toast = document.querySelector('.toast');
     toast?.classList.add('is-armed');
 
     liveFeed(inbox, 'live inbox', 4100, (later, toggle) => {
       inbox.querySelector('.inbox__period').replaceWith(toggle);
 
-      // The "New lead booked" toast on the hero photo follows the inbox: the
-      // first booking fades it in; after that, the old toast drops away and
-      // the new one pops up.
+      // The "New lead" toast on the hero photo follows the feed: the first
+      // lead fades it in; after that, the old toast drops away and the new
+      // one pops up.
       const showToast = (subject, source) => {
         if (!toast) return;
         const popIn = () => {
           toast.getAnimations().forEach((a) => a.cancel());
-          toast.querySelector('.toast__title').textContent = 'New lead booked';
-          toast.querySelector('.toast__meta').textContent =
-            `${subject} · ${source.split(' · ')[1]}`;
+          const town = source.split(' · ')[1];
+          toast.querySelector('.toast__title').textContent = 'New lead';
+          toast.querySelector('.toast__meta').textContent = town
+            ? `${subject} · ${town}`
+            : subject;
           toast.classList.remove('is-armed');
           toast.animate(
             { opacity: [0, 1], transform: ['translateY(0.75rem)', 'none'] },
@@ -215,7 +204,7 @@ window.addEventListener('DOMContentLoaded', () => {
       };
 
       const addLead = () => {
-        const [subject, source, outcome, tone] = leads[next % leads.length];
+        const [subject, source, type] = leads[next % leads.length];
         next += 1;
 
         const row = template.cloneNode(true);
@@ -250,11 +239,10 @@ window.addEventListener('DOMContentLoaded', () => {
             .forEach((item) => item.remove());
           list.style.height = '';
         });
-        later(1600, () => setChip(chip, 'AI reply drafted', 'warning'));
-        later(3400, () => {
-          setChip(chip, outcome, tone);
-          // The toast shows the booking at the same moment as the chip
-          if (outcome === 'Booked') showToast(subject, source);
+        later(1600, () => {
+          setChip(chip, type, 'success');
+          // The toast shows the lead at the same moment as the chip
+          showToast(subject, source);
         });
         later(6000, addLead);
       };

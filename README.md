@@ -21,6 +21,9 @@ Output goes to `_site/`. Netlify builds from `netlify.toml` (`npm run build`, pu
 
 The contact form uses Netlify Forms (`data-netlify="true"`, honeypot `bot-field`). Submissions show up under **Forms** in the Netlify dashboard once form detection is enabled for the site; set up email notifications there.
 
+## Content
+Copy, service names, prices and the editing workflow live in `CONTENT.md`. Read it before changing any page text. `npm run lint:content` fails on retired service names.
+
 ## Structure
 - `src/_includes/layout.html` – the only layout: `<head>`, header/nav, footer, JSON-LD
 - `src/index.md`, `src/<page>/index.md` – page content: HTML in Markdown, rendered with Nunjucks (like vance-fabrication and mg-creative-concrete). Don't leave blank lines inside an HTML block, or Markdown wraps the next tag in `<p>`.

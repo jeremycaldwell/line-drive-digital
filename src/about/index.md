@@ -41,7 +41,7 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
         </p>
         <div class="cluster">
           <a href="/work/" class="button button--secondary">See our work</a>
-          <a href="/services/" class="button button--secondary">Services &amp; pricing</a>
+          <a href="/services/" class="button button--secondary">Websites &amp; SEO pricing</a>
         </div>
       </div>
     </div>
@@ -89,7 +89,7 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Measured</h3>
-        <p class="text text--muted">Google Analytics and Search Console set up from day one, so you can see what's working.</p>
+        <p class="text text--muted">Website and SEO clients get Box Score, a private dashboard that tracks every call and form lead from day one.</p>
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Honest about AI</h3>
