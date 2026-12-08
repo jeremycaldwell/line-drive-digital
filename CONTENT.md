@@ -57,10 +57,10 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 | Page | Job | Must include | Primary CTA |
 |---|---|---|---|
 | Home | Make the promise, name the three services and Box Score, show proof, show the price range, send to the free audit | Service grid with correct anchors, Box Score section, recent work, four steps (step 1 names both first steps: free audit and $500 workflow review), price range in "How we work" | Get a free audit |
-| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order Website, SEO, Box Score, then the optional Growth Starter, then a short Apps & AI pointer | Two service cards, Free audit and Box Score cards, FAQ with the full Website and SEO price list | Get a free audit (and per-service Talk about links) |
+| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order Website, SEO, Box Score, then the optional Growth Starter. Apps & AI is only linked from the FAQ | Two service cards, Free audit and Box Score cards, FAQ with the full Website and SEO price list | Get a free audit (and per-service Talk about links) |
 | Apps & AI | The three price tiers and what we can build, with the human-in-the-loop promise | Workflow review first, hosting price, no Box Score claims | Book a workflow review (links preselect `workflow-review`) |
-| Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Let's talk |
-| About | Who Jeremy is, why a local business should trust a one-person studio, how we work | Box Score under "Measured" | Let's talk |
+| Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Get a free audit (and Book a workflow review) |
+| About | Who Jeremy is, why a local business should trust a one-person studio, how we work | Box Score under "Measured" | Get a free audit (and Book a workflow review) |
 | Contact | Lowest-friction path to the right first step: free audit for Website and SEO, $500 workflow review for Apps & AI | One checkbox per offer on the sheet in offer-sheet order, "what happens next" for both paths | Send message |
 | llms.txt | Same facts as the Websites & SEO and Apps & AI pages, for AI assistants | Full offer sheet with prices | n/a |
 
@@ -72,7 +72,7 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 4. Change `src/apps/index.md` if it touches Apps & AI or hosting.
 5. Change `src/contact/index.md` checkbox labels and values, then every `?need=` link that used the old slug (`grep -rn 'need=' src`).
 6. Change `src/llms.njk`. It mirrors both pricing pages for AI assistants and is easy to forget.
-7. Change `src/_data/site.json` description and the footer in `src/_includes/layout.html` if the service list or tagline moved.
+7. Change `src/_data/site.json` description and the footer in `src/_includes/layout.html` if the service list or tagline moved, and the `hasOfferCatalog` prices in its JSON-LD (search engines read them).
 8. Run `npm run lint:content` and `npm run build`. Open the built pages and click every button that names the offer.
 9. Add any new wrong-name to the banned list in `package.json` under `lint:content`.
 
@@ -83,13 +83,11 @@ Box Score and Scorecard screenshots live in `src/images/product/`. They show sam
 | Image | Where it appears |
 |---|---|
 | box-score-overview.jpg | Home Box Score section |
-| box-score-work.jpg | Work page |
 | box-score-leads.jpg | Websites & SEO page, Box Score card |
 | box-score-next-steps.jpg | Websites & SEO page, SEO plan |
 | scouting-report.jpg | Websites & SEO page, free audit card |
 | scouting-report-score.jpg | Contact page |
 | seo-growth-starter.jpg | Websites & SEO page, SEO Growth Starter |
-| scorecard.jpg | Work page |
 
 ## Workflow: adding a page or a project
 

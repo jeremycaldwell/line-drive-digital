@@ -40,7 +40,7 @@ description: "Custom apps, automations and AI tools built around how your busine
         <h3 class="heading heading--sm">Workflow review</h3>
         <p class="plan__price">
           <strong class="plan__amount">$500</strong>
-          <span class="plan__unit">flat</span>
+          <span class="plan__unit">one-time</span>
         </p>
         <p class="plan__text">We meet with you, learn how your business runs, find the repetitive work, and hand you a written plan.</p>
         <ul class="checklist">
@@ -217,34 +217,21 @@ description: "Custom apps, automations and AI tools built around how your busine
         <p class="eyebrow eyebrow--on-dark">What we can build</p>
         <h2 class="heading heading--lg">Tell us what slows you down. We'll build the fix.</h2>
         <p class="lead lead--on-dark">
-          Your new tool plugs into what you already use: Google Workspace, your CRM, forms, spreadsheets, email and text
+          Your new tool plugs into what you already use: Google Workspace, your customer list, forms, spreadsheets, email and text
           messages. Nothing AI writes goes out without your OK.
         </p>
         <p class="price price--on-dark">
           <span class="price__note">Hosting &amp; support for your tools ·</span>
-          <strong class="price__value">from $50 / month</strong>
+          <strong class="price__value">from $50/month</strong>
         </p>
         <div class="cluster">
-          <a href="/contact/?need=workflow-review" class="button button--light">Describe your idea</a>
-          <a href="/work/" class="button button--ghost">See apps we've built</a>
+          <a href="/work/" class="button button--ghost">See our work</a>
         </div>
       </div>
       <ul class="tool-list reveal">
         <li class="tool-list__item">
-          <p class="label label--on-dark">Estimate builder</p>
-          <p class="tool-list__text">Job notes in, a clean branded estimate out.</p>
-        </li>
-        <li class="tool-list__item">
           <p class="label label--on-dark">After-hours intake</p>
           <p class="tool-list__text">Answers questions and qualifies leads while you're off, then drafts the booking for your OK.</p>
-        </li>
-        <li class="tool-list__item">
-          <p class="label label--on-dark">Job dashboard</p>
-          <p class="tool-list__text">Leads, schedule and job notes in one view.</p>
-        </li>
-        <li class="tool-list__item">
-          <p class="label label--on-dark">Follow-up drafts</p>
-          <p class="tool-list__text">Review requests and replies, ready to approve.</p>
         </li>
         <li class="tool-list__item">
           <p class="label label--on-dark">Paperwork from job notes</p>
@@ -257,7 +244,7 @@ description: "Custom apps, automations and AI tools built around how your busine
           </span>
           <span class="chip chip--success">
             <span class="chip__dot"></span>
-            Human in the loop
+            Your OK first
           </span>
           <span class="chip chip--success">
             <span class="chip__dot"></span>
@@ -307,6 +294,24 @@ description: "Custom apps, automations and AI tools built around how your busine
           </p>
         </details>
       </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="cta reveal">
+      <p class="eyebrow eyebrow--on-dark">Start here · $500</p>
+      <h2 class="heading heading--lg cta__title">Book a workflow review.</h2>
+      <p class="lead lead--on-dark cta__text">
+        We meet with you, learn how your business runs, find the repetitive work and hand you a written plan. The $500
+        is credited toward any build within 60 days.
+      </p>
+      <p class="cta__person">
+        {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
+        <span>Jeremy replies personally. No obligation to build.</span>
+      </p>
+      <div class="cta__actions"><a href="/contact/?need=workflow-review" class="button button--light">Book a workflow review</a></div>
     </div>
   </div>
 </section>

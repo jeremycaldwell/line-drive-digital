@@ -18,6 +18,7 @@
   --color-oat-line: #ece7e2;
   --color-oat-skeleton: #f0ebe6;
   --color-oat-input: #e6e0da;
+  --color-field-line: #958a82; /* form field and toggle edges: 3.4:1 on white, 3.1:1 on oat (1.4.11) */
   --color-oat-tint: #fcfbfa;
 
   /* Color: brown / dark (dark warm surfaces) */
@@ -117,7 +118,7 @@
      since Web Animations can't read CSS variables). Keyframes: rise, pop and
      float in helpers.css.
      Homepage timing map (change one, check the others):
-     - 0 to 1.85s    hero headline (typography.css, .heading--enter)
+     - 0 to 0.9s     hero headline (typography.css, .heading--enter)
      - 1.9 to 3.9s   logo hit (logo.css)
      - 4.1s          lead inbox goes live (script.js), toast follows it
      - in view       rank chart (about 2.4s), then the chat beside it

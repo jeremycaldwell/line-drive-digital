@@ -1,0 +1,29 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-12-08T17:04:03.178Z",
+        "reason": "agent: Inter is the incumbent body font recorded in DESIGN.md"
+      },
+      {
+        "rule": "bounce-easing",
+        "value": "cubic-bezier(0.3, 1.6, 0.5, 1)",
+        "createdAt": "2026-12-08T17:04:03.193Z",
+        "reason": "agent: --motion-ease-pop, a deliberate small pop on mockup status and rank; off under reduced motion"
+      },
+      {
+        "rule": "pulsing-dot",
+        "value": "*",
+        "files": [
+          "src/css/components/c-live-toggle.css"
+        ],
+        "createdAt": "2026-12-08T17:04:03.208Z",
+        "reason": "agent: dot shows the real play/pause state of the sample mockup, next to a Pause control; stops when paused"
+      }
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 ---
 layout: layout.html
-seoTitle: "Our Work | Websites & Apps for Southern Oregon Businesses"
+seoTitle: "Our Work: Websites & Apps | Line Drive Digital"
 title: Work
-description: "Websites and custom apps built for local service businesses: service pages, Google Business Profile setup and custom dashboards."
+description: "Websites and apps built for local service businesses: service and location pages, Google Business Profile setup and an in-house finance dashboard."
 ---
 
 <section class="section section--intro">
@@ -16,7 +16,7 @@ description: "Websites and custom apps built for local service businesses: servi
         Websites that rank in the towns they serve, and tools that help the people behind them get home on time.
       </p>
     </div>
-    <div class="cluster cluster--spaced" role="group" aria-label="Filter projects">
+    <div class="cluster cluster--spaced" role="group" aria-label="Filter projects" hidden>
       <button
         type="button"
         class="button button--secondary button--small button--toggle"
@@ -60,11 +60,15 @@ description: "Websites and custom apps built for local service businesses: servi
       <p class="eyebrow">Your project</p>
       <h2 class="heading heading--lg cta__title">Your business could be next.</h2>
       <p class="lead cta__text">
-        Tell us what you do and where you do it. We'll show you what's possible before you spend a dollar.
+        Websites and SEO start with a free audit. Apps &amp; AI starts with a $500 workflow review.
+      </p>
+      <p class="cta__person">
+        {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
+        <span>Jeremy replies personally. No obligation.</span>
       </p>
       <div class="cluster cluster--center cta__actions">
-        <a href="/contact/" class="button button--primary">Let's talk</a>
-        <a href="/services/" class="button button--secondary">Websites &amp; SEO pricing</a>
+        <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
+        <a href="/contact/?need=workflow-review" class="link">Or book a workflow review <span class="link__arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>

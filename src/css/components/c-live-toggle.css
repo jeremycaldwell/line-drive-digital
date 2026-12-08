@@ -1,5 +1,5 @@
 /* =============================================================================
-   LIVE TOGGLE (Pause / Play for the live mockups: lead inbox, estimate)
+   LIVE TOGGLE (Pause / Play for the live lead inbox mockup)
    Added by script.js when a mockup goes live. The dot pulses green while
    live and greys out when paused. Pausing freezes the whole mockup
    (WCAG 2.2.2: moving content can be paused).
@@ -45,12 +45,6 @@
   &.is-paused::before {
     background: var(--color-on-dark-subtle);
     animation: none;
-  }
-
-  /* Replay (estimate builder, once it has finished): an icon instead of the
-     live dot */
-  &--replay::before {
-    display: none;
   }
 }
 

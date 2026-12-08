@@ -1,7 +1,7 @@
 ---
 layout: layout.html
 seoTitle: "Websites, SEO & Apps in Sutherlin, OR | Line Drive Digital"
-description: "Websites, SEO and custom apps that help local businesses in Southern Oregon show up first and book the job."
+description: "Websites, SEO, apps and AI that help local businesses in Southern Oregon show up first and book the job."
 ---
 
 <section class="section section--intro">
@@ -16,9 +16,8 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
       </div>
       <div class="intro__aside">
         <p class="lead">
-          We build and run SEO-first websites for local businesses, work your Google rankings every month, and build
-          the apps and AI tools that save you time. Every call and form lead your site brings in shows up in Box Score, your
-          private dashboard.
+          More calls from the towns you serve. We build and run your website, work your Google rankings every month,
+          and build the tools that save you time. Websites and SEO start with a free audit.
         </p>
         <div class="cluster">
           <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
@@ -42,13 +41,13 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
           </svg>
           <span>
             <strong class="toast__title">New lead</strong>
-            <span class="toast__meta">AC repair · Roseburg</span>
+            <span class="toast__meta">AC repair · Roseburg · sample</span>
           </span>
         </div>
       </div>
       <div class="inbox">
         <div class="inbox__header">
-          <p class="label label--on-dark">Box Score · new leads · sample</p>
+          <p class="label label--on-dark">Your new leads · sample</p>
           <span class="inbox__period">This week</span>
         </div>
         <ul class="inbox__list">
@@ -120,30 +119,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
           <rect x="3" y="4" width="18" height="16" rx="2"></rect>
           <path d="M3 9h18"></path>
         </svg>
-        Website design
-      </a>
-      <a href="/services/#websites" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M3 13l3-8h12l3 8v6H3z"></path>
-          <path d="M3 13h5l1 2h6l1-2h5"></path>
-        </svg>
-        Lead capture
-      </a>
-      <a href="/services/#websites" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"></path>
-        </svg>
-        Hosting &amp; updates
+        <span class="service-grid__name">Website <span class="service-grid__price">$175/month</span></span>
       </a>
       <a href="/services/#ongoing-seo" class="service-grid__item">
         <svg class="icon"
@@ -155,41 +131,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
           <circle cx="11" cy="11" r="6"></circle>
           <path d="M20 20l-4.5-4.5"></path>
         </svg>
-        SEO
-      </a>
-      <a href="/services/#ongoing-seo" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M12 21s-6-5.5-6-10a6 6 0 0 1 12 0c0 4.5-6 10-6 10z"></path>
-          <circle cx="12" cy="11" r="2"></circle>
-        </svg>
-        Google Business Profile
-      </a>
-      <a href="/services/#box-score" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path>
-        </svg>
-        Call tracking
-      </a>
-      <a href="/apps/" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M4 5h16v11H9l-5 4z"></path>
-        </svg>
-        Workflow reviews
+        <span class="service-grid__name">SEO <span class="service-grid__price">From $250/month</span></span>
       </a>
       <a href="/apps/" class="service-grid__item">
         <svg class="icon"
@@ -201,39 +143,28 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
           <path d="M8 8l-4 4 4 4"></path>
           <path d="M16 8l4 4-4 4"></path>
         </svg>
-        Custom apps
+        <span class="service-grid__name">Apps &amp; AI <span class="service-grid__price">$500 workflow review first</span></span>
       </a>
-      <a href="/apps/" class="service-grid__item">
+      <a href="/services/#box-score" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
           viewBox="0 0 24 24"
           aria-hidden="true"
         >
-          <path d="M4 12a8 8 0 0 1 14-5.3L20 9"></path>
-          <path d="M20 4v5h-5"></path>
-          <path d="M20 12a8 8 0 0 1-14 5.3L4 15"></path>
-          <path d="M4 20v-5h5"></path>
+          <path d="M4 20V10"></path>
+          <path d="M10 20V4"></path>
+          <path d="M16 20v-7"></path>
+          <path d="M3 20h18"></path>
         </svg>
-        Automations
-      </a>
-      <a href="/apps/" class="service-grid__item">
-        <svg class="icon"
-          width="24"
-          height="24"
-          viewBox="0 0 24 24"
-          aria-hidden="true"
-        >
-          <path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"></path>
-        </svg>
-        AI assistants
+        <span class="service-grid__name">Box Score <span class="service-grid__price">With Website or SEO</span></span>
       </a>
     </div>
     <div class="grid grid--2">
       <div class="card">
         <p class="eyebrow">Websites &amp; SEO</p>
         <h3 class="heading heading--md">Rank in the towns you actually serve.</h3>
-        <a href="/services/#websites" class="link">See Websites &amp; SEO pricing <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/services/#pricing" class="link">See Websites &amp; SEO pricing <span class="link__arrow" aria-hidden="true">→</span></a>
         <div class="card__visual">
           <svg class="rank" viewBox="0 0 272 200" aria-hidden="true">
             <path class="rank__grid" d="M0 40H272M0 90H272M0 140H272M0 190H272"></path>
@@ -273,7 +204,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
       </div>
       <div class="card">
         <p class="eyebrow">Apps &amp; AI</p>
-        <h3 class="heading heading--md">Put AI to work on the parts of the job nobody enjoys.</h3>
+        <h3 class="heading heading--md">Put AI to work on the repetitive tasks, so you can focus on what matters.</h3>
         <a href="/apps/" class="link">Explore Apps &amp; AI <span class="link__arrow" aria-hidden="true">→</span></a>
         <div class="card__visual">
           <div class="decor decor--small decor--bottom-left" aria-hidden="true"></div>
@@ -283,7 +214,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
             <div class="chat__slot">
               <div class="chat__typing" aria-hidden="true"><span></span><span></span><span></span></div>
               <div class="chat__bubble chat__bubble--reply">
-                Happy to help. I have Saturday 9–11am open in Sutherlin — want me to book it?
+                Happy to help. I have Saturday 9–11am open in Sutherlin. Want me to book it?
               </div>
             </div>
             <p class="chat__status">
@@ -297,7 +228,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
               </svg>
               You approved · Booked Sat 9–11am
             </p>
-            <p class="label">After-hours assistant · drafted for your approval</p>
+            <p class="label">After-hours assistant · sample · drafted for your approval</p>
           </div>
         </div>
       </div>
@@ -309,11 +240,11 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
   <div class="container">
     <div class="feature feature--wide-visual">
       <div class="feature__content">
-        <p class="eyebrow">Box Score · your client dashboard</p>
+        <p class="eyebrow">Box Score · your private dashboard</p>
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
         <p class="lead">
           Box Score is a private dashboard that shows the calls and form leads your site brings in, where they came
-          from, and what to do next to get more. It comes with Website and SEO, or on its own for $75 a month.
+          from, and what to do next to get more. It comes with Website and SEO, or on its own for $75/month.
         </p>
         <ul class="checklist">
           <li class="checklist__item">
@@ -378,11 +309,14 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
           </li>
         </ul>
         <div class="cluster">
-          <a href="/services/#box-score" class="button button--primary">See Box Score</a>
-          <a href="/contact/?need=free-audit" class="button button--secondary">Get a free audit</a>
+          <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
+          <a href="/services/#box-score" class="button button--secondary">See Box Score</a>
         </div>
       </div>
-      {% image "images/product/box-score-overview.jpg", "Sample Box Score report for a made-up plumbing business: 31 leads in November, 13 forms and 18 website calls, up 41% from October", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 40rem" } %}
+      <figure class="stack">
+        {% image "images/product/box-score-overview.jpg", "Sample Box Score report for a made-up plumbing business: 31 leads in November, 13 forms and 18 website calls, up 41% from October", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 40rem" } %}
+        <figcaption class="screenshot__caption">Sample: 31 leads in November, 13 forms and 18 website calls, up 41% from October.</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -391,73 +325,13 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
   <div class="container">
     <div class="section-header section-header--split">
       <div class="section-header__group">
-        <p class="eyebrow">Recent work</p>
-        <h2 class="heading heading--lg">Built for businesses like yours.</h2>
+        <h2 class="heading heading--lg">Recent work.</h2>
       </div>
       <a href="/work/" class="button button--secondary">All work</a>
     </div>
     <div class="grid grid--3 grid--rows-40 reveal">
       {%- set headingTag = "h3" %}
       {%- for project in projects %}{% if loop.index <= 3 %}{% include "project-card.njk" %}{% endif %}{% endfor -%}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="feature feature--dark feature--wide-visual">
-      <div class="feature__content">
-        <p class="eyebrow eyebrow--on-dark">Apps &amp; AI</p>
-        <h2 class="heading heading--lg">Your workflow, turned into software.</h2>
-        <p class="lead lead--on-dark">
-          When off-the-shelf software doesn't fit, we build the tool that does — estimators, intake assistants,
-          dashboards — connected to what you already use.
-        </p>
-        <div><a href="/apps/" class="button button--light">See Apps &amp; AI pricing</a></div>
-      </div>
-      <div class="estimate">
-        <div class="estimate__header">
-          <p class="label label--on-dark">Estimate builder · sample</p>
-        </div>
-        <div class="estimate__notes">
-          Job notes: replace 50-gal water heater, haul away old unit, new expansion tank.
-        </div>
-        <dl class="estimate__lines">
-          <div class="estimate__line">
-            <dt>50-gal water heater, installed</dt>
-            <dd>$1,850</dd>
-          </div>
-          <div class="estimate__line">
-            <dt>Expansion tank</dt>
-            <dd>$185</dd>
-          </div>
-          <div class="estimate__line">
-            <dt>Haul-away &amp; disposal</dt>
-            <dd>$125</dd>
-          </div>
-          <div class="estimate__line estimate__line--total">
-            <dt>Total</dt>
-            <dd>$2,160</dd>
-          </div>
-        </dl>
-        <div class="cluster cluster--between">
-          <span class="chip chip--warning">
-            <span class="chip__dot"></span>
-            Draft — needs your review
-          </span>
-          <span class="estimate__send">
-            <svg class="icon icon--bold"
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <path d="M4 12l16-8-6 16-2.5-6.5z"></path>
-            </svg>
-            Review &amp; send
-          </span>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -476,7 +350,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 1</p>
         <h3 class="heading heading--sm">Audit or review</h3>
-        <p class="text text--muted">Websites and SEO start with a free Scouting Report. Apps start with a $500 workflow review.</p>
+        <p class="text text--muted">Free audit for websites and SEO. $500 workflow review for apps.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 2</p>
@@ -491,7 +365,7 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 4</p>
         <h3 class="heading heading--sm">Launch &amp; grow</h3>
-        <p class="text text--muted">Box Score tracks every call and form from day one. Monthly plans keep the work going.</p>
+        <p class="text text--muted">Website and SEO clients get Box Score from day one. Monthly plans keep the work going.</p>
       </li>
     </ol>
   </div>
@@ -503,16 +377,15 @@ description: "Websites, SEO and custom apps that help local businesses in Southe
       <p class="eyebrow eyebrow--on-dark">Free audit</p>
       <h2 class="heading heading--lg cta__title">Let's talk about your next customer.</h2>
       <p class="lead lead--on-dark cta__text">
-        Have a website? We'll run a Scouting Report: your score, the three things costing you calls, and how you stack
-        up against local competitors. No website yet? We'll show you who you're up against on Google.
+        Have a website? We'll run a Scouting Report: your score out of 100, the top three issues costing you calls, and how
+        you stack up against two local competitors. No website yet? We'll show you who you're up against on Google.
       </p>
       <p class="cta__person">
         {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
-        <span>You'll work directly with Jeremy.</span>
+        <span>Jeremy replies personally. No obligation.</span>
       </p>
       <div class="cluster cluster--center cta__actions">
-        <a href="/contact/" class="button button--light">Let's talk</a>
-        <a href="/services/" class="button button--ghost">Websites &amp; SEO pricing</a>
+        <a href="/contact/?need=free-audit" class="button button--light">Get a free audit</a>
       </div>
     </div>
   </div>
