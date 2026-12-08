@@ -20,3 +20,16 @@
   border: var(--hairline) solid var(--color-oat-input);
   border-radius: var(--radius-12);
 }
+
+/* On phones the text inside a product screenshot is too small to read, so the
+   takeaway is spelled out under it. The alt text carries it everywhere else. */
+.screenshot__caption {
+  display: none;
+  font-size: var(--font-size-14);
+  line-height: var(--leading-snug);
+  color: var(--color-text-muted);
+
+  @media (--viewport-phone) {
+    display: block;
+  }
+}

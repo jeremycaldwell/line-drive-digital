@@ -47,6 +47,14 @@ dd {
   outline-offset: 0.125rem;
 }
 
+/* Running text: no single word stranded on the last line */
+p,
+li,
+dd,
+figcaption {
+  text-wrap: pretty;
+}
+
 [hidden] {
   display: none !important;
 }

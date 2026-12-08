@@ -31,24 +31,6 @@ const projects = [
     alt: 'Business Finance Tracker app dashboard',
     category: 'ai',
   },
-  {
-    name: 'Box Score',
-    type: 'Client dashboard · Built in-house',
-    description:
-      'Every Website and SEO client gets it: leads, rankings, site health and what to do next, refreshed daily. Shown with sample data.',
-    image: 'images/product/box-score-work.jpg',
-    alt: 'Box Score client dashboard with sample data for a made-up plumbing business',
-    category: 'ai',
-  },
-  {
-    name: 'Scorecard',
-    type: 'Website audit tool · Built in-house',
-    description:
-      'Scores a site out of 100, finds what costs it calls and sizes up local competitors. It powers the free audit. Shown with sample data.',
-    image: 'images/product/scorecard.jpg',
-    alt: 'Scorecard website audit with sample data: a score of 64 out of 100 and a five-part breakdown',
-    category: 'ai',
-  },
 ];
 
 const escapeAttr = (text) =>

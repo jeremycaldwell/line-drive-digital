@@ -17,13 +17,33 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
           A website we build and run for you, and SEO that gets you found. Pick one or combine them. Both come with
           Box Score, your private dashboard, so you always see what you're getting. It all starts with a free audit.
         </p>
-        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="how-it-works" class="section section--band">
+<section id="scouting-report" class="section section--band">
+  <div class="container">
+    <div class="feature feature--wide-visual">
+      <div class="feature__content">
+        <p class="eyebrow">Start here · Free</p>
+        <h2 class="heading heading--lg">Free audit</h2>
+        <p class="lead">
+          Send us your website and we'll run a Scouting Report: your score out of 100, the top three issues costing
+          you calls, and how you stack up against two local competitors. No website yet? We'll show you who you're up
+          against on Google.
+        </p>
+        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
+      </div>
+      <figure class="stack">
+        {% image "images/product/scouting-report.jpg", "Sample Scouting Report for a made-up plumbing business: a score of 64 out of 100 and the top issues costing it calls", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 40rem" } %}
+        <figcaption class="screenshot__caption">Sample: a score of 64 out of 100. Top issue: all your services share one page.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section id="pricing" class="section section--band">
   <div class="container">
     <div class="grid grid--2">
       <div class="card">
@@ -32,143 +52,21 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
         <p class="text text--muted">
           A fast, SEO-first website designed, built, hosted and updated for you, for one monthly fee.
         </p>
-        <ul class="checklist">
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Design &amp; build</strong>
-                — built to rank in the towns you serve
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Hosting &amp; updates</strong>
-                — security, backups and content changes included
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Box Score included</strong>
-                — every call and form lead counted
-              </span>
-            </li>
-        </ul>
         <div class="card__footer">
-          <p class="price"><strong class="price__value">$175</strong> <span class="price__note">/ month</span></p>
-          <div><a href="#websites" class="button button--primary">See Website</a></div>
+          <p class="plan__price"><strong class="plan__amount">$175</strong> <span class="plan__unit">/ month</span></p>
+          <a href="#websites" class="link">What's included <span class="link__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
       <div class="card">
         <p class="eyebrow">SEO</p>
         <h3 class="heading heading--md">We get you found on Google</h3>
         <p class="text text--muted">
-          Every month we do the work that moves you up: new pages, Business Profile upkeep and the top fixes.
+          Every month we do the work that moves you up: new pages, Google Business Profile upkeep and the top fixes.
         </p>
-        <ul class="checklist">
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">The top fixes, done</strong>
-                — the highest-impact items, every month
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Service &amp; town pages</strong>
-                — for the jobs you want, where you want them
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Box Score included</strong>
-                — see what the work brought in
-              </span>
-            </li>
-        </ul>
         <div class="card__footer">
-          <p class="price"><strong class="price__value">From $250</strong> <span class="price__note">/ month</span></p>
-          <div><a href="#ongoing-seo" class="button button--primary">See SEO</a></div>
+          <p class="plan__price"><strong class="plan__amount">From $250</strong> <span class="plan__unit">/ month</span></p>
+          <a href="#ongoing-seo" class="link">What's included <span class="link__arrow" aria-hidden="true">→</span></a>
         </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="scouting-report" class="section section--band">
-  <div class="container">
-    <div class="grid grid--2">
-      <div class="plan">
-        <p class="eyebrow eyebrow--muted">Start here · Free</p>
-        <h3 class="heading heading--md">Free audit</h3>
-        <p class="plan__text">
-          Send us your website and we'll run a Scouting Report: your score out of 100, the top three issues costing
-          you calls, and how you stack up against two local competitors. No website yet? We'll show you who you're up
-          against on Google.
-        </p>
-        {% image "images/product/scouting-report.jpg", "Sample Scouting Report for a made-up plumbing business: a score of 64 out of 100 and the top issues costing it calls", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
-        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
-      </div>
-      <div class="plan">
-        <p class="eyebrow eyebrow--muted">Included with Website and SEO</p>
-        <h3 class="heading heading--md">Box Score</h3>
-        <p class="plan__text">
-          Your private dashboard, refreshed daily: the leads your site brings in, your rankings, a fresh Scorecard
-          audit each month, and a ranked list of what to do next.
-        </p>
-        {% image "images/product/box-score-leads.jpg", "Sample Box Score charts: leads by month rising from 11 to 31, and where visitors came from", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
-        <div><a href="#box-score" class="button button--secondary">Want only the dashboard? $75/month</a></div>
       </div>
     </div>
   </div>
@@ -258,7 +156,7 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </svg>
             <span>
               <strong class="checklist__term">Box Score included</strong>
-              — your private dashboard: calls, form leads, rankings, site health, a fresh Scorecard every month and a ranked list of what to do next
+              — see every lead your site brings in
             </span>
           </li>
           <li class="checklist__item">
@@ -272,15 +170,11 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
               <path d="M5 12.5l4.5 4.5L19 7.5"></path>
             </svg>
             <span>
-              <strong class="checklist__term">Social media integration</strong>
-              — your profiles connected to your site
+              <strong class="checklist__term">Social links</strong>
+              — your Facebook, Google and other profiles linked from your site
             </span>
           </li>
         </ul>
-        <div class="cluster">
-          <a href="/contact/?need=website" class="button button--primary">Talk about your site</a>
-          <a href="/work/" class="button button--secondary">See sites we've built</a>
-        </div>
       </div>
       <div class="stack reveal">
         <div class="plan">
@@ -294,42 +188,28 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             whenever you need them. Your site stays live as long as your subscription is active. 12-month minimum.
           </p>
           <p class="plan__note">
-            Prefer to own it? Pay $3,500 once, then $25/month for hosting and maintenance. Content updates billed as
-            needed. Box Score is included either way.
+            Prefer to own it? <a href="#one-time-build" class="link">See the one-time build</a>.
           </p>
         </div>
-        <div class="plan">
-          <p class="eyebrow eyebrow--muted">Want more calls, faster?</p>
-          <p class="plan__text">
-            Add <a href="#ongoing-seo" class="link">SEO</a> and we'll keep working your list every month: new
-            service and town pages, Business Profile upkeep and the top fixes, done for you.
-          </p>
+        <div class="cluster">
+          <a href="/contact/?need=website" class="button button--light">Talk about your site</a>
+          <a href="/work/" class="link">See sites we've built <span class="link__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="plans" class="section section--band">
+<section id="ongoing-seo" class="section section--band">
   <div class="container">
-    <div class="section-header">
-      <p class="eyebrow">SEO</p>
-      <h2 class="heading heading--lg section-header__title">Get found, and keep climbing.</h2>
-      <p class="lead section-header__lead">
-        SEO works on the site you have today or on one we build you. Each month we do the work and Box Score shows
-        what it brought in. Rather do the work yourself? Take the dashboard on its own.
-      </p>
-    </div>
-    <div class="grid grid--2 reveal">
-      <div id="ongoing-seo" class="plan plan--oat">
-        <p class="eyebrow eyebrow--muted">We do the work</p>
-        <h3 class="heading heading--md">SEO</h3>
-        <p class="plan__price">
-          <strong class="plan__amount">From $250</strong>
-          <span class="plan__unit">/ month</span>
+    <div class="feature feature--top">
+      <div class="feature__content">
+        <p class="eyebrow">SEO</p>
+        <h2 class="heading heading--lg">Get found, and keep climbing.</h2>
+        <p class="lead">
+          SEO works on the site you have today or on one we build you. Each month we do the work, and Box Score shows
+          what it brought in.
         </p>
-        <p class="plan__text">Everything in Box Score, plus we work your list every month and show you what it brought in.</p>
-        {% image "images/product/box-score-next-steps.jpg", "Sample Box Score list of what to do next, led by adding a Roseburg service page", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
         <ul class="checklist">
           <li class="checklist__item">
             <svg
@@ -343,7 +223,7 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </svg>
             <span>
               <strong class="checklist__term">The top items, done</strong>
-              — each month we take the highest-impact fixes from your list and do the work
+              — each month we take the highest-impact fixes from your Box Score list and do the work
             </span>
           </li>
           <li class="checklist__item">
@@ -377,17 +257,37 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </span>
           </li>
         </ul>
-        <p class="plan__note">Scoped in your free audit by how much you want worked each month. No long-term contract.</p>
-        <div><a href="/contact/?need=seo" class="button button--primary">Talk about SEO</a></div>
       </div>
-      <div id="box-score" class="plan plan--oat">
-        <p class="eyebrow eyebrow--muted">Just the dashboard</p>
-        <h3 class="heading heading--md">Box Score only</h3>
-        <p class="plan__price">
-          <strong class="plan__amount">$75</strong>
-          <span class="plan__unit">/ month</span>
+      <div class="stack reveal">
+        <figure class="stack">
+          {% image "images/product/box-score-next-steps.jpg", "Sample Box Score list of what to do next, led by adding a Roseburg service page", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
+          <figcaption class="screenshot__caption">Sample: the next step is a Roseburg service page.</figcaption>
+        </figure>
+        <div class="plan">
+          <p class="eyebrow eyebrow--muted">We do the work</p>
+          <p class="plan__price">
+            <strong class="plan__amount">From $250</strong>
+            <span class="plan__unit">/ month</span>
+          </p>
+          <p class="plan__text">Your Box Score dashboard, plus we work your fix list every month.</p>
+          <p class="plan__note">Scoped in your free audit by how much you want worked each month. No long-term contract.</p>
+        </div>
+        <div><a href="/contact/?need=seo" class="button button--light">Talk about SEO</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="box-score" class="section section--band">
+  <div class="container">
+    <div class="feature feature--top">
+      <div class="feature__content">
+        <p class="eyebrow">Box Score · included with both</p>
+        <h2 class="heading heading--lg">See what the work brings in.</h2>
+        <p class="lead">
+          Your private dashboard, refreshed daily. It comes with Website and SEO. Keeping your own site and doing the
+          work yourself? Take it on its own.
         </p>
-        <p class="plan__text">Your private dashboard: what your website brings in, and what to fix next.</p>
         <ul class="checklist">
           <li class="checklist__item">
             <svg
@@ -450,36 +350,47 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </span>
           </li>
         </ul>
-        <p class="plan__note">Already included with Website and SEO.</p>
-        <div><a href="/contact/?need=box-score" class="button button--primary">Get Box Score</a></div>
+      </div>
+      <div class="stack reveal">
+        <figure class="stack">
+          {% image "images/product/box-score-leads.jpg", "Sample Box Score charts: leads by month rising from 11 to 31, and where visitors came from", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
+          <figcaption class="screenshot__caption">Sample: leads by month, rising from 11 to 31.</figcaption>
+        </figure>
+        <div class="plan">
+          <p class="eyebrow eyebrow--muted">On its own</p>
+          <p class="plan__price">
+            <strong class="plan__amount">$75</strong>
+            <span class="plan__unit">/ month</span>
+          </p>
+          <p class="plan__note">Already included with Website and SEO.</p>
+        </div>
+        <div><a href="/contact/?need=box-score" class="button button--light">Get Box Score</a></div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="seo" class="section section--band">
+<section id="other-options" class="section section--band">
   <div class="container">
-    <div class="feature feature--top">
-      <div class="feature__content">
-        <p class="eyebrow">Optional · SEO Growth Starter</p>
-        <h2 class="heading heading--lg">New to Google? Start with a one-time setup.</h2>
-        <p class="lead">
-          Every account set up properly, a full audit of your site, a look at who outranks you locally, and your next
-          steps in order.
-        </p>
-        <p class="text text--muted">
-          Before a new website, it becomes the plan for the build. With a site you're keeping, it tells you exactly
-          what to fix.
-        </p>
-        {% image "images/product/seo-growth-starter.jpg", "Sample SEO Growth Starter report comparing a made-up plumbing business with three local competitors, with its first three steps", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
-        <div><a href="/contact/?need=seo-growth-starter" class="button button--primary">Get the Growth Starter</a></div>
-      </div>
-      <div class="reveal">
-        <div class="plan">
-          <p class="eyebrow eyebrow--muted">One-time setup</p>
+    <div class="section-header">
+      <p class="eyebrow">Other options</p>
+      <h2 class="heading heading--lg section-header__title">Need something different?</h2>
+      <p class="lead section-header__lead">
+        Get a full plan before you start, or own your site outright.
+      </p>
+    </div>
+    <div class="stack stack--24 reveal">
+      <div id="seo" class="feature feature--top">
+        <div class="feature__content">
+          <p class="eyebrow eyebrow--muted">Optional · one-time setup</p>
+          <h3 class="heading heading--md">SEO Growth Starter</h3>
           <p class="plan__price">
             <strong class="plan__amount">$500</strong>
-            <span class="plan__unit">one-time fee</span>
+            <span class="plan__unit">one-time</span>
+          </p>
+          <p class="plan__text">
+            A full plan after your free audit: every page checked, your Google accounts set up with you, a look at who
+            outranks you locally, and your next steps in order.
           </p>
           <ul class="checklist">
             <li class="checklist__item">
@@ -559,25 +470,34 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </li>
           </ul>
           <p class="plan__note">
-            Google requires you, the owner, to verify your Business Profile and accept the terms on each account. We
-            set everything up together and walk you through each step. Updates to your Facebook, Instagram, Yelp, Angi
-            and other profiles are available for an additional fee.
+            Google requires you, the owner, to verify your Business Profile and accept the terms on each account. We set
+            everything up together and walk you through each step. Updates to your Facebook, Instagram, Yelp, Angi and
+            other profiles are available for an additional fee.
+          </p>
+          <div><a href="/contact/?need=seo-growth-starter" class="button button--light">Get the Growth Starter</a></div>
+        </div>
+        <figure class="stack">
+          {% image "images/product/seo-growth-starter.jpg", "Sample SEO Growth Starter report comparing a made-up plumbing business with three local competitors, with its first three steps", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
+          <figcaption class="screenshot__caption">Sample: your business next to three local competitors, with your first three steps.</figcaption>
+        </figure>
+      </div>
+      <div id="one-time-build" class="feature">
+        <div class="feature__content">
+          <p class="eyebrow eyebrow--muted">Own it</p>
+          <h3 class="heading heading--md">One-time website build</h3>
+          <p class="plan__text">
+            The same site we build on the monthly plan, and it's yours. Then $25/month for hosting and maintenance.
+            Content updates are billed as needed. Box Score is included.
           </p>
         </div>
+        <div class="stack">
+          <p class="plan__price">
+            <strong class="plan__amount">$3,500</strong>
+            <span class="plan__unit">once</span>
+          </p>
+          <div><a href="/contact/?need=one-time-website-build" class="button button--light">Ask about owning it</a></div>
+        </div>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    <div class="cta reveal">
-      <p class="eyebrow eyebrow--on-dark">Apps &amp; AI</p>
-      <h2 class="heading heading--lg cta__title">Need a tool built around how you work?</h2>
-      <p class="lead lead--on-dark cta__text">
-        Estimate builders, after-hours intake, job dashboards and automations, starting with a $500 workflow review. Fixed prices, agreed before any work starts.
-      </p>
-      <div class="cta__actions"><a href="/apps/" class="button button--light">See Apps &amp; AI pricing</a></div>
     </div>
   </div>
 </section>
@@ -592,11 +512,40 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
       <div class="faq">
         <details class="faq__item">
           <summary class="faq__question">
+            <span>What does it cost?</span>
+            <span class="faq__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="faq__answer">
+            The Scouting Report is free. The SEO Growth Starter is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. Keeping your current site: SEO starts at $250/month, scoped in your free audit, and Box Score on its own is $75/month. Website and SEO both include Box Score. Apps &amp; AI work is priced separately on the <a href="/apps/" class="link">Apps &amp; AI page</a>.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Monthly or one-time: which website option is right for me?</span>
+            <span class="faq__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="faq__answer">
+            The monthly plan keeps your upfront cost low and bundles everything into one predictable fee. The one-time
+            option costs more upfront, but the website is yours and your monthly cost drops to $25 for hosting and
+            maintenance. We'll help you pick in your free audit.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
             <span>Do I need a new website?</span>
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
             Not always. Your free audit tells you whether your current site can be fixed or whether a new one will pay off faster. If it can be fixed, the <a href="#seo" class="link">SEO Growth Starter</a> and <a href="#ongoing-seo" class="link">SEO</a> may be all you need.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>What's the difference between the free audit, the Growth Starter and Box Score?</span>
+            <span class="faq__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="faq__answer">
+            The <a href="#scouting-report" class="link">free audit</a> is a Scouting Report: your score out of 100, the top three issues costing you calls and two local competitors. The <a href="#seo" class="link">SEO Growth Starter</a> ($500 one-time) is a full Scorecard of every page, your Google accounts set up with you, three competitors and a three-step roadmap. <a href="#box-score" class="link">Box Score</a> is your private dashboard, and it runs a fresh Scorecard every month.
           </p>
         </details>
         <details class="faq__item">
@@ -626,26 +575,6 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             SEO is measured in months, not days. We set honest expectations in your audit, and Box Score shows your progress every month.
           </p>
         </details>
-        <details class="faq__item">
-          <summary class="faq__question">
-            <span>What does it cost?</span>
-            <span class="faq__icon" aria-hidden="true"></span>
-          </summary>
-          <p class="faq__answer">
-            The Scouting Report is free. The SEO Growth Starter is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. Keeping your current site: Box Score only is $75/month and SEO starts at $250/month, scoped in your free audit. Website and SEO both include Box Score. Custom apps and AI tools are priced separately on the <a href="/apps/" class="link">Apps &amp; AI page</a>.
-          </p>
-        </details>
-        <details class="faq__item">
-          <summary class="faq__question">
-            <span>Monthly or one-time: which website option is right for me?</span>
-            <span class="faq__icon" aria-hidden="true"></span>
-          </summary>
-          <p class="faq__answer">
-            The monthly plan keeps your upfront cost low and bundles everything into one predictable fee. The one-time
-            option costs more upfront, but the website is yours and your monthly cost drops to $25 for hosting and
-            maintenance. We'll help you pick in your free audit.
-          </p>
-        </details>
       </div>
     </div>
   </div>
@@ -656,11 +585,12 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
     <div class="cta reveal">
       <p class="eyebrow eyebrow--on-dark">Not sure where to start?</p>
       <h2 class="heading heading--lg cta__title">Start with a free audit.</h2>
-      <p class="lead lead--on-dark cta__text">
-        Have a website? We'll run a Scouting Report: your score, the top three issues costing you calls, and how you
-        stack up against local competitors. Starting from scratch? We'll show you who you're up against on Google.
+      <p class="lead lead--on-dark cta__text">Send us your site. We'll send back your score and what to fix first.</p>
+      <p class="cta__person">
+        {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
+        <span>Jeremy replies personally. No obligation.</span>
       </p>
-      <div class="cta__actions"><a href="/contact/?need=free-audit" class="button button--light">Let's talk</a></div>
+      <div class="cta__actions"><a href="/contact/?need=free-audit" class="button button--light">Get a free audit</a></div>
     </div>
   </div>
 </section>

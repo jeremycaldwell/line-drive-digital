@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "About Jeremy Caldwell | Web Developer in Sutherlin, OR"
 title: About
-description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of web development experience."
+description: "Jeremy Caldwell brings 20 years of web development to local businesses in Sutherlin, Roseburg and Southern Oregon."
 ---
 
 <section class="section section--intro">
@@ -32,7 +32,7 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
         <p class="eyebrow">Who you'll work with</p>
         <h2 class="heading heading--lg">Advice is easy. We build the thing.</h2>
         <p class="lead">
-          I've spent 20 years building websites and web applications — from large enterprise and organizational
+          I've spent 20 years building websites and web applications, from large enterprise and organizational
           platforms to sites for small local businesses. Line Drive Digital is where that experience goes to work for
           businesses in my own community.
         </p>
@@ -40,8 +40,8 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
           You talk directly with the person building your site or tool. No account managers, no handoffs, no jargon.
         </p>
         <div class="cluster">
-          <a href="/work/" class="button button--secondary">See our work</a>
-          <a href="/services/" class="button button--secondary">Websites &amp; SEO pricing</a>
+          <a href="/work/" class="link">See our work <span class="link__arrow" aria-hidden="true">→</span></a>
+          <a href="/services/" class="link">Websites &amp; SEO pricing <span class="link__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
     </div>
@@ -62,8 +62,7 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
       <svg
         class="trajectory"
         viewBox="0 0 400 240"
-        role="img"
-        aria-label="Illustration: a straight rising trajectory ending in a node"
+        aria-hidden="true"
       >
         <circle class="trajectory__sun" cx="330" cy="150" r="130"></circle>
         <path class="trajectory__path" pathLength="1" d="M20 210 L340 60"></path>
@@ -89,11 +88,11 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Measured</h3>
-        <p class="text text--muted">Website and SEO clients get Box Score, a private dashboard that tracks every call and form lead from day one.</p>
+        <p class="text text--muted">Website and SEO clients get Box Score, your private dashboard: form leads, website calls and Google profile calls, refreshed daily.</p>
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Honest about AI</h3>
-        <p class="text text--muted">We'll tell you when a tool isn't worth it.</p>
+        <p class="text text--muted">We'll tell you when a tool isn't worth it, and nothing AI writes goes out without your OK.</p>
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Built to last</h3>
@@ -101,11 +100,13 @@ description: "Line Drive Digital is a Sutherlin, Oregon studio with 20 years of 
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Local</h3>
-        <p class="text text--muted">Sutherlin, Roseburg and Southern Oregon — happy to meet in person.</p>
+        <p class="text text--muted">Sutherlin, Roseburg and Southern Oregon. Happy to meet in person.</p>
       </li>
       <li class="card card--cta">
         <h3 class="heading heading--sm">Sound like a fit?</h3>
-        <div><a href="/contact/" class="button button--primary">Let's talk</a></div>
+        <p class="text text--muted">Jeremy replies personally. No obligation.</p>
+        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
+        <a href="/contact/?need=workflow-review" class="link">Or book a $500 workflow review <span class="link__arrow" aria-hidden="true">→</span></a>
       </li>
     </ul>
   </div>

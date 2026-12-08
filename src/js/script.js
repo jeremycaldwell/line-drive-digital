@@ -75,7 +75,7 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * Live mockups (hero lead inbox, estimate builder). Each runs on its own
+   * Live mockup (hero lead inbox). Each runs on its own
    * clock that only advances while it is on screen, its tab is in front,
    * reduced motion is off, and its Pause button has not been pressed, so
    * pausing freezes every pending step and Play resumes exactly where it
@@ -252,203 +252,6 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * Estimate builder: once on screen, it builds one estimate from job notes,
-   * then stops. The notes come in word by word, each line item appears with
-   * its price counting up, the total adds up, the draft waits for review,
-   * then "Review & send" is pressed and it's sent. When it's done, the Pause
-   * button becomes Replay, which builds the next job's estimate. Always three
-   * line items, and the notes box keeps its height, so the card never changes
-   * size.
-   */
-  const estimate = document.querySelector('.estimate');
-
-  if (estimate && canAnimate) {
-    const notes = estimate.querySelector('.estimate__notes');
-    const lines = [...estimate.querySelectorAll('.estimate__line')];
-    const items = lines.slice(0, 3);
-    const total = lines[3].querySelector('dd');
-    const chip = estimate.querySelector('.chip');
-    const send = estimate.querySelector('.estimate__send');
-    // Wrap the button's text in a span so it can fade on its own
-    const sendLabel = document.createElement('span');
-    const sendText = [...send.childNodes].findLast(
-      (n) => n.nodeType === 3 && n.textContent.trim(),
-    );
-    sendLabel.textContent = sendText.textContent.trim();
-    sendText.replaceWith(sendLabel);
-    const money = (n) => `$${Math.round(n).toLocaleString('en-US')}`;
-    const jobs = [
-      [
-        'Job notes: AC not cooling, replace capacitor, recharge, clean coils.',
-        [
-          ['Capacitor replacement', 245],
-          ['Refrigerant recharge (2 lb)', 320],
-          ['Coil cleaning', 150],
-        ],
-      ],
-      [
-        'Job notes: roof valley leak, replace 12 shingles, reseal two vents.',
-        [
-          ['Valley flashing repair', 640],
-          ['Shingle replacement (12)', 360],
-          ['Vent boot reseal (2)', 180],
-        ],
-      ],
-      [
-        'Job notes: kitchen drain clogged, camera inspection, new P-trap.',
-        [
-          ['Drain clearing', 225],
-          ['Camera inspection', 175],
-          ['P-trap replacement', 95],
-        ],
-      ],
-      [
-        'Job notes: replace 50-gal water heater, haul away old unit, new expansion tank.',
-        [
-          ['50-gal water heater, installed', 1850],
-          ['Expansion tank', 185],
-          ['Haul-away & disposal', 125],
-        ],
-      ],
-    ];
-    let next = 0;
-
-    // Count a price up over 0.5s in clock steps (so it pauses too)
-    const countUp = (later, el, to, from = 0) => {
-      for (let step = 1; step <= 5; step += 1) {
-        later(step * 100, () => {
-          el.textContent = money(from + ((to - from) * step) / 5);
-        });
-      }
-    };
-
-    liveFeed(estimate, 'estimate builder', 1500, (later, toggle) => {
-      estimate.querySelector('.estimate__header').append(toggle);
-      notes.style.minHeight = `${notes.offsetHeight}px`;
-
-      // Shown in place of Pause once an estimate is sent
-      const replay = document.createElement('button');
-      replay.type = 'button';
-      replay.className = 'live-toggle live-toggle--replay';
-      replay.setAttribute('aria-label', 'Replay estimate builder');
-      replay.innerHTML =
-        '<svg class="icon icon--bold icon--round" width="12" height="12" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6"></path><path d="M4 4v4.5h4.5"></path></svg>Replay';
-
-      const build = () => {
-        const [text, rows] = jobs[next % jobs.length];
-        next += 1;
-        let at = 0;
-
-        // Clear the last estimate
-        [notes, ...items, lines[3], send].forEach((el) =>
-          el.animate(
-            { opacity: [1, 0] },
-            {
-              duration: 250,
-              fill: 'forwards',
-            },
-          ),
-        );
-        later((at += 300), () => {
-          notes.getAnimations().forEach((a) => a.cancel());
-          lines[3].getAnimations().forEach((a) => a.cancel());
-          chip.getAnimations().forEach((a) => a.cancel());
-          sendLabel.textContent = 'Review & send';
-          notes.textContent = '';
-          total.textContent = money(0);
-          setChip(chip, 'Writing estimate…', '');
-        });
-
-        // Notes come in word by word
-        text.split(' ').forEach((word, i) => {
-          later((at += 150), () => {
-            notes.textContent += `${i ? ' ' : ''}${word}`;
-          });
-        });
-
-        // Line items, one at a time, prices counting up
-        let sum = 0;
-        rows.forEach(([desc, price], i) => {
-          later((at += 1200), () => {
-            const line = items[i];
-            line.getAnimations().forEach((a) => a.cancel());
-            line.querySelector('dt').textContent = desc;
-            const dd = line.querySelector('dd');
-            dd.textContent = money(0);
-            line.animate(
-              { opacity: [0, 1], transform: ['translateX(-0.5rem)', 'none'] },
-              { duration: 350, easing },
-            );
-            countUp(later, dd, price);
-            const before = sum;
-            sum += price;
-            countUp(later, total, sum, before);
-          });
-        });
-
-        // Draft ready, then reviewed and sent
-        later((at += 1200), () =>
-          setChip(chip, 'Draft — needs your review', 'warning'),
-        );
-        later((at += 1000), () => {
-          send.getAnimations().forEach((a) => a.cancel());
-          send.animate(
-            { opacity: [0, 1], transform: ['translateY(0.25rem)', 'none'] },
-            { duration: 350, easing },
-          );
-        });
-        later((at += 2500), () => {
-          send.animate(
-            { transform: ['none', 'scale(0.92)', 'none'] },
-            { duration: 300, easing },
-          );
-        });
-        // Once the press lands: button reads "Sent", draft status fades out
-        later((at += 500), () => {
-          sendLabel.animate(
-            { opacity: [1, 0] },
-            { duration: 150, fill: 'forwards' },
-          );
-          chip.animate(
-            { opacity: [1, 0] },
-            { duration: 250, fill: 'forwards' },
-          );
-        });
-        // Label swaps while hidden; button narrows to fit, then "Sent" fades in
-        later((at += 150), () => {
-          const from = send.offsetWidth;
-          sendLabel.textContent = 'Sent';
-          const to = send.offsetWidth;
-          send.animate(
-            { width: [`${from}px`, `${to}px`] },
-            { duration: 300, easing },
-          );
-          sendLabel.getAnimations().forEach((a) => a.cancel());
-          sendLabel.animate(
-            { opacity: [0, 1], transform: ['translateY(0.25rem)', 'none'] },
-            { duration: 250, delay: 100, easing, fill: 'backwards' },
-          );
-        });
-
-        // Done: swap Pause for Replay (keeping focus on the control)
-        later((at += 1350), () => {
-          const hadFocus = document.activeElement === toggle;
-          toggle.replaceWith(replay);
-          if (hadFocus) replay.focus();
-        });
-      };
-
-      replay.addEventListener('click', () => {
-        replay.replaceWith(toggle);
-        toggle.focus();
-        build();
-      });
-
-      build();
-    });
-  }
-
-  /**
    * Homepage search mockup: once its card is half in view (with the rank
    * chart behind it), the query types itself in, then the result rises in.
    * Plays once. Without JS or with reduced motion the finished search shows.
@@ -494,6 +297,8 @@ window.addEventListener('DOMContentLoaded', () => {
    * switch instantly.
    */
   const filters = document.querySelectorAll('[data-filter]');
+  // Filters only work with JS, so they stay hidden until it runs
+  filters[0]?.parentElement.removeAttribute('hidden');
   const projects = filters.length
     ? document.querySelectorAll('article[data-cat]')
     : [];
@@ -576,6 +381,9 @@ window.addEventListener('DOMContentLoaded', () => {
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
       error.hidden = true;
+      // A double tap on a slow connection would send the form twice
+      const submit = form.querySelector('[type="submit"]');
+      submit.disabled = true;
       try {
         const response = await fetch('/', {
           method: 'POST',
@@ -591,6 +399,8 @@ window.addEventListener('DOMContentLoaded', () => {
         document.getElementById('sent-heading').focus();
       } catch {
         error.hidden = false;
+      } finally {
+        submit.disabled = false;
       }
     });
 

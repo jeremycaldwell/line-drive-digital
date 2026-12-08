@@ -59,4 +59,9 @@
   &__actions {
     margin-top: var(--space-8);
   }
+
+  /* On the dark panel the white button stands out without an edge */
+  &:not(.cta--light) .button--light {
+    box-shadow: none;
+  }
 }

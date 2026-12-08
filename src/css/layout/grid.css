@@ -47,6 +47,11 @@
     align-items: center;
   }
 
+  /* Cards keep their own height instead of stretching to the tallest */
+  &--start {
+    align-items: start;
+  }
+
   @media (--viewport-tablet-down) {
     &--2,
     &--3,

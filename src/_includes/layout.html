@@ -51,6 +51,158 @@
             "founder": { "@type": "Person", "name": "{{ site.founder }}" },
             "areaServed": [{% for place in site.serviceArea %}{ "@type": "Place", "name": "{{ place }}, OR" }{% unless forloop.last %}, {% endunless %}{% endfor %}],
             "sameAs": ["{{ site.googleMaps }}"],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Websites, SEO, Apps & AI",
+              "itemListElement": [
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Free audit (Scouting Report)",
+                    "url": "{{ site.url }}/services/#scouting-report",
+                    "description": "Score out of 100, the top three issues costing you calls, and a comparison with two local competitors."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 0
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Website",
+                    "url": "{{ site.url }}/services/#websites",
+                    "description": "Design, build, hosting, security, backups, content updates and Box Score. 12-month minimum."
+                  },
+                  "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 175,
+                    "unitCode": "MON"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "One-time website build",
+                    "url": "{{ site.url }}/services/#one-time-build",
+                    "description": "The same site, yours to own, then $25/month for hosting and maintenance. Box Score included."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 3500
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SEO",
+                    "url": "{{ site.url }}/services/#ongoing-seo",
+                    "description": "Top fixes each month, service and town pages, Google Business Profile upkeep and Box Score. Scoped in the free audit, no long-term contract."
+                  },
+                  "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "priceCurrency": "USD",
+                    "minPrice": 250,
+                    "unitCode": "MON"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Box Score",
+                    "url": "{{ site.url }}/services/#box-score",
+                    "description": "Private dashboard refreshed daily: leads, rankings and traffic, site health, a monthly Scorecard and what to do next. Included with Website and SEO."
+                  },
+                  "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 75,
+                    "unitCode": "MON"
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "SEO Growth Starter",
+                    "url": "{{ site.url }}/services/#seo",
+                    "description": "One-time setup: Scorecard audit, Google Business Profile, Analytics and Search Console, three-competitor analysis and a three-step SEO roadmap."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 500
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Workflow review",
+                    "url": "{{ site.url }}/apps/",
+                    "description": "Written plan for the work worth automating. Credited toward a build within 60 days."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "price": 500
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Quick tool or automation",
+                    "url": "{{ site.url }}/apps/",
+                    "description": "Fixed price, agreed before work starts."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "minPrice": 750,
+                    "maxPrice": 2000
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Custom app",
+                    "url": "{{ site.url }}/apps/",
+                    "description": "Fixed price, agreed before work starts."
+                  },
+                  "priceSpecification": {
+                    "@type": "PriceSpecification",
+                    "priceCurrency": "USD",
+                    "minPrice": 2500,
+                    "maxPrice": 7500
+                  }
+                },
+                {
+                  "@type": "Offer",
+                  "itemOffered": {
+                    "@type": "Service",
+                    "name": "Hosting and support for your tools",
+                    "url": "{{ site.url }}/apps/",
+                    "description": "Hosting and support for tools we build."
+                  },
+                  "priceSpecification": {
+                    "@type": "UnitPriceSpecification",
+                    "priceCurrency": "USD",
+                    "minPrice": 50,
+                    "unitCode": "MON"
+                  }
+                }
+              ]
+            },
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "{{ site.city }}",
@@ -85,7 +237,7 @@
             <a href="/apps/" class="nav__link"{% if page.url == '/apps/' %} aria-current="page"{% endif %}>Apps &amp; AI</a>
             <a href="/work/" class="nav__link"{% if page.url == '/work/' %} aria-current="page"{% endif %}>Work</a>
             <a href="/about/" class="nav__link"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
-            <a href="/contact/" class="button button--primary button--small"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Let's talk</a>
+            <a href="/contact/" class="button button--secondary button--small"{% if page.url == '/contact/' %} aria-current="page"{% endif %}>Let's talk</a>
           </nav>
         </div>
       </header>
@@ -103,7 +255,7 @@
                 {%- include "svg/logo.svg" -%}
               </a>
               <p class="footer__about">
-                Websites, SEO and custom apps for local businesses. Based in Sutherlin, Oregon.
+                Websites, SEO, apps and AI for local businesses. Based in Sutherlin, Oregon.
               </p>
             </div>
             <div class="footer__column">

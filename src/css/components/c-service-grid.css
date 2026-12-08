@@ -4,7 +4,7 @@
 
 .service-grid {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: var(--hairline);
   margin-bottom: var(--space-16);
   border: var(--hairline) solid var(--color-oat-line);
@@ -32,5 +32,20 @@
       background: var(--color-oat-tint);
       color: var(--color-text);
     }
+  }
+
+  /* Name over its price: each tile says what it costs, not just what it is */
+  &__name {
+    margin-top: auto;
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  &__price {
+    display: block;
+    margin-top: var(--space-4);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-text-muted);
   }
 }

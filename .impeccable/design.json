@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T00:00:00Z",
+  "title": "Design System: Line Drive Digital",
+  "extensions": {
+    "colorMeta": {
+      "line-drive-orange": {
+        "role": "primary",
+        "displayName": "Line Drive Orange",
+        "canonical": "#d66733",
+        "tonalRamp": [
+          "oklch(25% 0.05 45)",
+          "oklch(35% 0.08 45)",
+          "oklch(45% 0.11 45)",
+          "oklch(55% 0.14 45)",
+          "oklch(64% 0.16 45)",
+          "oklch(74% 0.12 45)",
+          "oklch(85% 0.07 45)",
+          "oklch(95% 0.02 45)"
+        ]
+      },
+      "line-drive-orange-text": {
+        "role": "primary",
+        "displayName": "Line Drive Orange Text",
+        "canonical": "#a64f12"
+      },
+      "line-drive-orange-deep": {
+        "role": "primary",
+        "displayName": "Line Drive Orange Deep",
+        "canonical": "#8f430f"
+      },
+      "saddle-brown": {
+        "role": "secondary",
+        "displayName": "Saddle Brown",
+        "canonical": "#3b281d",
+        "tonalRamp": [
+          "oklch(15% 0.02 50)",
+          "oklch(27% 0.03 50)",
+          "oklch(38% 0.035 50)",
+          "oklch(50% 0.035 50)",
+          "oklch(62% 0.03 50)",
+          "oklch(74% 0.025 50)",
+          "oklch(86% 0.015 50)",
+          "oklch(95% 0.006 50)"
+        ]
+      },
+      "dugout": {
+        "role": "secondary",
+        "displayName": "Dugout",
+        "canonical": "#211006"
+      },
+      "dugout-raised": {
+        "role": "secondary",
+        "displayName": "Dugout Raised",
+        "canonical": "#2b170c"
+      },
+      "oat": {
+        "role": "neutral",
+        "displayName": "Oat",
+        "canonical": "#f7f4f1",
+        "tonalRamp": [
+          "oklch(20% 0.008 60)",
+          "oklch(32% 0.008 60)",
+          "oklch(45% 0.008 60)",
+          "oklch(58% 0.008 60)",
+          "oklch(70% 0.008 60)",
+          "oklch(82% 0.008 60)",
+          "oklch(92% 0.008 60)",
+          "oklch(97% 0.005 60)"
+        ]
+      },
+      "oat-hover": {
+        "role": "neutral",
+        "displayName": "Oat Hover",
+        "canonical": "#eee8e2"
+      },
+      "oat-line": {
+        "role": "neutral",
+        "displayName": "Oat Line",
+        "canonical": "#ece7e2"
+      },
+      "oat-input": {
+        "role": "neutral",
+        "displayName": "Oat Input",
+        "canonical": "#e6e0da"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#000000"
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#595959"
+      },
+      "ink-subtle": {
+        "role": "neutral",
+        "displayName": "Ink Subtle",
+        "canonical": "#919191"
+      },
+      "on-dark-muted": {
+        "role": "neutral",
+        "displayName": "Dugout Mist",
+        "canonical": "#d9cfc8"
+      },
+      "success": {
+        "role": "status",
+        "displayName": "Success",
+        "canonical": "#1e681d"
+      },
+      "warning": {
+        "role": "status",
+        "displayName": "Warning",
+        "canonical": "#8b6900"
+      },
+      "danger": {
+        "role": "status",
+        "displayName": "Danger",
+        "canonical": "#99001c"
+      },
+      "field-line": {
+        "role": "neutral",
+        "displayName": "Field Line",
+        "canonical": "#958a82"
+      },
+      "on-dark-subtle": {
+        "role": "neutral",
+        "displayName": "Dugout Dust",
+        "canonical": "#c9bfb8"
+      },
+      "success-dot": {
+        "role": "status",
+        "displayName": "Success Dot",
+        "canonical": "#288a26"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Homepage hero only; 2.875rem on tablet and below."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Page titles and major section heads; 2.25rem on tablet and below."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Card and feature headings."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Sub-heads inside cards and lists."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "The one paragraph under a heading, in Ink Muted."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "eyebrow": {
+        "displayName": "Eyebrow",
+        "purpose": "Uppercase mono label above a heading, in Line Drive Orange Text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Uppercase mono captions inside mockups and screenshots."
+      }
+    },
+    "shadows": [
+      {
+        "name": "button-highlight",
+        "value": "inset 0 0.0625rem 0 rgba(255, 255, 255, 0.08)",
+        "purpose": "1px top highlight on the primary button. Not elevation; the system has no drop shadows."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.2, 0.7, 0.3, 1)",
+        "purpose": "Default easing for entrances (heading lines, rises)."
+      },
+      {
+        "name": "ease-pop",
+        "value": "cubic-bezier(0.3, 1.6, 0.5, 1)",
+        "purpose": "Overshoot for small pops (toasts, mockup items)."
+      },
+      {
+        "name": "float",
+        "value": "1rem, 2.4s ease-in-out, 2 iterations alternate",
+        "purpose": "Decor circles float up and back once when their panel scrolls into view, then settle within 5s."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "phone",
+        "value": "max-width: 37.5rem"
+      },
+      {
+        "name": "tablet-down",
+        "value": "max-width: 56.25rem"
+      },
+      {
+        "name": "medium",
+        "value": "56.3125rem to 75rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Saddle Brown pill for the one main action in view.",
+      "html": "<a href=\"#\" class=\"ds-btn ds-btn-primary\">Get a free audit</a>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 1rem 1.5rem; border: 0; border-radius: 624.9375rem; font-family: inter, arial, sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: -0.0125rem; text-decoration: none; cursor: pointer; } .ds-btn:focus-visible { outline: 2px solid #3b281d; outline-offset: 2px; } .ds-btn-primary { background: #3b281d; color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } .ds-btn-primary:hover { background: #4d3628; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Oat pill for secondary actions on white.",
+      "html": "<a href=\"#\" class=\"ds-btn-secondary\">See our work</a>",
+      "css": ".ds-btn-secondary { display: inline-flex; align-items: center; min-height: 3rem; padding: 1rem 1.5rem; border-radius: 624.9375rem; background: #f7f4f1; color: #000; font-family: inter, arial, sans-serif; font-size: 1rem; font-weight: 600; text-decoration: none; } .ds-btn-secondary:hover { background: #eee8e2; } .ds-btn-secondary:focus-visible { outline: 2px solid #3b281d; outline-offset: 2px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Translucent pill for secondary actions on Dugout.",
+      "html": "<div class=\"ds-ghost-wrap\"><a href=\"#\" class=\"ds-btn-ghost\">Websites &amp; SEO pricing</a></div>",
+      "css": ".ds-ghost-wrap { padding: 1.5rem; background: #211006; border-radius: 1rem; } .ds-btn-ghost { display: inline-flex; align-items: center; min-height: 3rem; padding: 1rem 1.5rem; border-radius: 624.9375rem; background: rgba(255,255,255,0.1); color: #fff; font-family: inter, arial, sans-serif; font-size: 1rem; font-weight: 600; text-decoration: none; } .ds-btn-ghost:hover { background: rgba(255,255,255,0.08); } .ds-btn-ghost:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
+    },
+    {
+      "name": "Field",
+      "kind": "input",
+      "refersTo": "field-input",
+      "description": "Label over a white 12px-rounded input with a Field Line edge and a Saddle Brown focus outline.",
+      "html": "<label class=\"ds-field\"><span class=\"ds-field-label\">Phone</span><input class=\"ds-field-input\" type=\"tel\" placeholder=\"(541) 555-0123\"></label>",
+      "css": ".ds-field { display: grid; gap: 0.5rem; font-family: inter, arial, sans-serif; } .ds-field-label { font-size: 0.875rem; font-weight: 500; } .ds-field-input { min-height: 3.25rem; padding: 1rem; border: 1px solid #958a82; border-radius: 0.75rem; background: #fff; font: inherit; font-size: 1rem; color: #000; } .ds-field-input:focus { outline: 2px solid #3b281d; outline-offset: 2px; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Semibold links; current page gets an orange underline.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#\" class=\"ds-nav-link\" aria-current=\"page\">Websites &amp; SEO</a><a href=\"#\" class=\"ds-nav-link\">Apps &amp; AI</a><a href=\"#\" class=\"ds-nav-link\">Work</a><a href=\"#\" class=\"ds-nav-link\">About</a></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 2rem; font-family: inter, arial, sans-serif; } .ds-nav-link { font-size: 0.875rem; font-weight: 600; letter-spacing: -0.0187rem; color: #000; text-decoration: none; } .ds-nav-link:hover { color: #595959; } .ds-nav-link:focus-visible { outline: 2px solid #3b281d; outline-offset: 2px; } .ds-nav-link[aria-current='page'] { text-decoration: underline; text-decoration-color: #d66733; text-decoration-thickness: 2px; text-underline-offset: 0.375rem; }"
+    },
+    {
+      "name": "Status Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "White pill with a colored dot, used for statuses in mockups.",
+      "html": "<span class=\"ds-chip ds-chip-success\"><span class=\"ds-chip-dot\"></span>Booked</span>",
+      "css": ".ds-chip { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.25rem 0.5rem; border-radius: 624.9375rem; background: #fff; font-family: inter, arial, sans-serif; font-size: 0.75rem; font-weight: 600; white-space: nowrap; color: #000; } .ds-chip-dot { width: 0.375rem; height: 0.375rem; border-radius: 50%; background: currentcolor; } .ds-chip-success { color: #1e681d; } .ds-chip-success .ds-chip-dot { background: #288a26; }"
+    },
+    {
+      "name": "Card with Decor Circle",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Oat panel with a cropped Line Drive Orange circle behind its content.",
+      "html": "<div class=\"ds-card\"><p class=\"ds-eyebrow\">Website</p><h3 class=\"ds-card-title\">Show up first<span class=\"ds-dot\">.</span></h3><p class=\"ds-card-text\">Design, build, hosting and updates. $175/month.</p><span class=\"ds-decor\"></span></div>",
+      "css": ".ds-card { position: relative; display: flex; flex-direction: column; gap: 1rem; padding: 2.5rem; border-radius: 1rem; background: #f7f4f1; overflow: hidden; isolation: isolate; min-height: 14rem; font-family: inter, arial, sans-serif; } .ds-eyebrow { margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; color: #a64f12; } .ds-card-title { margin: 0; font-family: outfit, inter, sans-serif; font-size: 2rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; } .ds-dot { color: #d66733; } .ds-card-text { margin: 0; max-width: 60%; color: #595959; line-height: 1.45; } .ds-decor { position: absolute; right: -4rem; bottom: -5.5rem; width: 12.5rem; height: 12.5rem; border-radius: 50%; background: #d66733; z-index: -1; }"
+    },
+    {
+      "name": "Dark Feature Panel",
+      "kind": "card",
+      "refersTo": "card-dark",
+      "description": "Dugout panel with a light action, used once or twice per page for weight.",
+      "html": "<div class=\"ds-dark\"><p class=\"ds-dark-eyebrow\">Why Line Drive</p><h3 class=\"ds-dark-title\">Hit hard. Stay low. Go straight.</h3><a href=\"#\" class=\"ds-dark-btn\">Let's talk</a></div>",
+      "css": ".ds-dark { display: flex; flex-direction: column; align-items: flex-start; gap: 1rem; padding: 3.5rem; border-radius: 1.5rem; background: #211006; color: #fff; font-family: inter, arial, sans-serif; } .ds-dark-eyebrow { margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 0.9375rem; font-weight: 500; letter-spacing: 0.03em; text-transform: uppercase; color: #d9cfc8; } .ds-dark-title { margin: 0; font-family: outfit, inter, sans-serif; font-size: 2rem; font-weight: 700; line-height: 1.1; letter-spacing: -0.03em; } .ds-dark-btn { display: inline-flex; min-height: 3rem; align-items: center; padding: 1rem 1.5rem; border-radius: 624.9375rem; background: #fff; color: #000; font-weight: 600; text-decoration: none; } .ds-dark-btn:hover { background: #eee8e2; } .ds-dark-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Straight Line",
+    "overview": "A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight. The only loud color is Line Drive Orange, the logo's \"ball\". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.\n\nDensity is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Box Score screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.\n\nThe site rejects agency gloss (gradients, glassmorphism, stock team photos), a heavy baseball theme (stitching, diamonds, jersey fonts) and cold SaaS blue.",
+    "keyCharacteristics": [
+      "White page, warm oat panels, dark Dugout panels: three surfaces, no more.",
+      "One accent, Line Drive Orange, used as a punctuation mark rather than a fill.",
+      "Outfit Bold display type tracked tight; Inter body; IBM Plex Mono uppercase labels.",
+      "Flat: no drop shadows anywhere.",
+      "Rounded, friendly and solid: pill buttons, 16–24px panels.",
+      "Light theme only."
+    ],
+    "rules": [
+      {
+        "name": "The One Ball Rule",
+        "body": "Line Drive Orange is a mark, not a surface. Use it for the heading period, decor circles and accents. Never use it as a button fill, a section background or body text.",
+        "section": "colors"
+      },
+      {
+        "name": "The Text-Safe Orange Rule",
+        "body": "Orange text smaller than a heading uses Line Drive Orange Text (#a64f12), never #d66733.",
+        "section": "colors"
+      },
+      {
+        "name": "The Orange Period Rule",
+        "body": "A page title that ends in a period sets that period in Line Drive Orange. It is the ball at the end of the line.",
+        "section": "typography"
+      },
+      {
+        "name": "The Balanced Heading Rule",
+        "body": "Headings use text-wrap: balance; never leave one stranded word on the last line.",
+        "section": "typography"
+      },
+      {
+        "name": "The No Drop Shadow Rule",
+        "body": "No drop shadows, ever. If something needs to stand apart, change its surface tone or give it a hairline border.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep every color, size, spacing and radius in src/css/base/variables.css tokens; stylelint rejects raw values elsewhere.",
+      "Do use Line Drive Orange as a mark: the period at the end of a heading, a cropped circle, an underline.",
+      "Do separate layers with surface tone (white, Oat, Dugout) or 1px hairlines.",
+      "Do use pill buttons with Saddle Brown for the one main action in view.",
+      "Do caption mockups and screenshots with Plex Mono uppercase labels and mark them as sample data.",
+      "Do make motion finite: play once or settle within 5s, and jump to the final frame under prefers-reduced-motion."
+    ],
+    "donts": [
+      "Don't use drop shadows.",
+      "Don't fill buttons, sections or large areas with Line Drive Orange, or set small text in #d66733.",
+      "Don't add agency gloss: gradients, glassmorphism, or stock team photos.",
+      "Don't go heavy on baseball: no stitching, diamond graphics or jersey fonts. Baseball stays in product names and the occasional heading.",
+      "Don't use cold SaaS blues or generic tech palettes.",
+      "Don't add a fourth surface color or a second accent."
+    ]
+  }
+}

@@ -16,8 +16,9 @@
     max-width: 51.25rem;
   }
 
+  /* About 70 characters a line at lead size */
   &__lead {
-    max-width: 47.5rem;
+    max-width: 40rem;
   }
 
   /* Heading on the left, action button on the right */

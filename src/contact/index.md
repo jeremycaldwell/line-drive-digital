@@ -13,9 +13,9 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
         <h1 class="heading heading--xl">Let's talk about your next customer<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
-        Tell us a little about your business. We'll reply within one business day. Website or SEO? Your audit is
-        free. Apps &amp; AI start with a $500 workflow review. Want to see pricing first?
-        See <a href="/services/" class="link">Websites &amp; SEO</a> or <a href="/apps/" class="link">Apps &amp; AI</a>.
+        Tell us a little about your business. Website or SEO? Your audit is free. Apps &amp; AI starts with a $500
+        workflow review. Want to compare prices first? See <a href="/services/" class="link">Websites &amp; SEO pricing</a>
+        or <a href="/apps/" class="link">Apps &amp; AI pricing</a>.
       </p>
     </div>
   </div>
@@ -37,7 +37,7 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
             <path pathLength="1" d="M8 12.5l2.5 2.5L16 9.5"></path>
           </svg>
           <h2 class="heading heading--md" id="sent-heading" tabindex="-1">Message sent.</h2>
-          <p class="lead">Thanks. We'll reply within one business day with next steps.</p>
+          <p class="lead">Thanks. Jeremy will reply personally with next steps.</p>
           <button type="button" id="send-another" class="button button--light">Send another</button>
         </div>
         <form
@@ -92,43 +92,43 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
             <div class="cluster">
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Free audit" />
-                <span class="button button--light button--small">Free audit</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Free audit</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Website" />
-                <span class="button button--light button--small">Website</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Website</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="One-time website build" />
-                <span class="button button--light button--small">One-time website build</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>One-time website build</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="SEO" />
-                <span class="button button--light button--small">SEO</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="SEO Growth Starter" />
-                <span class="button button--light button--small">SEO Growth Starter</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>SEO</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Box Score" />
-                <span class="button button--light button--small">Box Score</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Box Score</span>
+              </label>
+              <label class="toggle">
+                <input class="toggle__input" type="checkbox" name="needs" value="SEO Growth Starter" />
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>SEO Growth Starter</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Workflow review" />
-                <span class="button button--light button--small">Workflow review · $500</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Workflow review · $500</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Quick tool / automation" />
-                <span class="button button--light button--small">Quick tool / automation</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Quick tool / automation</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Custom app" />
-                <span class="button button--light button--small">Custom app</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Custom app</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Not sure yet" />
-                <span class="button button--light button--small">Not sure yet</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Not sure yet</span>
               </label>
             </div>
           </fieldset>
@@ -171,10 +171,11 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
           </dl>
         </div>
         <div class="card card--rounded card--grow">
+          <h2 class="heading heading--sm">What happens next</h2>
           <p class="eyebrow">Websites &amp; SEO · Free audit</p>
           <ol class="numbered-list">
             <li class="numbered-list__item">
-              <span>We run a free Scouting Report on your site, or check your local competition if you're starting fresh.</span>
+              <span>We run a free Scouting Report: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
             </li>
             <li class="numbered-list__item">
               <span>A short call to walk through your results.</span>

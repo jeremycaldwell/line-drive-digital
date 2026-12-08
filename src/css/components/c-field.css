@@ -21,7 +21,7 @@
     box-sizing: border-box;
     min-height: 3.25rem;
     padding: var(--space-16);
-    border: var(--hairline) solid var(--color-oat-input);
+    border: var(--hairline) solid var(--color-field-line);
     border-radius: var(--radius-12);
     background: var(--color-white);
     font: inherit;

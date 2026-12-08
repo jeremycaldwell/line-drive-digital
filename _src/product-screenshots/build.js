@@ -70,6 +70,7 @@ const issue = (n, t, d) => `<li><span class="priority-num" aria-hidden="true">${
 const costing = `<section class="card std"><h3 class="section-label">What's costing you</h3><ol class="priority-list issue-list">
 ${issue(1, 'All your services share one page', 'Google can\'t match the site to searches for water heaters, drains or repiping.')}
 ${issue(2, 'No pages for the towns you serve', 'You rarely show up when people search Roseburg, Sutherlin or Winston.')}
+${issue(3, 'Your reviews aren\'t on your site', 'Visitors can\'t see what customers say about you before they decide to call.')}
 </ol></section>`;
 const compRow = (name, town, rep, how) =>
   `<tr><td class="name"><a class="name-link">${name}</a><br><span style="font-weight:400;color:var(--muted);font-size:14px;font-family:var(--font-body);">${town}</span></td><td>${rep}</td><td>${how}</td></tr>`;
@@ -78,18 +79,9 @@ ${compRow('Competitor A', 'Roseburg, OR', '4.9 on Google, 210 reviews', 'A page 
 ${compRow('Competitor B', 'Roseburg, OR', '4.6 on Google, 88 reviews', 'About your size, but shows reviews on every page and has a Roseburg page.')}
 ${compRow('Competitor C', 'Sutherlin, OR', '4.7 on Google, 41 reviews', 'No website, but a complete Business Profile wins Map results in Sutherlin.')}
 </tbody></table></div></section>`;
-const cat = (name, s, detail) => {
-  const c = s / 20 >= 0.75 ? '#1E681D' : s / 20 >= 0.5 ? '#8B6900' : '#99001C';
-  return `<div class="cat-card"><div class="cat-top"><span class="cat-name">${name}</span><span class="cat-score">${s}/20</span></div><div class="bar-track"><div class="bar-fill" style="background:${c};width:${s * 5}%"></div></div><p class="cat-detail">${detail}</p></div>`;
-};
-const breakdown = `<section class="card std"><h3 class="section-label">Score breakdown</h3><div class="cat-grid">
-${cat('SEO &amp; Discoverability', 11, 'No service or town pages to rank.')}
-${cat('Content &amp; Messaging', 12, 'Each service gets one line and no job photos.')}
-</div></section>`;
 
 // --------------------------------------------------------------------- shots
-// width: layout width in CSS px. frame: 16:10 crop from the top (Work page
-// cards); otherwise the image is trimmed to its content.
+// width: layout width in CSS px. Each image is trimmed to its content.
 const shots = [
   // Home, Box Score section (~550px slot)
   { out: 'box-score-overview', width: 720, html: bsPage(bsTitle + `<div class="summary"><strong>This month in brief</strong><p>You had 31 leads this month, 13 forms and 18 calls, up from 22 in October. Water heater jobs brought in the most.</p><p>Our next step is a Roseburg service page: reaching the top three for "plumber roseburg" could bring in four to six more calls a month.</p></div>` + kpis) },
@@ -103,9 +95,6 @@ const shots = [
   { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report  ·  December 1, 2026', score) },
   // Websites & SEO, SEO Growth Starter column (~470px slot)
   { out: 'seo-growth-starter', width: 700, html: scPage('SEO Growth Starter  ·  December 1, 2026', competitors, '.comp-table td.name{white-space:nowrap}') },
-  // Work page cards (~600px, 16:10)
-  { out: 'box-score-work', width: 780, frame: true, html: bsPage(bsTitle + kpis + `<div class="row">${leadsChart}</div>`) },
-  { out: 'scorecard', width: 780, frame: true, html: scPage('Scorecard  ·  December 1, 2026', score + breakdown) },
 ];
 
 // ------------------------------------------------------------------- render
@@ -130,15 +119,11 @@ async function render(shot) {
   const html = path.join(CACHE, `${shot.out}.html`);
   const png = path.join(CACHE, `${shot.out}.png`);
   fs.writeFileSync(html, shot.html);
-  const height = shot.frame ? Math.round((shot.width * 10) / 16) : 2400;
-  execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=2', `--user-data-dir=${path.join(CACHE, 'chrome')}`, `--window-size=${shot.width},${height}`, '--virtual-time-budget=3000', `--screenshot=${png}`, `file://${html}`], { stdio: 'ignore' });
-  let img = sharp(png);
-  if (!shot.frame) {
-    // Trim the empty page background around the content, then give it an
-    // even margin.
-    const trimmed = await sharp(png).trim({ background: OAT, threshold: 6 }).toBuffer();
-    img = sharp(trimmed).extend({ top: 48, bottom: 48, left: 48, right: 48, background: OAT });
-  }
+  execFileSync(CHROME, ['--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=2', `--user-data-dir=${path.join(CACHE, 'chrome')}`, `--window-size=${shot.width},2400`, '--virtual-time-budget=3000', `--screenshot=${png}`, `file://${html}`], { stdio: 'ignore' });
+  // Trim the empty page background around the content, then give it an
+  // even margin.
+  const trimmed = await sharp(png).trim({ background: OAT, threshold: 6 }).toBuffer();
+  const img = sharp(trimmed).extend({ top: 48, bottom: 48, left: 48, right: 48, background: OAT });
   const file = path.join(OUT, `${shot.out}.jpg`);
   await img.jpeg({ quality: 88, mozjpeg: true }).toFile(file);
   const { width, height: h } = await sharp(file).metadata();
@@ -147,5 +132,7 @@ async function render(shot) {
 
 (async () => {
   await prepareCache();
-  for (const shot of shots) await render(shot);
+  // Optional image names limit the run, e.g. `node build.js scouting-report`
+  const only = process.argv.slice(2);
+  for (const shot of shots) if (!only.length || only.includes(shot.out)) await render(shot);
 })();
