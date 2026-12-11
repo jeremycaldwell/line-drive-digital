@@ -131,7 +131,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           <circle cx="11" cy="11" r="6"></circle>
           <path d="M20 20l-4.5-4.5"></path>
         </svg>
-        <span class="service-grid__name">SEO <span class="service-grid__price">From $250/month</span></span>
+        <span class="service-grid__name">SEO <span class="service-grid__price">From $250</span></span>
       </a>
       <a href="/apps/" class="service-grid__item">
         <svg class="icon"
@@ -143,7 +143,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           <path d="M8 8l-4 4 4 4"></path>
           <path d="M16 8l4 4-4 4"></path>
         </svg>
-        <span class="service-grid__name">Apps &amp; AI <span class="service-grid__price">$500 workflow review first</span></span>
+        <span class="service-grid__name">Apps &amp; AI <span class="service-grid__price">$500 Game Plan first</span></span>
       </a>
       <a href="/services/#box-score" class="service-grid__item">
         <svg class="icon"
@@ -289,7 +289,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
             </svg>
             <span>
               <strong class="checklist__term">Site health</strong>
-              — speed and technical checks, plus a fresh Scorecard every month
+              — speed and technical checks, plus every page checked again every month
             </span>
           </li>
           <li class="checklist__item">
@@ -342,30 +342,30 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <p class="eyebrow">How we work</p>
       <h2 class="heading heading--lg section-header__title">Clear scope. Fixed price. No surprises.</h2>
       <p class="lead section-header__lead">
-        Every price is on the page: Website $175/month, SEO from $250/month, Apps &amp; AI from a $500 workflow review.
+        Every price is on the page: Website $175/month, SEO from $250, and $500 for a Game Plan.
         <a href="/services/" class="link">See Websites &amp; SEO pricing <span class="link__arrow" aria-hidden="true">→</span></a>
       </p>
     </div>
     <ol class="grid grid--4 list-reset reveal">
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 1</p>
-        <h3 class="heading heading--sm">Audit or review</h3>
-        <p class="text text--muted">Free audit for websites and SEO. $500 workflow review for apps.</p>
+        <h3 class="heading heading--sm">Scout</h3>
+        <p class="text text--muted">A free Scouting Report: your score out of 100 and the top three issues costing you calls.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 2</p>
-        <h3 class="heading heading--sm">Plan &amp; price</h3>
-        <p class="text text--muted">A written scope with a fixed price and timeline.</p>
+        <h3 class="heading heading--sm">Plan</h3>
+        <p class="text text--muted">A $500 Game Plan: what to build, fix or automate, in order. Every job gets a fixed price before work starts.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 3</p>
-        <h3 class="heading heading--sm">Build</h3>
-        <p class="text text--muted">Weekly check-ins. You approve each piece as it lands.</p>
+        <h3 class="heading heading--sm">Play</h3>
+        <p class="text text--muted">We build and do the work. You approve each piece as it lands.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 4</p>
-        <h3 class="heading heading--sm">Launch &amp; grow</h3>
-        <p class="text text--muted">Website and SEO clients get Box Score from day one. Monthly plans keep the work going.</p>
+        <h3 class="heading heading--sm">Score</h3>
+        <p class="text text--muted">Website and SEO clients get Box Score from day one: the calls and forms the work brings in, and what to do next.</p>
       </li>
     </ol>
   </div>

@@ -106,7 +106,7 @@ description: "Jeremy Caldwell brings 20 years of web development to local busine
         <h3 class="heading heading--sm">Sound like a fit?</h3>
         <p class="text text--muted">Jeremy replies personally. No obligation.</p>
         <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
-        <a href="/contact/?need=workflow-review" class="link">Or book a $500 workflow review <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/contact/?need=game-plan" class="link">Or start with a $500 Game Plan <span class="link__arrow" aria-hidden="true">→</span></a>
       </li>
     </ul>
   </div>

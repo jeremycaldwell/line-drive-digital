@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Websites & SEO Pricing | Line Drive Digital"
 title: Websites & SEO
-description: "A website we build and run ($175/month) and SEO from $250/month, both with Box Score, your private dashboard. Start with a free audit."
+description: "A website we build and run ($175/month) and SEO from $250, both with Box Score, your private dashboard. Start with a free audit."
 ---
 
 <section class="section section--intro">
@@ -43,6 +43,119 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
   </div>
 </section>
 
+<section id="game-plan" class="section section--band">
+  <div class="container">
+    <!-- id="seo" is this offer's older anchor; kept so old links still land here -->
+    <div id="seo" class="feature feature--top">
+      <div class="feature__content">
+        <p class="eyebrow">Game Plan</p>
+        <h2 class="heading heading--lg">Know what to build before we build it.</h2>
+        <p class="lead">
+          Before a new website, the Game Plan is the plan for the build: the pages, services and towns it needs to
+          win. Keeping your site? It tells you exactly what to fix. Doing the work yourself? It's yours to follow.
+        </p>
+        <ul class="checklist">
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Full site check</strong>
+              — every page of your site checked, with a prioritized fix list
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Google Business Profile</strong>
+              — created and set up with you so you show up on Maps and local search
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Google Analytics &amp; Search Console</strong>
+              — set up with you so you can see who finds you, and how
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Competitor analysis</strong>
+              — three local competitors: how their sites score against yours and what they do differently
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
+              <strong class="checklist__term">Your plan</strong>
+              — the pages, services and towns to build or fix first, in order
+            </span>
+          </li>
+        </ul>
+        <p class="plan__note">
+          Google requires you, the owner, to verify your Business Profile and accept the terms on each account. We set
+          everything up together and walk you through each step. Updates to your Facebook, Instagram, Yelp, Angi and
+          other profiles are available for an additional fee.
+        </p>
+      </div>
+      <div class="stack reveal">
+        <figure class="stack">
+          {% image "images/product/game-plan.jpg", "Sample Game Plan for a made-up plumbing business, comparing it with three local competitors", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
+          <figcaption class="screenshot__caption">Sample: your business next to three local competitors.</figcaption>
+        </figure>
+        <div class="plan">
+          <p class="eyebrow eyebrow--muted">Recommended first step</p>
+          <p class="plan__price">
+            <strong class="plan__amount">$500</strong>
+            <span class="plan__unit">one-time</span>
+          </p>
+          <p class="plan__text">Not required: you can go straight to the build.</p>
+        </div>
+        <div><a href="/contact/?need=game-plan" class="button button--light">Get a Game Plan</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="pricing" class="section section--band">
   <div class="container">
     <div class="grid grid--2">
@@ -61,10 +174,11 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
         <p class="eyebrow">SEO</p>
         <h3 class="heading heading--md">We get you found on Google</h3>
         <p class="text text--muted">
-          Every month we do the work that moves you up: new pages, Google Business Profile upkeep and the top fixes.
+          Every month, or a round at a time, we do the work that moves you up: new pages, Google Business Profile upkeep
+          and the top fixes.
         </p>
         <div class="card__footer">
-          <p class="plan__price"><strong class="plan__amount">From $250</strong> <span class="plan__unit">/ month</span></p>
+          <p class="plan__price"><strong class="plan__amount">From $250</strong> <span class="plan__unit">monthly or per round</span></p>
           <a href="#ongoing-seo" class="link">What's included <span class="link__arrow" aria-hidden="true">→</span></a>
         </div>
       </div>
@@ -170,6 +284,21 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
               <path d="M5 12.5l4.5 4.5L19 7.5"></path>
             </svg>
             <span>
+              <strong class="checklist__term">A check-in every six months</strong>
+              — we go through your Box Score together, refresh the site and plan the next round
+            </span>
+          </li>
+          <li class="checklist__item">
+            <svg
+              class="checklist__icon icon icon--bold"
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path d="M5 12.5l4.5 4.5L19 7.5"></path>
+            </svg>
+            <span>
               <strong class="checklist__term">Social links</strong>
               — your Facebook, Google and other profiles linked from your site
             </span>
@@ -200,6 +329,28 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
   </div>
 </section>
 
+<section id="one-time-build" class="section section--band">
+  <div class="container">
+    <div class="feature">
+      <div class="feature__content">
+        <p class="eyebrow">Own it</p>
+        <h2 class="heading heading--md">One-time website build</h2>
+        <p class="plan__text">
+          The same site we build on the monthly plan, and it's yours. Then $25/month for hosting and maintenance.
+          Content updates are billed as needed. Box Score is included.
+        </p>
+      </div>
+      <div class="stack">
+        <p class="plan__price">
+          <strong class="plan__amount">$3,500</strong>
+          <span class="plan__unit">once</span>
+        </p>
+        <div><a href="/contact/?need=one-time-website-build" class="button button--light">Ask about owning it</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="ongoing-seo" class="section section--band">
   <div class="container">
     <div class="feature feature--top">
@@ -207,8 +358,8 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
         <p class="eyebrow">SEO</p>
         <h2 class="heading heading--lg">Get found, and keep climbing.</h2>
         <p class="lead">
-          SEO works on the site you have today or on one we build you. Each month we do the work, and Box Score shows
-          what it brought in.
+          SEO works on the site you have today or on one we build you. We do the work every month, or a round at a
+          time when you want it, and Box Score shows what it brought in.
         </p>
         <ul class="checklist">
           <li class="checklist__item">
@@ -223,7 +374,7 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             </svg>
             <span>
               <strong class="checklist__term">The top items, done</strong>
-              — each month we take the highest-impact fixes from your Box Score list and do the work
+              — we take the highest-impact fixes from your Box Score list and do the work
             </span>
           </li>
           <li class="checklist__item">
@@ -267,10 +418,10 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
           <p class="eyebrow eyebrow--muted">We do the work</p>
           <p class="plan__price">
             <strong class="plan__amount">From $250</strong>
-            <span class="plan__unit">/ month</span>
+            <span class="plan__unit">monthly or per round</span>
           </p>
-          <p class="plan__text">Your Box Score dashboard, plus we work your fix list every month.</p>
-          <p class="plan__note">Scoped in your free audit by how much you want worked each month. No long-term contract.</p>
+          <p class="plan__text">Your Box Score dashboard, plus we work your fix list: every month, or a round at a time.</p>
+          <p class="plan__note">Each job is quoted before work starts. No long-term contract.</p>
         </div>
         <div><a href="/contact/?need=seo" class="button button--light">Talk about SEO</a></div>
       </div>
@@ -330,7 +481,7 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
               <path d="M5 12.5l4.5 4.5L19 7.5"></path>
             </svg>
             <span>
-              <strong class="checklist__term">A fresh Scorecard monthly</strong>
+              <strong class="checklist__term">Every page checked monthly</strong>
               — plus site speed and health checks, so problems get caught early
             </span>
           </li>
@@ -370,138 +521,6 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
   </div>
 </section>
 
-<section id="other-options" class="section section--band">
-  <div class="container">
-    <div class="section-header">
-      <p class="eyebrow">Other options</p>
-      <h2 class="heading heading--lg section-header__title">Need something different?</h2>
-      <p class="lead section-header__lead">
-        Get a full plan before you start, or own your site outright.
-      </p>
-    </div>
-    <div class="stack stack--24 reveal">
-      <div id="seo" class="feature feature--top">
-        <div class="feature__content">
-          <p class="eyebrow eyebrow--muted">Optional · one-time setup</p>
-          <h3 class="heading heading--md">SEO Growth Starter</h3>
-          <p class="plan__price">
-            <strong class="plan__amount">$500</strong>
-            <span class="plan__unit">one-time</span>
-          </p>
-          <p class="plan__text">
-            A full plan after your free audit: every page checked, your Google accounts set up with you, a look at who
-            outranks you locally, and your next steps in order.
-          </p>
-          <ul class="checklist">
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Scorecard audit</strong>
-                — every page of your site checked, with a prioritized fix list
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Google Business Profile</strong>
-                — created and set up with you so you show up on Maps and local search
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Google Analytics &amp; Search Console</strong>
-                — set up with you so you can see who finds you, and how
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">Competitor analysis</strong>
-                — three local competitors: how their sites score against yours and what they do differently
-              </span>
-            </li>
-            <li class="checklist__item">
-              <svg
-                class="checklist__icon icon icon--bold"
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                aria-hidden="true"
-              >
-                <path d="M5 12.5l4.5 4.5L19 7.5"></path>
-              </svg>
-              <span>
-                <strong class="checklist__term">SEO roadmap</strong>
-                — your three highest-impact next steps, in order, with what each fixes
-              </span>
-            </li>
-          </ul>
-          <p class="plan__note">
-            Google requires you, the owner, to verify your Business Profile and accept the terms on each account. We set
-            everything up together and walk you through each step. Updates to your Facebook, Instagram, Yelp, Angi and
-            other profiles are available for an additional fee.
-          </p>
-          <div><a href="/contact/?need=seo-growth-starter" class="button button--light">Get the Growth Starter</a></div>
-        </div>
-        <figure class="stack">
-          {% image "images/product/seo-growth-starter.jpg", "Sample SEO Growth Starter report comparing a made-up plumbing business with three local competitors, with its first three steps", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 34rem" } %}
-          <figcaption class="screenshot__caption">Sample: your business next to three local competitors, with your first three steps.</figcaption>
-        </figure>
-      </div>
-      <div id="one-time-build" class="feature">
-        <div class="feature__content">
-          <p class="eyebrow eyebrow--muted">Own it</p>
-          <h3 class="heading heading--md">One-time website build</h3>
-          <p class="plan__text">
-            The same site we build on the monthly plan, and it's yours. Then $25/month for hosting and maintenance.
-            Content updates are billed as needed. Box Score is included.
-          </p>
-        </div>
-        <div class="stack">
-          <p class="plan__price">
-            <strong class="plan__amount">$3,500</strong>
-            <span class="plan__unit">once</span>
-          </p>
-          <div><a href="/contact/?need=one-time-website-build" class="button button--light">Ask about owning it</a></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <section class="section">
   <div class="container">
     <div class="grid grid--aside-left grid--gap-48">
@@ -516,7 +535,7 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            The Scouting Report is free. The SEO Growth Starter is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. Keeping your current site: SEO starts at $250/month, scoped in your free audit, and Box Score on its own is $75/month. Website and SEO both include Box Score. Apps &amp; AI work is priced separately on the <a href="/apps/" class="link">Apps &amp; AI page</a>.
+            The Scouting Report is free. A Game Plan is a one-time $500. A website is $175/month with a 12-month minimum, or $3,500 once plus $25/month if you'd rather own it. SEO starts at $250, monthly or a round at a time, and each job is quoted before work starts. Box Score on its own is $75/month. Website and SEO both include Box Score. Apps &amp; AI work is priced separately on the <a href="/apps/" class="link">Apps &amp; AI page</a>.
           </p>
         </details>
         <details class="faq__item">
@@ -536,25 +555,25 @@ description: "A website we build and run ($175/month) and SEO from $250/month, b
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Not always. Your free audit tells you whether your current site can be fixed or whether a new one will pay off faster. If it can be fixed, the <a href="#seo" class="link">SEO Growth Starter</a> and <a href="#ongoing-seo" class="link">SEO</a> may be all you need.
+            Not always. Your free audit tells you whether your current site can be fixed or whether a new one will pay off faster. If it can be fixed, a <a href="#game-plan" class="link">Game Plan</a> and <a href="#ongoing-seo" class="link">SEO</a> may be all you need.
           </p>
         </details>
         <details class="faq__item">
           <summary class="faq__question">
-            <span>What's the difference between the free audit, the Growth Starter and Box Score?</span>
+            <span>What's the difference between the free audit, the Game Plan and Box Score?</span>
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            The <a href="#scouting-report" class="link">free audit</a> is a Scouting Report: your score out of 100, the top three issues costing you calls and two local competitors. The <a href="#seo" class="link">SEO Growth Starter</a> ($500 one-time) is a full Scorecard of every page, your Google accounts set up with you, three competitors and a three-step roadmap. <a href="#box-score" class="link">Box Score</a> is your private dashboard, and it runs a fresh Scorecard every month.
+            The <a href="#scouting-report" class="link">free audit</a> is a Scouting Report: your score out of 100, the top three issues costing you calls and two local competitors. The <a href="#game-plan" class="link">Game Plan</a> ($500 one-time) checks every page, sets up your Google accounts with you, sizes up three competitors and lays out the plan for your site. <a href="#box-score" class="link">Box Score</a> is your private dashboard, and it checks every page again every month.
           </p>
         </details>
         <details class="faq__item">
           <summary class="faq__question">
-            <span>Why do the SEO Growth Starter before a new website?</span>
+            <span>Why start a new website with a Game Plan?</span>
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Its audit and competitor research tell us which pages, services and towns your new site needs to rank for, so we build the right site the first time. Your Google accounts are set up and ready when it launches.
+            Its full site check and competitor research tell us which pages, services and towns your new site needs to rank for, so we build the right site the first time. Your Google accounts are set up and ready when it launches. It's recommended, not required: you can go straight to the build.
           </p>
         </details>
         <details class="faq__item">

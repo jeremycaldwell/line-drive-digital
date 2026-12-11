@@ -23,4 +23,4 @@ Needs Google Chrome (set `CHROME` to its path if it isn't in /Applications) and 
 | box-score-next-steps.jpg | Websites & SEO, SEO plan | 760px |
 | scouting-report.jpg | Websites & SEO, free audit card | 700px |
 | scouting-report-score.jpg | Contact, next steps | 540px |
-| seo-growth-starter.jpg | Websites & SEO, SEO Growth Starter | 620px |
+| game-plan.jpg | Websites & SEO, Game Plan | 700px |

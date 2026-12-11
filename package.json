@@ -11,7 +11,7 @@
     "format": "npm run format:css && npm run format:js",
     "lint:css": "prettier --check \"src/css/**/*.css\" && stylelint \"src/css/**/*.css\"",
     "lint:js": "prettier --check \"src/js/**/*.js\" && eslint src/js",
-    "lint:content": "! grep -rniE --include=\"*.md\" --include=\"*.njk\" --include=\"*.html\" --include=\"*.json\" --include=\"*.js\" \"website management|ongoing seo|local seo|website-management|ai for small business|custom ai tools|ai tools (&|&amp;) apps|services (&|&amp;) pricing\" src",
+    "lint:content": "! grep -rniE --include=\"*.md\" --include=\"*.njk\" --include=\"*.html\" --include=\"*.json\" --include=\"*.js\" \"website management|ongoing seo|local seo|website-management|ai for small business|custom ai tools|ai tools (&|&amp;) apps|services (&|&amp;) pricing|growth starter|workflow review|scorecard\" src",
     "lint": "npm run lint:css && npm run lint:js && npm run lint:content"
   },
   "license": "ISC",

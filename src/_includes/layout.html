@@ -75,7 +75,7 @@
                     "@type": "Service",
                     "name": "Website",
                     "url": "{{ site.url }}/services/#websites",
-                    "description": "Design, build, hosting, security, backups, content updates and Box Score. 12-month minimum."
+                    "description": "Design, build, hosting, security, backups, content updates, Box Score and a check-in every six months. 12-month minimum."
                   },
                   "priceSpecification": {
                     "@type": "UnitPriceSpecification",
@@ -104,13 +104,12 @@
                     "@type": "Service",
                     "name": "SEO",
                     "url": "{{ site.url }}/services/#ongoing-seo",
-                    "description": "Top fixes each month, service and town pages, Google Business Profile upkeep and Box Score. Scoped in the free audit, no long-term contract."
+                    "description": "Top fixes from the Box Score list, service and town pages, Google Business Profile upkeep and Box Score, monthly or a round at a time. Each job quoted before work starts, no long-term contract."
                   },
                   "priceSpecification": {
-                    "@type": "UnitPriceSpecification",
+                    "@type": "PriceSpecification",
                     "priceCurrency": "USD",
-                    "minPrice": 250,
-                    "unitCode": "MON"
+                    "minPrice": 250
                   }
                 },
                 {
@@ -119,7 +118,7 @@
                     "@type": "Service",
                     "name": "Box Score",
                     "url": "{{ site.url }}/services/#box-score",
-                    "description": "Private dashboard refreshed daily: leads, rankings and traffic, site health, a monthly Scorecard and what to do next. Included with Website and SEO."
+                    "description": "Private dashboard refreshed daily: leads, rankings and traffic, site health, every page checked monthly and what to do next. Included with Website and SEO."
                   },
                   "priceSpecification": {
                     "@type": "UnitPriceSpecification",
@@ -132,23 +131,9 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "SEO Growth Starter",
-                    "url": "{{ site.url }}/services/#seo",
-                    "description": "One-time setup: Scorecard audit, Google Business Profile, Analytics and Search Console, three-competitor analysis and a three-step SEO roadmap."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 500
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Workflow review",
-                    "url": "{{ site.url }}/apps/",
-                    "description": "Written plan for the work worth automating. Credited toward a build within 60 days."
+                    "name": "Game Plan",
+                    "url": "{{ site.url }}/services/#game-plan",
+                    "description": "Recommended first step: every page checked, Google Business Profile, Analytics and Search Console set up, three local competitors and the plan for your site or your tools. Credited toward an Apps & AI build within 60 days."
                   },
                   "priceSpecification": {
                     "@type": "PriceSpecification",
@@ -265,6 +250,7 @@
               <a href="/apps/" class="footer__link">Apps &amp; AI</a>
               <a href="{{ svc }}#box-score" class="footer__link">Box Score</a>
               <a href="{{ svc }}#scouting-report" class="footer__link">Free audit</a>
+              <a href="{{ svc }}#game-plan" class="footer__link">Game Plan</a>
             </div>
             <div class="footer__column">
               <p class="eyebrow eyebrow--muted footer__heading">Company</p>

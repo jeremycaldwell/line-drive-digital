@@ -60,7 +60,7 @@ description: "Websites and apps built for local service businesses: service and 
       <p class="eyebrow">Your project</p>
       <h2 class="heading heading--lg cta__title">Your business could be next.</h2>
       <p class="lead cta__text">
-        Websites and SEO start with a free audit. Apps &amp; AI starts with a $500 workflow review.
+        Websites and SEO start with a free audit. Apps &amp; AI starts with a $500 Game Plan.
       </p>
       <p class="cta__person">
         {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
@@ -68,7 +68,7 @@ description: "Websites and apps built for local service businesses: service and 
       </p>
       <div class="cluster cluster--center cta__actions">
         <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
-        <a href="/contact/?need=workflow-review" class="link">Or book a workflow review <span class="link__arrow" aria-hidden="true">→</span></a>
+        <a href="/contact/?need=game-plan" class="link">Or start with a $500 Game Plan <span class="link__arrow" aria-hidden="true">→</span></a>
       </div>
     </div>
   </div>
