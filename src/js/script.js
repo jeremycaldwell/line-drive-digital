@@ -362,7 +362,13 @@ window.addEventListener('DOMContentLoaded', () => {
     // non-alphanumerics → -, so "Quick tool / automation" is quick-tool-automation).
     // Box Score report buttons also pass ?website= and ?message= to prefill those fields.
     const params = new URLSearchParams(window.location.search);
-    const need = params.get('need');
+    // The Game Plan replaced two older offers; links that still use their
+    // slugs tick it instead.
+    const retired = {
+      'seo-growth-starter': 'game-plan',
+      'workflow-review': 'game-plan',
+    };
+    const need = retired[params.get('need')] ?? params.get('need');
     form.querySelectorAll('input[name="needs"]').forEach((option) => {
       if (option.value.toLowerCase().replace(/[^a-z0-9]+/g, '-') === need) {
         option.checked = true;

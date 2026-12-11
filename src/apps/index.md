@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Apps & AI Tools for Local Businesses | Line Drive Digital"
 title: Apps & AI
-description: "Custom apps, automations and AI tools built around how your business works. Starts with a $500 workflow review. Fixed prices, nothing sent without your OK."
+description: "Custom apps, automations and AI tools built around how your business works. Starts with a $500 Game Plan. Fixed prices, nothing sent without your OK."
 ---
 
 <section class="section section--intro">
@@ -14,10 +14,10 @@ description: "Custom apps, automations and AI tools built around how your busine
       </div>
       <div class="intro__aside">
         <p class="lead">
-          Start with a $500 workflow review: we find the repetitive work and hand you a written plan. Then we build
+          Start with a $500 Game Plan: we find the repetitive work and hand you a written plan. Then we build
           the quick fix or the custom app that solves it, at a price agreed before any work starts.
         </p>
-        <div><a href="/contact/?need=workflow-review" class="button button--primary">Book a workflow review</a></div>
+        <div><a href="/contact/?need=game-plan" class="button button--primary">Get a Game Plan</a></div>
       </div>
     </div>
   </div>
@@ -37,7 +37,7 @@ description: "Custom apps, automations and AI tools built around how your busine
     <div class="grid grid--3 reveal">
       <div class="plan plan--oat">
         <p class="eyebrow eyebrow--muted">Start here</p>
-        <h3 class="heading heading--sm">Workflow review</h3>
+        <h3 class="heading heading--sm">Game Plan</h3>
         <p class="plan__price">
           <strong class="plan__amount">$500</strong>
           <span class="plan__unit">one-time</span>
@@ -279,7 +279,7 @@ description: "Custom apps, automations and AI tools built around how your busine
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Every build starts with a $500 workflow review, credited in full toward any build within 60 days. Quick
+            Every build starts with a $500 Game Plan, credited in full toward any build within 60 days. Quick
             tools and automations run $750–$2,000, custom apps $2,500–$7,500, and hosting and support for your tools
             starts at $50/month.
           </p>
@@ -290,7 +290,7 @@ description: "Custom apps, automations and AI tools built around how your busine
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Yes. See <a href="/services/" class="link">Websites &amp; SEO pricing</a>.
+            Yes, and one Game Plan can cover your website and your tools. See <a href="/services/" class="link">Websites &amp; SEO pricing</a>.
           </p>
         </details>
       </div>
@@ -302,7 +302,7 @@ description: "Custom apps, automations and AI tools built around how your busine
   <div class="container">
     <div class="cta reveal">
       <p class="eyebrow eyebrow--on-dark">Start here · $500</p>
-      <h2 class="heading heading--lg cta__title">Book a workflow review.</h2>
+      <h2 class="heading heading--lg cta__title">Start with a Game Plan.</h2>
       <p class="lead lead--on-dark cta__text">
         We meet with you, learn how your business runs, find the repetitive work and hand you a written plan. The $500
         is credited toward any build within 60 days.
@@ -311,7 +311,7 @@ description: "Custom apps, automations and AI tools built around how your busine
         {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
         <span>Jeremy replies personally. No obligation to build.</span>
       </p>
-      <div class="cta__actions"><a href="/contact/?need=workflow-review" class="button button--light">Book a workflow review</a></div>
+      <div class="cta__actions"><a href="/contact/?need=game-plan" class="button button--light">Get a Game Plan</a></div>
     </div>
   </div>
 </section>

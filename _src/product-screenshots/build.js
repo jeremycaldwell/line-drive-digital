@@ -93,8 +93,8 @@ const shots = [
   { out: 'scouting-report', width: 700, html: scPage('Scouting Report  ·  December 1, 2026', score + costing) },
   // Contact sidebar (~420px slot)
   { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report  ·  December 1, 2026', score) },
-  // Websites & SEO, SEO Growth Starter column (~470px slot)
-  { out: 'seo-growth-starter', width: 700, html: scPage('SEO Growth Starter  ·  December 1, 2026', competitors, '.comp-table td.name{white-space:nowrap}') },
+  // Websites & SEO, Game Plan column (~470px slot)
+  { out: 'game-plan', width: 700, html: scPage('Game Plan  ·  December 1, 2026', competitors, '.comp-table td.name{white-space:nowrap}') },
 ];
 
 // ------------------------------------------------------------------- render

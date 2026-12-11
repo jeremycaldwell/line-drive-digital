@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Free Website Audit | Contact Line Drive Digital"
 title: Contact
-description: "Get a free website audit, or book a $500 workflow review for apps and AI tools."
+description: "Get a free website audit, or start with a $500 Game Plan for your website or your tools."
 ---
 
 <section class="section section--intro">
@@ -14,7 +14,7 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
       </div>
       <p class="lead">
         Tell us a little about your business. Website or SEO? Your audit is free. Apps &amp; AI starts with a $500
-        workflow review. Want to compare prices first? See <a href="/services/" class="link">Websites &amp; SEO pricing</a>
+        Game Plan. Want to compare prices first? See <a href="/services/" class="link">Websites &amp; SEO pricing</a>
         or <a href="/apps/" class="link">Apps &amp; AI pricing</a>.
       </p>
     </div>
@@ -95,6 +95,10 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Free audit</span>
               </label>
               <label class="toggle">
+                <input class="toggle__input" type="checkbox" name="needs" value="Game Plan" />
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Game Plan · $500</span>
+              </label>
+              <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Website" />
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Website</span>
               </label>
@@ -109,14 +113,6 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Box Score" />
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Box Score</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="SEO Growth Starter" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>SEO Growth Starter</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="Workflow review" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Workflow review · $500</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Quick tool / automation" />
@@ -181,11 +177,11 @@ description: "Get a free website audit, or book a $500 workflow review for apps 
               <span>A short call to walk through your results.</span>
             </li>
             <li class="numbered-list__item">
-              <span>You get a clear proposal with a fixed price.</span>
+              <span>Then a $500 Game Plan for your site, or a fixed-price proposal if you'd rather go straight to the build.</span>
             </li>
           </ol>
           {% image "images/product/scouting-report-score.jpg", "Sample Scouting Report for a made-up business: a score of 64 out of 100, needs work", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 27rem" } %}
-          <p class="eyebrow">Apps &amp; AI · $500 workflow review</p>
+          <p class="eyebrow">Apps &amp; AI · $500 Game Plan</p>
           <ol class="numbered-list">
             <li class="numbered-list__item">
               <span>We meet, in person or by video, and walk through how your business runs.</span>
