@@ -305,7 +305,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
             </svg>
             <span>
               <strong class="checklist__term">What to do next</strong>
-              — a ranked list of improvements with the impact we expect, and a button to have us do it
+              — a ranked list of improvements with the impact we expect, and a button to get a quote for any of them
             </span>
           </li>
         </ul>
