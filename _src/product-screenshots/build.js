@@ -1,4 +1,4 @@
-// Builds the sample Scorecard and Scorecard screenshots in src/images/product/.
+// Builds the sample Scorecard, Scouting Report and Game Plan screenshots in src/images/product/.
 // Each screen uses the app's real stylesheet with made-up data for "Your
 // Business", is laid out at about 1.3x the width it gets on the site (so text
 // stays readable), rendered at 2x with headless Chrome, then trimmed to its
@@ -89,7 +89,7 @@ const shots = [
   { out: 'scorecard-leads', width: 700, html: bsPage(kpis + `<div class="row">${leadsChart}</div>`) },
   // Websites & SEO, SEO plan (~535px slot)
   { out: 'scorecard-next-steps', width: 760, html: bsPage(improve, '.insights{grid-template-columns:1fr 1fr}') },
-  // Websites & SEO, free audit card (~540px slot), and Contact sidebar
+  // Websites & SEO, Scouting Report card (~540px slot), and Contact sidebar
   { out: 'scouting-report', width: 700, html: scPage('Scouting Report  ·  December 1, 2026', score + costing) },
   // Contact sidebar (~420px slot)
   { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report  ·  December 1, 2026', score) },
