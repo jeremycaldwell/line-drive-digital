@@ -1,0 +1,78 @@
+/* =============================================================================
+   OPTIONS ("What do you need?": the need, the offer that fits, its price)
+   ========================================================================== */
+
+.options {
+  border-top: var(--hairline) solid var(--color-oat-line);
+
+  &__item {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr) minmax(0, 1.4fr) auto;
+    gap: var(--space-4) var(--space-24);
+    align-items: baseline;
+    padding: var(--space-24) var(--space-8);
+    border-bottom: var(--hairline) solid var(--color-oat-line);
+    font-size: var(--font-size-16);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-body);
+    color: var(--color-text);
+    text-decoration: none;
+
+    &:hover {
+      background: var(--color-oat-tint);
+      color: var(--color-text);
+    }
+
+    @media (--viewport-tablet-down) {
+      grid-template-columns: minmax(0, 1fr) auto;
+      padding: var(--space-16) 0;
+    }
+  }
+
+  &__need {
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-semibold);
+
+    @media (--viewport-tablet-down) {
+      grid-column: 1;
+    }
+  }
+
+  &__offer {
+    @media (--viewport-tablet-down) {
+      grid-column: 1;
+      grid-row: 2;
+    }
+  }
+
+  &__price {
+    font-weight: var(--font-weight-semibold);
+
+    @media (--viewport-tablet-down) {
+      grid-column: 1;
+      grid-row: 3;
+    }
+  }
+
+  &__terms {
+    font-weight: var(--font-weight-regular);
+    color: var(--color-text-muted);
+
+    &::before {
+      content: '· ';
+    }
+  }
+
+  &__arrow {
+    @media (--viewport-tablet-down) {
+      grid-column: 2;
+      grid-row: 1;
+    }
+  }
+
+  &__note {
+    margin: var(--space-24) 0 0;
+    font-size: var(--font-size-16);
+    color: var(--color-text-muted);
+  }
+}

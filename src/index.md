@@ -16,7 +16,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       </div>
       <div class="intro__aside">
         <p class="lead">
-          More calls from the towns you serve. We build and run your website, work your Google rankings every month,
+          More calls from the towns you serve. We build and run your website, get you found on Google
           and build the tools that save you time. Websites and SEO start with a free Scouting Report.
         </p>
         <div class="cluster">
@@ -236,9 +236,10 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
   </div>
 </section>
 
-<section id="box-score" class="section">
+<section id="scorecard" class="section">
   <div class="container">
-    <div class="feature feature--wide-visual">
+    <!-- id="box-score" is this section's older anchor; kept so old links still land here -->
+    <div id="box-score" class="feature feature--wide-visual">
       <div class="feature__content">
         <p class="eyebrow">Scorecard · your private dashboard</p>
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>

@@ -171,7 +171,7 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
           <p class="eyebrow">Websites &amp; SEO · Free Scouting Report</p>
           <ol class="numbered-list">
             <li class="numbered-list__item">
-              <span>We check your website: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
+              <span>We take a quick look at your main pages, no logins needed: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
             </li>
             <li class="numbered-list__item">
               <span>A short call to walk through your results.</span>
