@@ -1,8 +1,8 @@
 ---
 layout: layout.html
-seoTitle: "Free Website Audit | Contact Line Drive Digital"
+seoTitle: "Free Scouting Report | Contact Line Drive Digital"
 title: Contact
-description: "Get a free website audit, or start with a $500 Game Plan for your website or your tools."
+description: "Get a free Scouting Report on your website, or start with a $500 Game Plan for your website or your tools."
 ---
 
 <section class="section section--intro">
@@ -13,7 +13,7 @@ description: "Get a free website audit, or start with a $500 Game Plan for your 
         <h1 class="heading heading--xl">Let's talk about your next customer<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
-        Tell us a little about your business. Website or SEO? Your audit is free. Apps &amp; AI starts with a $500
+        Tell us a little about your business. Website or SEO? Your Scouting Report is free. Apps &amp; AI starts with a $500
         Game Plan. Want to compare prices first? See <a href="/services/" class="link">Websites &amp; SEO pricing</a>
         or <a href="/apps/" class="link">Apps &amp; AI pricing</a>.
       </p>
@@ -91,8 +91,8 @@ description: "Get a free website audit, or start with a $500 Game Plan for your 
             <legend class="form__legend">What do you need?</legend>
             <div class="cluster">
               <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="Free audit" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Free audit</span>
+                <input class="toggle__input" type="checkbox" name="needs" value="Scouting Report" />
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Free Scouting Report</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Game Plan" />
@@ -111,8 +111,8 @@ description: "Get a free website audit, or start with a $500 Game Plan for your 
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>SEO</span>
               </label>
               <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="Box Score" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Box Score</span>
+                <input class="toggle__input" type="checkbox" name="needs" value="Scorecard" />
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Scorecard</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Quick tool / automation" />
@@ -168,10 +168,10 @@ description: "Get a free website audit, or start with a $500 Game Plan for your 
         </div>
         <div class="card card--rounded card--grow">
           <h2 class="heading heading--sm">What happens next</h2>
-          <p class="eyebrow">Websites &amp; SEO · Free audit</p>
+          <p class="eyebrow">Websites &amp; SEO · Free Scouting Report</p>
           <ol class="numbered-list">
             <li class="numbered-list__item">
-              <span>We run a free Scouting Report: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
+              <span>We check your website: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
             </li>
             <li class="numbered-list__item">
               <span>A short call to walk through your results.</span>

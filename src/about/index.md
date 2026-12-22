@@ -88,7 +88,7 @@ description: "Jeremy Caldwell brings 20 years of web development to local busine
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Measured</h3>
-        <p class="text text--muted">Website and SEO clients get Box Score, your private dashboard: form leads, website calls and Google profile calls, refreshed daily.</p>
+        <p class="text text--muted">Website and SEO clients get the Scorecard, your private dashboard: form leads, website calls and Google profile calls, refreshed daily.</p>
       </li>
       <li class="card">
         <h3 class="heading heading--sm">Honest about AI</h3>
@@ -105,7 +105,7 @@ description: "Jeremy Caldwell brings 20 years of web development to local busine
       <li class="card card--cta">
         <h3 class="heading heading--sm">Sound like a fit?</h3>
         <p class="text text--muted">Jeremy replies personally. No obligation.</p>
-        <div><a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a></div>
+        <div><a href="/contact/?need=scouting-report" class="button button--primary">Get a free Scouting Report</a></div>
         <a href="/contact/?need=game-plan" class="link">Or start with a $500 Game Plan <span class="link__arrow" aria-hidden="true">→</span></a>
       </li>
     </ul>
