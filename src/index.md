@@ -17,10 +17,10 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <div class="intro__aside">
         <p class="lead">
           More calls from the towns you serve. We build and run your website, work your Google rankings every month,
-          and build the tools that save you time. Websites and SEO start with a free audit.
+          and build the tools that save you time. Websites and SEO start with a free Scouting Report.
         </p>
         <div class="cluster">
-          <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
+          <a href="/contact/?need=scouting-report" class="button button--primary">Get a free Scouting Report</a>
           <a href="/work/" class="button button--secondary">See our work</a>
         </div>
       </div>
@@ -145,7 +145,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         </svg>
         <span class="service-grid__name">Apps &amp; AI <span class="service-grid__price">$500 Game Plan first</span></span>
       </a>
-      <a href="/services/#box-score" class="service-grid__item">
+      <a href="/services/#scorecard" class="service-grid__item">
         <svg class="icon"
           width="24"
           height="24"
@@ -157,7 +157,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           <path d="M16 20v-7"></path>
           <path d="M3 20h18"></path>
         </svg>
-        <span class="service-grid__name">Box Score <span class="service-grid__price">With Website or SEO</span></span>
+        <span class="service-grid__name">Scorecard <span class="service-grid__price">With Website or SEO</span></span>
       </a>
     </div>
     <div class="grid grid--2">
@@ -240,10 +240,10 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
   <div class="container">
     <div class="feature feature--wide-visual">
       <div class="feature__content">
-        <p class="eyebrow">Box Score · your private dashboard</p>
+        <p class="eyebrow">Scorecard · your private dashboard</p>
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
         <p class="lead">
-          Box Score is a private dashboard that shows the calls and form leads your site brings in, where they came
+          The Scorecard is a private dashboard that shows the calls and form leads your site brings in, where they came
           from, and what to do next to get more. It comes with Website and SEO, or on its own for $75/month.
         </p>
         <ul class="checklist">
@@ -309,12 +309,12 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           </li>
         </ul>
         <div class="cluster">
-          <a href="/contact/?need=free-audit" class="button button--primary">Get a free audit</a>
-          <a href="/services/#box-score" class="button button--secondary">See Box Score</a>
+          <a href="/contact/?need=scouting-report" class="button button--primary">Get a free Scouting Report</a>
+          <a href="/services/#scorecard" class="button button--secondary">See the Scorecard</a>
         </div>
       </div>
       <figure class="stack">
-        {% image "images/product/box-score-overview.jpg", "Sample Box Score report for a made-up plumbing business: 31 leads in November, 13 forms and 18 website calls, up 41% from October", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 40rem" } %}
+        {% image "images/product/scorecard-overview.jpg", "Sample Scorecard for a made-up plumbing business: 31 leads in November, 13 forms and 18 website calls, up 41% from October", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 40rem" } %}
         <figcaption class="screenshot__caption">Sample: 31 leads in November, 13 forms and 18 website calls, up 41% from October.</figcaption>
       </figure>
     </div>
@@ -350,12 +350,12 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 1</p>
         <h3 class="heading heading--sm">Scout</h3>
-        <p class="text text--muted">A free Scouting Report: your score out of 100 and the top three issues costing you calls.</p>
+        <p class="text text--muted">Where you stand. A free Scouting Report: your score out of 100 and the top three issues costing you calls.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 2</p>
         <h3 class="heading heading--sm">Plan</h3>
-        <p class="text text--muted">A $500 Game Plan: what to build, fix or automate, in order. Every job gets a fixed price before work starts.</p>
+        <p class="text text--muted">What to do. A $500 Game Plan: what to build, fix or automate, in order. Every job gets a fixed price before work starts.</p>
       </li>
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 3</p>
@@ -365,7 +365,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <li class="card card--compact">
         <p class="eyebrow eyebrow--muted">Step 4</p>
         <h3 class="heading heading--sm">Score</h3>
-        <p class="text text--muted">Website and SEO clients get Box Score from day one: the calls and forms the work brings in, and what to do next.</p>
+        <p class="text text--muted">Whether it's working. Website and SEO clients get the Scorecard from day one: the calls and forms the work brings in, and what to do next.</p>
       </li>
     </ol>
   </div>
@@ -374,7 +374,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
 <section class="section">
   <div class="container">
     <div class="cta reveal">
-      <p class="eyebrow eyebrow--on-dark">Free audit</p>
+      <p class="eyebrow eyebrow--on-dark">Free Scouting Report</p>
       <h2 class="heading heading--lg cta__title">Let's talk about your next customer.</h2>
       <p class="lead lead--on-dark cta__text">
         Have a website? We'll run a Scouting Report: your score out of 100, the top three issues costing you calls, and how
@@ -385,7 +385,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         <span>Jeremy replies personally. No obligation.</span>
       </p>
       <div class="cluster cluster--center cta__actions">
-        <a href="/contact/?need=free-audit" class="button button--light">Get a free audit</a>
+        <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
       </div>
     </div>
   </div>
