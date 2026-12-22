@@ -106,7 +106,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
         <a href="#ongoing-seo" class="options__item">
           <span class="options__need">More calls from the site I have</span>
           <span class="options__offer">SEO</span>
-          <span class="options__price">From $250 per round <span class="options__terms">Scorecard included</span></span>
+          <span class="options__price">From $250 per round <span class="options__terms">with 60 days of Scorecard</span></span>
           <span class="options__arrow" aria-hidden="true">→</span>
         </a>
       </li>
@@ -491,8 +491,8 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <strong class="plan__amount">From $250</strong>
             <span class="plan__unit">per round</span>
           </p>
-          <p class="plan__text">One new page, a Google Business Profile refresh and the top fix. Your Scorecard is included.</p>
-          <p class="plan__note">Need more in a round? We quote it before work starts. No long-term contract.</p>
+          <p class="plan__text">One new page, a Google Business Profile refresh and the top fix, plus 60 days of Scorecard.</p>
+          <p class="plan__note">With a round every month, your Scorecard never runs out. After a single round, keep it for $75/month. Need more in a round? We quote it before work starts. No long-term contract.</p>
         </div>
         <div><a href="/contact/?need=seo" class="button button--light">Talk about SEO</a></div>
       </div>
@@ -508,7 +508,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
         <p class="eyebrow">Scorecard · included with Website and SEO</p>
         <h2 class="heading heading--lg">See what the work brings in.</h2>
         <p class="lead">
-          Your private dashboard, refreshed daily. It comes with Website and SEO. Keeping your own site and doing the
+          Your private dashboard, refreshed daily. It comes with Website for as long as you're on the plan, and with SEO for 60 days after each round. Keeping your own site and doing the
           work yourself? Take it on its own.
         </p>
         <ul class="checklist">
@@ -585,7 +585,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <strong class="plan__amount">$75</strong>
             <span class="plan__unit">/ month</span>
           </p>
-          <p class="plan__text">Already included with Website and SEO.</p>
+          <p class="plan__text">Already included with Website, and for 60 days after each SEO round.</p>
           <p class="plan__note">Your numbers come from your own Google accounts. You invite us in and never share a password.</p>
         </div>
         <div><a href="/contact/?need=scorecard" class="button button--light">Get the Scorecard</a></div>
@@ -655,7 +655,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">SEO</a>: we run your site and keep working your list. You pay for each one, and the Scorecard comes with both, so you never pay for it twice. Need a custom tool too? See <a href="/apps/" class="link">Apps &amp; AI</a>.
+            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">SEO</a>: we run your site and keep working your list. You pay for each one, and the Scorecard is part of your website plan, so you never pay for it twice. Need a custom tool too? See <a href="/apps/" class="link">Apps &amp; AI</a>.
           </p>
         </details>
         <details class="faq__item">

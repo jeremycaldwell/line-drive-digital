@@ -245,7 +245,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
         <p class="lead">
           The Scorecard is a private dashboard that shows the calls and form leads your site brings in, where they came
-          from, and what to do next to get more. It comes with Website and SEO, or on its own for $75/month.
+          from, and what to do next to get more. It comes with every Website plan, with each SEO round for 60 days, or on its own for $75/month.
         </p>
         <ul class="checklist">
           <li class="checklist__item">
