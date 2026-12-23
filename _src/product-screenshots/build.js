@@ -1,4 +1,4 @@
-// Builds the sample Box Score and Scorecard screenshots in src/images/product/.
+// Builds the sample Scorecard, Scouting Report and Game Plan screenshots in src/images/product/.
 // Each screen uses the app's real stylesheet with made-up data for "Your
 // Business", is laid out at about 1.3x the width it gets on the site (so text
 // stays readable), rendered at 2x with headless Chrome, then trimmed to its
@@ -24,7 +24,7 @@ const bulb =
 const ybLogo =
   '<svg viewBox="0 0 100 100" width="100%" height="100%" aria-hidden="true"><rect width="100" height="100" rx="12" fill="#3b281d"/><text x="50" y="63" text-anchor="middle" font-family="outfit, sans-serif" font-weight="700" font-size="40" fill="#fff">YB</text></svg>';
 
-// ------------------------------------------------------------------ Box Score
+// ------------------------------------------------------------------ Scorecard
 const bsPage = (body, extraCss = '') => `<!doctype html><html><head><meta charset="utf-8">
 <link rel="stylesheet" href="boxscore.css"><style>.title__logo svg{display:block}${extraCss}</style></head><body>
 <main class="wrap">${body}</main></body></html>`;
@@ -83,13 +83,13 @@ ${compRow('Competitor C', 'Sutherlin, OR', '4.7 on Google, 41 reviews', 'No webs
 // --------------------------------------------------------------------- shots
 // width: layout width in CSS px. Each image is trimmed to its content.
 const shots = [
-  // Home, Box Score section (~550px slot)
-  { out: 'box-score-overview', width: 720, html: bsPage(bsTitle + `<div class="summary"><strong>This month in brief</strong><p>You had 31 leads this month, 13 forms and 18 calls, up from 22 in October. Water heater jobs brought in the most.</p><p>Our next step is a Roseburg service page: reaching the top three for "plumber roseburg" could bring in four to six more calls a month.</p></div>` + kpis) },
-  // Websites & SEO, Box Score card (~540px slot)
-  { out: 'box-score-leads', width: 700, html: bsPage(kpis + `<div class="row">${leadsChart}</div>`) },
+  // Home, Scorecard section (~550px slot)
+  { out: 'scorecard-overview', width: 720, html: bsPage(bsTitle + `<div class="summary"><strong>This month in brief</strong><p>You had 31 leads this month, 13 forms and 18 calls, up from 22 in October. Water heater jobs brought in the most.</p><p>Our next step is a Roseburg service page: reaching the top three for "plumber roseburg" could bring in four to six more calls a month.</p></div>` + kpis) },
+  // Websites & SEO, Scorecard card (~540px slot)
+  { out: 'scorecard-leads', width: 700, html: bsPage(kpis + `<div class="row">${leadsChart}</div>`) },
   // Websites & SEO, SEO plan (~535px slot)
-  { out: 'box-score-next-steps', width: 760, html: bsPage(improve, '.insights{grid-template-columns:1fr 1fr}') },
-  // Websites & SEO, free audit card (~540px slot), and Contact sidebar
+  { out: 'scorecard-next-steps', width: 760, html: bsPage(improve, '.insights{grid-template-columns:1fr 1fr}') },
+  // Websites & SEO, Scouting Report card (~540px slot), and Contact sidebar
   { out: 'scouting-report', width: 700, html: scPage('Scouting Report  ·  December 1, 2026', score + costing) },
   // Contact sidebar (~420px slot)
   { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report  ·  December 1, 2026', score) },

@@ -151,7 +151,7 @@ components:
 
 A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight; the homepage opens and closes on full-width Dugout bands. The only loud color is Line Drive Orange, the logo's "ball". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.
 
-Density is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Box Score screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.
+Density is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Scorecard screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.
 
 The site rejects agency gloss (gradients, glassmorphism, stock team photos), a heavy baseball theme (stitching, diamonds, jersey fonts) and cold SaaS blue.
 
@@ -267,7 +267,7 @@ Two-column copy + visual panel, 24px radius, 3.5rem padding, Oat or Dugout, one 
 - **Split panel:** copy on Oat beside a product screenshot that runs off the bottom of an Oat Hover mat. Alternate sides when stacked.
 - **Work:** the lead project in a large Dugout panel, the next two on Oat Hover mats.
 - **Steps:** four steps on one line with a Line Drive Orange ball on each.
-- **Closing:** full-width Dugout band with Jeremy's photo beside the free audit offer.
+- **Closing:** full-width Dugout band with Jeremy's photo beside the free Scouting Report offer.
 
 Homepage headings stand alone, without an eyebrow above them.
 

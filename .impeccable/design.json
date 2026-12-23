@@ -219,7 +219,7 @@
       "kind": "button",
       "refersTo": "button-primary",
       "description": "Saddle Brown pill for the one main action in view.",
-      "html": "<a href=\"#\" class=\"ds-btn ds-btn-primary\">Get a free audit</a>",
+      "html": "<a href=\"#\" class=\"ds-btn ds-btn-primary\">Get a free Scouting Report</a>",
       "css": ".ds-btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 1rem 1.5rem; border: 0; border-radius: 624.9375rem; font-family: inter, arial, sans-serif; font-size: 1rem; font-weight: 600; letter-spacing: -0.0125rem; text-decoration: none; cursor: pointer; } .ds-btn:focus-visible { outline: 2px solid #3b281d; outline-offset: 2px; } .ds-btn-primary { background: #3b281d; color: #fff; box-shadow: inset 0 1px 0 rgba(255,255,255,0.08); } .ds-btn-primary:hover { background: #4d3628; }"
     },
     {
@@ -281,7 +281,7 @@
   ],
   "narrative": {
     "northStar": "The Straight Line",
-    "overview": "A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight. The only loud color is Line Drive Orange, the logo's \"ball\". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.\n\nDensity is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Box Score screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.\n\nThe site rejects agency gloss (gradients, glassmorphism, stock team photos), a heavy baseball theme (stitching, diamonds, jersey fonts) and cold SaaS blue.",
+    "overview": "A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight. The only loud color is Line Drive Orange, the logo's \"ball\". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.\n\nDensity is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Scorecard screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.\n\nThe site rejects agency gloss (gradients, glassmorphism, stock team photos), a heavy baseball theme (stitching, diamonds, jersey fonts) and cold SaaS blue.",
     "keyCharacteristics": [
       "White page, warm oat panels, dark Dugout panels: three surfaces, no more.",
       "One accent, Line Drive Orange, used as a punctuation mark rather than a fill.",

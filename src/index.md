@@ -12,11 +12,11 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         <span class="heading__line">Book the job<span class="heading__dot">.</span></span>
       </h1>
       <p class="lead lead--on-dark">
-        More calls from the towns you serve. We build and run your website, work your Google rankings every month,
-        and build the tools that save you time. Websites and SEO start with a free audit.
+        More calls from the towns you serve. We build and run your website, get you found on Google
+        and build the tools that save you time. Websites and SEO start with a free Scouting Report.
       </p>
       <div class="cluster">
-        <a href="/contact/?need=free-audit" class="button button--light">Get a free audit</a>
+        <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
         <a href="/work/" class="button button--ghost">See our work</a>
       </div>
     </div>
@@ -164,25 +164,26 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       </li>
       <li class="offers__item">
         <div class="offers__visual">
-          {% image "images/product/box-score-overview.jpg", "", { class: "screenshot screenshot--framed", sizes: "(max-width: 37.5rem) 75vw, (max-width: 56.25rem) 45vw, 17rem" } %}
+          {% image "images/product/scorecard-overview.jpg", "", { class: "screenshot screenshot--framed", sizes: "(max-width: 37.5rem) 75vw, (max-width: 56.25rem) 45vw, 17rem" } %}
         </div>
-        <h3 class="heading heading--sm">Box Score</h3>
+        <h3 class="heading heading--sm">Scorecard</h3>
         <p class="offers__text">Your private dashboard: every lead, and what to do next.</p>
         <p class="offers__price">With Website or SEO</p>
-        <a href="/services/#box-score" class="button button--primary button--small" aria-label="Learn more about Box Score">Learn more</a>
+        <a href="/services/#scorecard" class="button button--primary button--small" aria-label="Learn more about the Scorecard">Learn more</a>
       </li>
     </ul>
   </div>
 </section>
 
-<section id="box-score" class="section section--roomy section--flush">
-  <div class="container">
+<section id="scorecard" class="section section--roomy section--flush">
+  <!-- id="box-score" is this section's older anchor; kept so old links still land here -->
+  <div id="box-score" class="container">
     <div class="section-header section-header--aside">
       <h2 class="heading heading--lg">See exactly what your website brings in.</h2>
       <p class="lead">
-        Box Score is a private dashboard that shows the calls and form leads your site brings in, where they came
-        from, and what to do next to get more. It comes with Website and SEO, or on its own for $75/month.
-        <a href="/services/#box-score" class="link">See Box Score <span class="link__arrow" aria-hidden="true">→</span></a>
+        The Scorecard is a private dashboard that shows the calls and form leads your site brings in, where they came
+        from, and what to do next to get more. It comes with every Website plan, with each SEO round for 60 days, or on its own for $75/month.
+        <a href="/services/#scorecard" class="link">See the Scorecard <span class="link__arrow" aria-hidden="true">→</span></a>
       </p>
     </div>
     <div class="stack">
@@ -194,18 +195,18 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         </div>
         <figure class="split__mat">
           <div class="decor decor--large decor--top-right" aria-hidden="true"></div>
-          {% image "images/product/box-score-leads.jpg", "Sample Box Score report: 31 leads in November, up 41%, with a chart of forms and website calls by month", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
+          {% image "images/product/scorecard-leads.jpg", "Sample Scorecard: 31 leads in November, up 41%, with a chart of forms and website calls by month", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
           <figcaption class="screenshot__caption">Sample: 31 leads in November, up 41% from October.</figcaption>
         </figure>
       </div>
       <div class="split split--reverse">
         <div class="split__copy">
           <h3 class="heading heading--md">What to do next</h3>
-          <p class="lead">A ranked list of improvements with the impact we expect, and a button to have us do it.</p>
+          <p class="lead">A ranked list of improvements with the impact we expect, and a button to get a quote for any of them.</p>
           <p class="label">Sample data</p>
         </div>
         <figure class="split__mat">
-          {% image "images/product/box-score-next-steps.jpg", "Sample Box Score report, Where to improve: add a Roseburg service page, then make the site faster on phones", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
+          {% image "images/product/scorecard-next-steps.jpg", "Sample Scorecard, Where to improve: add a Roseburg service page, then make the site faster on phones", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
           <figcaption class="screenshot__caption">Sample: first add a Roseburg service page, then make the site faster on phones.</figcaption>
         </figure>
       </div>
@@ -267,12 +268,12 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <li class="steps__item">
         <p class="text text--muted">Step 1</p>
         <h3 class="heading heading--sm">Scout</h3>
-        <p class="text text--muted">A free Scouting Report: your score out of 100 and the top three issues costing you calls.</p>
+        <p class="text text--muted">Where you stand. A free Scouting Report: your score out of 100 and the top three issues costing you calls.</p>
       </li>
       <li class="steps__item">
         <p class="text text--muted">Step 2</p>
         <h3 class="heading heading--sm">Plan</h3>
-        <p class="text text--muted">A $500 Game Plan: what to build, fix or automate, in order. Every job gets a fixed price before work starts.</p>
+        <p class="text text--muted">What to do. A $500 Game Plan: what to build, fix or automate, in order. Every job gets a fixed price before work starts.</p>
       </li>
       <li class="steps__item">
         <p class="text text--muted">Step 3</p>
@@ -282,7 +283,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <li class="steps__item">
         <p class="text text--muted">Step 4</p>
         <h3 class="heading heading--sm">Score</h3>
-        <p class="text text--muted">Website and SEO clients get Box Score from day one: the calls and forms the work brings in, and what to do next.</p>
+        <p class="text text--muted">Whether it's working. Website and SEO clients get the Scorecard from day one: the calls and forms the work brings in, and what to do next.</p>
       </li>
     </ol>
   </div>
@@ -298,6 +299,6 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       you stack up against two local competitors. No website yet? We'll show you who you're up against on Google.
     </p>
     <p class="closing__person">Jeremy replies personally. No obligation.</p>
-    <a href="/contact/?need=free-audit" class="button button--light">Get a free audit</a>
+    <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
   </div>
 </section>

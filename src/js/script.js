@@ -138,11 +138,11 @@ window.addEventListener('DOMContentLoaded', () => {
   };
 
   /**
-   * Hero Box Score lead feed: after the headline and logo hit (4.1s, see the
+   * Hero Scorecard lead feed: after the headline and logo hit (4.1s, see the
    * timing map in variables.css), a new lead arrives at the top every 6s, the
    * others slide down, the oldest drops off, and the new lead's chip moves from
    * "New lead" to its type (form lead, website call or Google call), the three
-   * lead types Box Score tracks.
+   * lead types the Scorecard tracks.
    */
   const inbox = document.querySelector('.inbox');
 
@@ -289,7 +289,7 @@ window.addEventListener('DOMContentLoaded', () => {
   /**
    * Lead tracking. Sends phone taps and contact form sends to Google Analytics
    * as phone_call_click and generate_lead events, where they count as leads in
-   * Box Score. The container loaded in the page head is a Google tag, which
+   * the Scorecard. The container loaded in the page head is a Google tag, which
    * takes gtag commands (an arguments object on the data layer). A plain
    * { event: name } push is ignored by it, so nothing reached Analytics.
    */
@@ -317,13 +317,15 @@ window.addEventListener('DOMContentLoaded', () => {
     const sent = document.getElementById('sent');
 
     // Pre-select a "What do you need?" option from the link, e.g.
-    // /contact/?need=free-audit ticks "Free audit" (value lowercased, each run of
+    // /contact/?need=scouting-report ticks "Scouting Report" (value lowercased, each run of
     // non-alphanumerics → -, so "Quick tool / automation" is quick-tool-automation).
-    // Box Score report buttons also pass ?website= and ?message= to prefill those fields.
+    // Scorecard report buttons also pass ?website= and ?message= to prefill those fields.
     const params = new URLSearchParams(window.location.search);
-    // The Game Plan replaced two older offers; links that still use their
-    // slugs tick it instead.
+    // Offers that were renamed or replaced: links that still use an old slug
+    // tick the current one instead.
     const retired = {
+      'free-audit': 'scouting-report',
+      'box-score': 'scorecard',
       'seo-growth-starter': 'game-plan',
       'workflow-review': 'game-plan',
     };

@@ -204,7 +204,7 @@ description: "Custom apps, automations and AI tools built around how your busine
               </span>
             </li>
         </ul>
-        <p class="plan__note">Bigger builds are quoted after the review.</p>
+        <p class="plan__note">Bigger builds are quoted after the Game Plan.</p>
       </div>
     </div>
   </div>

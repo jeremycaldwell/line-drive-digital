@@ -16,33 +16,43 @@ These names and numbers are canonical. Use them exactly, on every page.
 
 | Offer | Name on the site | Price | What is included | Anchor | Contact value / `?need=` |
 |---|---|---|---|---|---|
-| Free audit | **Free audit**; the deliverable is a **Scouting Report**. For Website and SEO | Free | Score out of 100, top three issues costing you calls, comparison with two local competitors. No site yet: a look at local competition on Google. | `/services/#scouting-report` | `Free audit` / `free-audit` |
+| Scouting Report | **Scouting Report**, the free first step for Website and SEO | Free | A quick look at the main pages (up to ten) and what is public online; no logins. Score out of 100, top three issues costing you calls, comparison with two local competitors. No site yet: a look at local competition on Google. | `/services/#scouting-report` | `Scouting Report` / `scouting-report` |
 | Game Plan | **Game Plan** | **$500** one-time. Credited toward an Apps & AI build within 60 days; never toward a website or SEO | The recommended next step, not required. Before a new website: the plan for the build. With a site you keep: what to fix. Doing it yourself: the plan to follow. Every page checked, Google Business Profile, Analytics and Search Console set up with the owner, three local competitors, the pages, services and towns to build or fix first. For Apps & AI: how the business runs, the work worth automating, a rough cost for each idea. | `/services/#game-plan`; `/apps/` for Apps & AI | `Game Plan` / `game-plan` |
-| Website | **Website** | **$175/month**, 12-month minimum | Design, build, hosting, security, backups, content updates, Box Score, and a check-in every six months: go through Box Score together, refresh the site, plan the next round. | `/services/#websites` | `Website` / `website` |
-| Website, own it | **One-time website build** | **$3,500** once, then **$25/month** hosting and maintenance; content updates billed as needed | Same site, you own it. Box Score included. No six-month check-ins. | `/services/#one-time-build` | `One-time website build` / `one-time-website-build` |
-| SEO | **SEO** | **From $250**, monthly or a round at a time; each job quoted before work starts; no long-term contract | Top fixes from the Box Score list, service and town pages, Google Business Profile upkeep, Box Score. | `/services/#ongoing-seo` | `SEO` / `seo` |
-| Box Score | **Box Score** | **$75/month** on its own; included with Website and SEO. Not part of Apps & AI | Private dashboard refreshed daily: leads (forms, website calls, Google profile calls), rankings and traffic (AI assistants included), site health, every page checked monthly, ranked "what to do next", monthly report email. | `/services/#box-score` | `Box Score` / `box-score` |
-| Apps & AI | **Apps & AI** | Starts with the **$500** Game Plan (credited toward a build within 60 days); quick tool or automation **$750–$2,000**; custom app **$2,500–$7,500**; hosting and support **from $50/month** | Written plan first, fixed price before work starts, nothing AI writes goes out without the owner's OK. No Box Score: the dashboard tracks website leads, not tools. | `/apps/` | `Quick tool / automation` / `quick-tool-automation`, `Custom app` / `custom-app` |
+| Website | **Website** | **$175/month**, 12-month minimum | Design, build, hosting, security, backups, content updates, Scorecard, and a check-in every six months: go through the Scorecard together, refresh the site, plan the next round. | `/services/#websites` | `Website` / `website` |
+| Website, own it | **One-time website build** | **$3,500** once, then **$25/month** hosting and maintenance; content updates billed as needed | Same site, you own it. Scorecard included. No six-month check-ins. | `/services/#one-time-build` | `One-time website build` / `one-time-website-build` |
+| SEO | **SEO** | **From $250** a round, once or every month; bigger rounds quoted before work starts; no long-term contract | One round: one new service or town page, a Google Business Profile refresh (post, photos, services, review replies) and the top fix from the Scorecard list. 60 days of Scorecard, counted from the round; a new round restarts the 60 days. After that, $75/month. | `/services/#ongoing-seo` | `SEO` / `seo` |
+| Scorecard | **Scorecard** | **$75/month** on its own; included with Website for as long as the plan runs, and with SEO for 60 days after each round. Not part of Apps & AI | Private dashboard refreshed daily: leads (forms, website calls, Google profile calls), rankings and traffic (AI assistants included), site health, every page checked monthly, ranked "what to do next", monthly report email. Uses the owner's Google accounts, shared by invitation. Without them it still has the site check and speed. | `/services/#scorecard` | `Scorecard` / `scorecard` |
+| Apps & AI | **Apps & AI** | Starts with the **$500** Game Plan (credited toward a build within 60 days); quick tool or automation **$750–$2,000**; custom app **$2,500–$7,500**; hosting and support **from $50/month** | Written plan first, fixed price before work starts, nothing AI writes goes out without the owner's OK. No Scorecard: the dashboard tracks website leads, not tools. | `/apps/` | `Quick tool / automation` / `quick-tool-automation`, `Custom app` / `custom-app` |
 
-The `?need=` value is the contact checkbox value lowercased with runs of non-alphanumerics replaced by `-` (see `src/js/script.js`). Change a checkbox value and every link that uses its slug must change too. The retired slugs `seo-growth-starter` and `workflow-review` still tick Game Plan (see `src/js/script.js`), so older links keep working.
+The `?need=` value is the contact checkbox value lowercased with runs of non-alphanumerics replaced by `-` (see `src/js/script.js`). Change a checkbox value and every link that uses its slug must change too. The retired slugs `free-audit`, `box-score`, `seo-growth-starter` and `workflow-review` still tick the current offer (see `src/js/script.js`), so older links keep working.
 
 ## Glossary
 
 One name for each step. Never swap them.
 
-- **Scouting Report**: the free audit result. Score out of 100, top three issues, two competitors.
-- **Game Plan**: the $500 plan that comes next. Recommended before a new website, not required; also for owners keeping their site or doing the work themselves, and the first step for Apps & AI.
-- **Box Score**: the client dashboard. Always capitalized, always "your private dashboard" on first mention on a page. Comes with Website and SEO only. Never say apps or tools show up in it.
+- **Scouting Report**: free. "Where do you stand?" Score out of 100, top three issues, two competitors.
+- **Game Plan**: "What should you do?" The $500 plan that comes next. Recommended before a new website, not required; also for owners keeping their site or doing the work themselves, and the first step for Apps & AI.
+- **Scorecard**: "Is it working?" The client dashboard (called Box Score until December 2026). Always capitalized, always "your private dashboard" on first mention on a page. Comes with Website and SEO only (SEO: 60 days after each round). Short labels may say "Included with Website and SEO"; any sentence that explains it gives the 60 days. Never say apps or tools show up in it.
 
-"Scorecard" is the internal name of the audit engine behind all three. Never use it on the site; say "every page checked". `npm run lint:content` fails on it, and on the retired names "SEO Growth Starter" and "workflow review".
+- **Site check**: the page-by-page audit scored out of 100. It is a part of the Game Plan and of the Scorecard, never an offer of its own.
 
-The four steps in "How we work" are **Scout, Plan, Play, Score**: the Scouting Report, the Game Plan, the work, and Box Score.
+The retired names are "Free audit", "Box Score", "SEO Growth Starter" and "workflow review"; `npm run lint:content` fails on them. The old slugs `free-audit` and `box-score` still work in links (see `src/js/script.js`), and `/services/#box-score` still lands on the Scorecard.
 
-The business has two lines of work, each with its own page and first step: **Websites & SEO** (`/services/`: Website, SEO, Box Score; starts with the free audit, then the Game Plan) and **Apps & AI** (`/apps/`: starts with the $500 Game Plan). Call the page "Websites & SEO" in nav and links, and use the link text "Websites & SEO pricing". Never "Services & pricing" or "Web services".
+The four steps in "How we work" are **Scout, Plan, Play, Score**: the Scouting Report, the Game Plan, the work, and the Scorecard.
+
+The business has two lines of work, each with its own page and first step: **Websites & SEO** (`/services/`: Website, SEO, Scorecard; starts with the Scouting Report, then the Game Plan) and **Apps & AI** (`/apps/`: starts with the $500 Game Plan). Call the page "Websites & SEO" in nav and links, and use the link text "Websites & SEO pricing". Never "Services & pricing" or "Web services".
 
 Say **Website**, **SEO**, **Apps & AI** for the three services. Do not say: website management, Local SEO, Ongoing SEO, AI for small business, custom AI tools, AI tools & apps. `npm run lint:content` fails on these.
 
-Order the three services Website, SEO, Apps & AI everywhere they are listed together, Box Score after them.
+Order the three services Website, SEO, Apps & AI everywhere they are listed together, Scorecard after them.
+
+## What each one can see
+
+Say this the same way everywhere:
+
+- **Scouting Report**: the main pages and what anyone can see online. No logins needed.
+- **Game Plan** and **Scorecard**: the whole site, plus the owner's Google Business Profile, Analytics and Search Console. The owner invites us and never shares a password. If one can't be connected, we still check every page and the speed, and say what we couldn't see.
+- **The score out of 100** rates the website itself, never visits, rankings or calls. The Scouting Report scores a quick look and the site check scores every page, so the two can differ. Don't compare one with the other.
 
 ## Voice
 
@@ -53,7 +63,7 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 - AI is a tool, not the pitch. Say what it does ("drafts the reply for you to approve"), and always "nothing goes out without your OK".
 - Honest about time: SEO "is measured in months, not days".
 - Don't promise a meeting schedule. The only set check-in is the Website plan's, every six months.
-- Baseball is a light touch: product names (Scouting Report, Game Plan, Box Score, Line Drive) and the occasional heading, such as the Scout, Plan, Play, Score steps. No baseball metaphors in body copy.
+- Baseball is a light touch: product names (Scouting Report, Game Plan, Scorecard, Line Drive) and the occasional heading, such as the Scout, Plan, Play, Score steps. No baseball metaphors in body copy.
 - American English (color, optimize, canceled). Checklist items use `Term — detail`; running prose uses colons, not em dashes.
 - Sample data in mockups (lead inbox, chat, estimate) is clearly labeled "sample" and uses local towns (Roseburg, Sutherlin, Winston, Oakland) and trades we serve.
 
@@ -61,19 +71,19 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 
 | Page | Job | Must include | Primary CTA |
 |---|---|---|---|
-| Home | Make the promise, name the three services and Box Score, show proof, show the price range, send to the free audit | Trades strip, the four offers with prices and correct anchors, Box Score section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free audit |
-| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order free audit, Game Plan, Website (then the one-time build), SEO, Box Score. Apps & AI is only linked from the FAQ | Free audit, Game Plan, two service cards, Box Score, FAQ with the full Website and SEO price list | Get a free audit (and per-offer links) |
-| Apps & AI | The three price tiers and what we can build, with the human-in-the-loop promise | Game Plan first, hosting price, no Box Score claims | Get a Game Plan (links preselect `game-plan`) |
-| Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Get a free audit (and a $500 Game Plan) |
-| About | Who Jeremy is, why a local business should trust a one-person studio, how we work | Box Score under "Measured" | Get a free audit (and a $500 Game Plan) |
-| Contact | Lowest-friction path to the right first step: free audit for Website and SEO, $500 Game Plan for a plan first or for Apps & AI | One checkbox per offer on the sheet in offer-sheet order, "what happens next" for both paths | Send message |
+| Home | Make the promise, name the three services and Scorecard, show proof, show the price range, send to the Scouting Report | Trades strip, the four offers with prices and correct anchors, Scorecard section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free Scouting Report |
+| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order Scouting Report, Game Plan, Website (then the one-time build), SEO, Scorecard. Apps & AI is only linked from the FAQ | The three questions, the "What do you need?" list with every price, then a section for each offer, FAQ (Google access, what the score means) | Get a free Scouting Report (and per-offer links) |
+| Apps & AI | The three price tiers and what we can build, with the human-in-the-loop promise | Game Plan first, hosting price, no Scorecard claims | Get a Game Plan (links preselect `game-plan`) |
+| Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Get a free Scouting Report (and a $500 Game Plan) |
+| About | Who Jeremy is, why a local business should trust a one-person studio, how we work | Scorecard under "Measured" | Get a free Scouting Report (and a $500 Game Plan) |
+| Contact | Lowest-friction path to the right first step: Scouting Report for Website and SEO, $500 Game Plan for a plan first or for Apps & AI | One checkbox per offer on the sheet in offer-sheet order, "what happens next" for both paths | Send message |
 | llms.txt | Same facts as the Websites & SEO and Apps & AI pages, for AI assistants | Full offer sheet with prices | n/a |
 
 ## Workflow: changing an offer, price or name
 
 1. Update the offer sheet in this file first. Decide the name, price and what is included.
-2. Change `src/services/index.md`: the service card, the detail section, and the "What does it cost?" FAQ answer.
-3. Change `src/index.md`: hero lead, offer names, prices and anchors, Box Score section, "How we work" price line.
+2. Change `src/services/index.md`: the three-questions card if it has one, its row in the "What do you need?" list, and the detail section.
+3. Change `src/index.md`: hero lead, offer names, prices and anchors, Scorecard section, "How we work" price line.
 4. Change `src/apps/index.md` if it touches Apps & AI or hosting.
 5. Change `src/contact/index.md` checkbox labels and values, then every `?need=` link that used the old slug (`grep -rn 'need=' src`).
 6. Change `src/llms.njk`. It mirrors both pricing pages for AI assistants and is easy to forget.
@@ -83,14 +93,14 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 
 ## Product screenshots
 
-Box Score, Scouting Report and Game Plan screenshots live in `src/images/product/`. They show sample data for a made-up "Your Business", never a real client, and each one says "Sample data" on screen and "Sample" in its alt text. Show only features that are sold on the site. Regenerate them with `node _src/product-screenshots/build.js`; see the README beside it.
+Scorecard, Scouting Report and Game Plan screenshots live in `src/images/product/`. They show sample data for a made-up "Your Business", never a real client, and each one says "Sample data" on screen and "Sample" in its alt text. Show only features that are sold on the site. Regenerate them with `node _src/product-screenshots/build.js`; see the README beside it.
 
 | Image | Where it appears |
 |---|---|
-| box-score-overview.jpg | Home, Box Score offer |
-| box-score-leads.jpg | Home Box Score section; Websites & SEO page, Box Score card |
-| box-score-next-steps.jpg | Home Box Score section; Websites & SEO page, SEO plan |
-| scouting-report.jpg | Websites & SEO page, free audit card |
+| scorecard-overview.jpg | Home, Scorecard offer |
+| scorecard-leads.jpg | Home Scorecard section; Websites & SEO page, Scorecard card |
+| scorecard-next-steps.jpg | Home Scorecard section; Websites & SEO page, SEO plan |
+| scouting-report.jpg | Websites & SEO page, Scouting Report card |
 | scouting-report-score.jpg | Contact page |
 | game-plan.jpg | Websites & SEO page, Game Plan |
 
@@ -102,7 +112,7 @@ Box Score, Scouting Report and Game Plan screenshots live in `src/images/product
 ## Pre-merge checklist
 
 - [ ] Every service, price and product name matches the offer sheet.
-- [ ] Scouting Report, Game Plan and Box Score used for the right thing, and no "Scorecard" on the site.
+- [ ] Scouting Report, Game Plan and Scorecard used for the right thing, with no retired names on the site.
 - [ ] Every link to an offer points at the anchor in the offer sheet.
 - [ ] Every `?need=` slug matches a contact checkbox.
 - [ ] A new reader can answer "what do you do, what does it cost, what do I do next" from this page alone.
