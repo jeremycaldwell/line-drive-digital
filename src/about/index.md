@@ -9,7 +9,7 @@ description: "Jeremy Caldwell brings 20 years of web development to local busine
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">About</p>
+        <p class="eyebrow eyebrow--intro">About</p>
         <h1 class="heading heading--xl">A local studio with big-project experience<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
@@ -26,7 +26,7 @@ description: "Jeremy Caldwell brings 20 years of web development to local busine
     <div class="founder reveal">
       <figure class="founder__figure">
         {% image "images/team/jeremy.jpg", "Jeremy Caldwell, founder of Line Drive Digital", { class: "photo photo--square founder__photo", sizes: "(max-width: 37.5rem) 6rem, (max-width: 56.25rem) 15rem, 31rem" } %}
-        <figcaption class="eyebrow eyebrow--muted">Jeremy · Founder &amp; lead developer</figcaption>
+        <figcaption class="eyebrow eyebrow--muted">Jeremy, founder and lead developer</figcaption>
       </figure>
       <div class="stack stack--24">
         <p class="eyebrow">Who you'll work with</p>

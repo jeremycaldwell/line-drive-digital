@@ -8,7 +8,7 @@ description: "How Line Drive Digital handles the information you send through th
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Privacy</p>
+        <p class="eyebrow eyebrow--intro">Privacy</p>
         <h1 class="heading heading--xl">Privacy policy</h1>
       </div>
       <p class="lead">Short version: we only collect what you send us, we use it to reply, and we never sell it.</p>

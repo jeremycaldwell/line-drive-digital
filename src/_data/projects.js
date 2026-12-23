@@ -6,7 +6,7 @@ const imageHtml = require('../../lib/image.js');
 const projects = [
   {
     name: 'Vance Fabrication LLC',
-    type: 'SEO website · Location & service pages',
+    type: 'SEO website with location and service pages',
     description:
       'Service pages for a welding, fencing and construction company in Eastern Washington.',
     image: 'images/work/vance-fabrication.jpg',
@@ -16,7 +16,7 @@ const projects = [
   },
   {
     name: 'M&G Creative Concrete',
-    type: 'Site rebuild + Google Business Profile · In progress',
+    type: 'Site rebuild and Google Business Profile, in progress',
     description:
       'Service pages and project galleries for a concrete contractor in Eastern Washington.',
     image: 'images/work/mg-creative-concrete.jpg',
@@ -25,7 +25,7 @@ const projects = [
   },
   {
     name: 'Business Finance Tracker',
-    type: 'Custom finance dashboard · Built in-house',
+    type: 'Custom finance dashboard, built in-house',
     description: 'Clients, invoicing, timesheets and projections in one place.',
     image: 'images/work/business-finance-tracker.jpg',
     alt: 'Business Finance Tracker app dashboard',

@@ -9,7 +9,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Websites &amp; SEO</p>
+        <p class="eyebrow eyebrow--intro">Websites &amp; SEO</p>
         <h1 class="heading heading--xl"><span class="heading__line">Get found<span class="heading__dot">.</span></span> <span class="heading__line">Get the call<span class="heading__dot">.</span></span></h1>
       </div>
       <div class="intro__aside">
@@ -26,7 +26,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
     <div class="showcase showcase--even">
       <div class="code">
         <div class="code__header">
-          <p class="label label--on-dark">What we build · sample</p>
+          <p class="label label--on-dark">Sample page code</p>
           <p class="label label--on-dark">HTML</p>
         </div>
         <pre class="code__body" role="img" aria-label="Sample page code: a title, heading and business details written so Google can read them"><code>&lt;<i>title</i>&gt;<b>Water Heater Repair in Roseburg, OR</b>&lt;/<i>title</i>&gt;
@@ -42,7 +42,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
 &lt;/<i>script</i>&gt;</code></pre>
       </div>
       <div class="card card--rounded">
-        <p class="label">What customers find · sample</p>
+        <p class="label">Sample search result</p>
         <div class="card__visual card__visual--fill">
           <svg class="rank" viewBox="0 0 272 200" aria-hidden="true">
             <path class="rank__grid" d="M0 40H272M0 90H272M0 140H272M0 190H272"></path>

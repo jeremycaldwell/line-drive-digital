@@ -38,7 +38,7 @@ Copy, service names, prices and the editing workflow live in `CONTENT.md`. Read 
 - **No inline styles** in templates; add or extend a component instead.
 - **Linting:** `npm run lint` runs stylelint, which enforces BEM class names, bans raw hex/rgb colors outside the tokens file, and requires tokens for spacing, font family, size and weight.
 - `src/js/script.js` – all page JS (menu, animations and live mockups, work filters, contact form)
-- `src/fonts/` – self-hosted Latin woff2 (Inter, Outfit, IBM Plex Mono)
+- `src/fonts/` – self-hosted Latin woff2 (Inter, Outfit)
 - `src/_data/site.json` – site name, URL, description
 - `src/_data/projects.js` – Work page projects (the first three also show on the homepage); card markup is `src/_includes/project-card.njk`
 - `lib/image.js` – responsive image helper used by `{% image %}` and by data files (async shortcodes can't run inside Nunjucks loops)

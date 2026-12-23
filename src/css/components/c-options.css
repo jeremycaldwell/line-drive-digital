@@ -57,10 +57,7 @@
   &__terms {
     font-weight: var(--font-weight-regular);
     color: var(--color-text-muted);
-
-    &::before {
-      content: '· ';
-    }
+    display: block;
   }
 
   &__arrow {

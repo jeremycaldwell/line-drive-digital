@@ -8,7 +8,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Website · SEO · Apps &amp; AI</p>
+        <p class="eyebrow eyebrow--intro">Websites, SEO, Apps &amp; AI</p>
         <h1 class="heading heading--xl heading--enter">
           <span class="heading__line">Show up first<span class="heading__dot">.</span></span>
           <span class="heading__line">Book the job<span class="heading__dot">.</span></span>
@@ -52,20 +52,20 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           </svg>
           <span>
             <strong class="toast__title">New lead</strong>
-            <span class="toast__meta">AC repair · Roseburg · sample</span>
+            <span class="toast__meta">AC repair, Roseburg (sample)</span>
           </span>
         </div>
       </div>
       <div class="inbox">
         <div class="inbox__header">
-          <p class="label label--on-dark">Your new leads · sample</p>
+          <p class="label label--on-dark">Your new leads (sample)</p>
           <span class="inbox__period">This week</span>
         </div>
         <ul class="inbox__list">
           <li class="inbox__row">
             <span class="inbox__main">
               <strong class="inbox__subject">Water heater repair</strong>
-              <span class="inbox__source">Google search · Roseburg</span>
+              <span class="inbox__source">Google search, Roseburg</span>
             </span>
             <span class="inbox__time">2 min ago</span>
             <span class="chip chip--success">
@@ -76,7 +76,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           <li class="inbox__row">
             <span class="inbox__main">
               <strong class="inbox__subject">AC not cooling</strong>
-              <span class="inbox__source">Google search · Sutherlin</span>
+              <span class="inbox__source">Google search, Sutherlin</span>
             </span>
             <span class="inbox__time">18 min ago</span>
             <span class="chip chip--success">
@@ -98,7 +98,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           <li class="inbox__row">
             <span class="inbox__main">
               <strong class="inbox__subject">Roof leak estimate</strong>
-              <span class="inbox__source">Google search · Winston</span>
+              <span class="inbox__source">Google search, Winston</span>
             </span>
             <span class="inbox__time">Last night</span>
             <span class="chip chip--success">
@@ -219,7 +219,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         <div class="card__visual">
           <div class="decor decor--small decor--bottom-left" aria-hidden="true"></div>
           <div class="chat">
-            <p class="label chat__time">Tue · 11:48 pm</p>
+            <p class="label chat__time">Tuesday, 11:48 pm</p>
             <div class="chat__bubble chat__bubble--incoming">Can you come look at my furnace Saturday?</div>
             <div class="chat__slot">
               <div class="chat__typing" aria-hidden="true"><span></span><span></span><span></span></div>
@@ -236,9 +236,9 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
               >
                 <path d="M5 12.5l4.5 4.5L19 7.5"></path>
               </svg>
-              You approved · Booked Sat 9–11am
+              You approved. Booked Sat 9–11am
             </p>
-            <p class="label">After-hours assistant · sample · drafted for your approval</p>
+            <p class="label">Sample after-hours assistant. Drafted for your approval.</p>
           </div>
         </div>
       </div>

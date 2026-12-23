@@ -9,7 +9,7 @@ description: "Custom apps, automations and AI tools built around how your busine
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Apps &amp; AI</p>
+        <p class="eyebrow eyebrow--intro">Apps &amp; AI</p>
         <h1 class="heading heading--xl">Let software do the busywork<span class="heading__dot">.</span></h1>
       </div>
       <div class="intro__aside">
@@ -25,14 +25,14 @@ description: "Custom apps, automations and AI tools built around how your busine
     </div>
     <div class="showcase showcase--even">
       <div class="run">
-        <p class="label label--on-dark">After-hours assistant · sample</p>
+        <p class="label label--on-dark">Sample after-hours assistant</p>
         <ol class="run__list reveal">
           <li class="run__step">
             <span>Text comes in<span class="run__detail">“Can you come look at my furnace Saturday?”</span></span>
             <span class="run__time">11:48 pm</span>
           </li>
           <li class="run__step">
-            <span>AI reads the request<span class="run__detail">Furnace repair · Sutherlin</span></span>
+            <span>AI reads the request<span class="run__detail">Furnace repair, Sutherlin</span></span>
             <span class="run__time">11:48 pm</span>
           </li>
           <li class="run__step">
@@ -51,7 +51,7 @@ description: "Custom apps, automations and AI tools built around how your busine
       </div>
       <div class="card card--rounded">
         <div class="decor decor--small decor--top-right" aria-hidden="true"></div>
-        <p class="label">Estimate builder · sample</p>
+        <p class="label">Sample estimate builder</p>
         <div class="estimate">
           <p class="estimate__notes">50 gal water heater swap, new shutoff valve, haul away the old one</p>
           <div class="estimate__sheet">
@@ -262,17 +262,17 @@ description: "Custom apps, automations and AI tools built around how your busine
           messages.
         </p>
         <p class="price price--on-dark">
-          <span class="price__note">Hosting &amp; support for your tools ·</span>
+          <span class="price__note">Hosting and support for your tools,</span>
           <strong class="price__value">from $50/month</strong>
         </p>
       </div>
       <ul class="tool-list reveal">
         <li class="tool-list__item">
-          <p class="label label--on-dark">After-hours intake</p>
+          <p class="eyebrow eyebrow--on-dark">After-hours intake</p>
           <p class="tool-list__text">Answers questions and qualifies leads while you're off, then drafts the booking for your OK.</p>
         </li>
         <li class="tool-list__item">
-          <p class="label label--on-dark">Paperwork from job notes</p>
+          <p class="eyebrow eyebrow--on-dark">Paperwork from job notes</p>
           <p class="tool-list__text">Field notes turned into invoices, reports and emails.</p>
         </li>
         <li class="tool-list__item tool-list__item--tags">
@@ -351,7 +351,7 @@ description: "Custom apps, automations and AI tools built around how your busine
 <section class="section section--roomy">
   <div class="container">
     <div class="cta reveal">
-      <p class="eyebrow eyebrow--on-dark">Start here · $500</p>
+      <p class="eyebrow eyebrow--on-dark">Start here for $500</p>
       <h2 class="heading heading--lg cta__title">Start with a Game Plan.</h2>
       <p class="lead lead--on-dark cta__text">
         We learn how your business runs and hand you a written plan. The $500 is credited toward any build within 60 days.

@@ -1,41 +1,53 @@
 /* =============================================================================
    TYPOGRAPHY
-   Headings use Outfit Bold to match the logo; labels use IBM Plex Mono.
+   Headings use Outfit Bold to match the logo; everything else uses Inter.
    ========================================================================== */
 
-/* Small mono label above headings */
+/* Small label above a heading: sentence case in the heading font, in a quiet
+   warm gray so the heading leads. Never all caps, never joined with dots. */
 .eyebrow {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: var(--font-size-15);
-  font-weight: var(--font-weight-medium);
-  line-height: var(--leading-snug);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
-  color: var(--color-accent-text);
+  font-family: var(--font-display);
+  font-size: var(--font-size-17);
+  font-weight: var(--font-weight-semibold);
+  line-height: 1.235;
+  letter-spacing: -0.015em;
+  color: var(--color-text-warm);
 
+  /* Above a page's main headline */
+  &--intro {
+    margin-bottom: var(--space-8);
+    font-size: var(--font-size-22);
+
+    @media (--viewport-tablet-down) {
+      font-size: var(--font-size-18);
+    }
+  }
+
+  /* Sits close to its heading, inside parents that space children wider */
+  &:not(.eyebrow--intro):has(+ .heading) {
+    margin-bottom: -0.5em;
+  }
+
+  /* Captions and column titles, not above a heading */
   &--muted {
-    color: var(--color-text-muted);
+    font-family: var(--font-sans);
+    font-size: var(--font-size-15);
+    letter-spacing: var(--tracking-body);
   }
 
   &--on-dark {
-    color: var(--color-on-dark-muted);
+    color: var(--color-on-dark-subtle);
   }
 }
 
-/* Smaller mono caption used inside UI mockups */
+/* Smaller caption used inside UI mockups */
 .label {
   margin: 0;
-  font-family: var(--font-mono);
-  font-size: var(--font-size-11);
-  font-weight: var(--font-weight-regular);
-  letter-spacing: var(--tracking-label);
-  text-transform: uppercase;
+  font-size: var(--font-size-13);
+  font-weight: var(--font-weight-medium);
+  letter-spacing: var(--tracking-body);
   color: var(--color-text-muted);
-
-  @media (--viewport-tablet-down) {
-    font-size: var(--font-size-12);
-  }
 
   &--on-dark {
     color: var(--color-on-dark-muted);

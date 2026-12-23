@@ -157,12 +157,12 @@ window.addEventListener('DOMContentLoaded', () => {
     // since they also show in its toast. Google calls come from the Business
     // Profile, which doesn't report a town.
     const leads = [
-      ['AC tune-up', 'Google search · Sutherlin', 'Form lead'],
-      ['Gutter cleaning', 'Google search · Roseburg', 'Website call'],
+      ['AC tune-up', 'Google search, Sutherlin', 'Form lead'],
+      ['Gutter cleaning', 'Google search, Roseburg', 'Website call'],
       ['Phone call', 'Google Business Profile', 'Google call'],
-      ['Heat pump repair', 'Google search · Winston', 'Form lead'],
-      ['AC unit not cooling', 'Google search · Myrtle Creek', 'Website call'],
-      ['Mini-split install', 'Google search · Oakland', 'Form lead'],
+      ['Heat pump repair', 'Google search, Winston', 'Form lead'],
+      ['AC unit not cooling', 'Google search, Myrtle Creek', 'Website call'],
+      ['Mini-split install', 'Google search, Oakland', 'Form lead'],
     ];
     let next = 0;
 
@@ -181,10 +181,10 @@ window.addEventListener('DOMContentLoaded', () => {
         if (!toast) return;
         const popIn = () => {
           toast.getAnimations().forEach((a) => a.cancel());
-          const town = source.split(' · ')[1];
+          const town = source.split(', ')[1];
           toast.querySelector('.toast__title').textContent = 'New lead';
           toast.querySelector('.toast__meta').textContent = town
-            ? `${subject} · ${town}`
+            ? `${subject}, ${town}`
             : subject;
           toast.classList.remove('is-armed');
           toast.animate(

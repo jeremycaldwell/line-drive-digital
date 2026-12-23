@@ -11,6 +11,7 @@
   --color-text: var(--color-black);
   --color-text-muted: #595959;
   --color-text-subtle: #919191;
+  --color-text-warm: #6f6158; /* labels above headings: 5.9:1 on white, 5.4:1 on oat */
 
   /* Color: oat (light warm surfaces) */
   --color-oat: #f7f4f1;
@@ -67,7 +68,8 @@
   /* Font families */
   --font-sans: inter, arial, 'Helvetica Neue', sans-serif;
   --font-display: outfit, inter, sans-serif;
-  --font-mono: 'IBM Plex Mono', monospace;
+  --font-mono:
+    ui-monospace, menlo, consolas, monospace; /* page code sample only */
 
   /* Font sizes */
   --font-size-11: 0.6875rem;
@@ -76,6 +78,7 @@
   --font-size-14: 0.875rem;
   --font-size-15: 0.9375rem;
   --font-size-16: 1rem;
+  --font-size-17: 1.0625rem;
   --font-size-18: 1.125rem;
   --font-size-22: 1.375rem;
   --font-size-32: 2rem;
@@ -99,7 +102,6 @@
   /* Letter spacing */
   --tracking-body: -0.0187rem;
   --tracking-lead: -0.025rem;
-  --tracking-label: 0.03em;
 
   /* Radius */
   --radius-4: 0.25rem;
