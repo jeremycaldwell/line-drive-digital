@@ -1,0 +1,50 @@
+/* =============================================================================
+   SCENE (homepage hero: a client site on a laptop and new leads on a phone, in
+   front of a local photo). The phone hangs over the photo's corner.
+   ========================================================================== */
+
+.scene {
+  position: relative;
+  box-sizing: border-box;
+  min-height: 31rem;
+  padding: var(--space-48) 0 0 var(--space-48);
+  isolation: isolate;
+
+  @media (--viewport-medium) {
+    min-height: 26rem;
+    padding: var(--space-32) 0 0 var(--space-32);
+  }
+
+  @media (--viewport-tablet-down) {
+    max-width: 38rem;
+  }
+
+  @media (--viewport-phone) {
+    min-height: 21rem;
+    padding: var(--space-24) 0 0 var(--space-24);
+  }
+
+  &__photo {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    border-radius: var(--radius-24);
+    object-fit: cover;
+  }
+
+  & .laptop {
+    width: 86%;
+  }
+
+  & .phone {
+    position: absolute;
+    right: -1em;
+    bottom: -2em;
+
+    @media (--viewport-tablet-down) {
+      right: 0;
+    }
+  }
+}

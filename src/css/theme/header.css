@@ -5,6 +5,25 @@
 .header {
   border-bottom: var(--hairline) solid var(--color-oat);
 
+  /* Sits on the homepage's dark hero */
+  &--dark {
+    border-bottom-color: transparent;
+    background: var(--color-dark);
+
+    & .logo,
+    & .nav__link {
+      color: var(--color-on-dark);
+    }
+
+    & .nav__link:hover {
+      color: var(--color-on-dark-muted);
+    }
+
+    &.header--collapsible .nav__link {
+      border-top-color: var(--color-on-dark-button);
+    }
+  }
+
   &__inner {
     display: flex;
     flex-wrap: wrap;

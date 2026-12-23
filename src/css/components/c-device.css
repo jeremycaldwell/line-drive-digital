@@ -1,0 +1,53 @@
+/* =============================================================================
+   DEVICES (flat laptop and phone frames around a screenshot or mockup)
+   ========================================================================== */
+
+.laptop {
+  &__screen {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    border: 0.625rem solid var(--color-device);
+    border-bottom-width: 0.875rem;
+    border-radius: var(--radius-16) var(--radius-16) 0 0;
+    background: var(--color-device);
+
+    @media (--viewport-phone) {
+      border-width: 0.375rem;
+      border-bottom-width: 0.5rem;
+    }
+  }
+
+  /* Keyboard deck, a little wider than the screen */
+  &__base {
+    height: 1rem;
+    margin: 0 -1em;
+    border-radius: 0 0 var(--radius-16) var(--radius-16);
+    background: var(--color-oat-input);
+
+    @media (--viewport-phone) {
+      height: 0.625rem;
+      margin: 0 -0.5em;
+    }
+  }
+}
+
+/* The hairline keeps the frame visible on a dark page without a shadow */
+.phone {
+  box-sizing: border-box;
+  width: 15rem;
+  border: 0.5rem solid var(--color-device);
+  border-radius: 2.125rem;
+  outline: var(--hairline) solid var(--color-on-dark-edge);
+  background: var(--color-white);
+  overflow: hidden;
+
+  @media (--viewport-medium) {
+    width: 13.5rem;
+  }
+
+  @media (--viewport-phone) {
+    width: 13.5rem;
+  }
+}

@@ -18,9 +18,9 @@ Needs Google Chrome (set `CHROME` to its path if it isn't in /Applications) and 
 
 | Image | Where it appears | Layout width |
 |---|---|---|
-| box-score-overview.jpg | Home, Box Score section | 720px |
-| box-score-leads.jpg | Websites & SEO, Box Score card | 700px |
-| box-score-next-steps.jpg | Websites & SEO, SEO plan | 760px |
+| box-score-overview.jpg | Home, Box Score offer | 720px |
+| box-score-leads.jpg | Home, Box Score section; Websites & SEO, Box Score card | 700px |
+| box-score-next-steps.jpg | Home, Box Score section; Websites & SEO, SEO plan | 760px |
 | scouting-report.jpg | Websites & SEO, free audit card | 700px |
 | scouting-report-score.jpg | Contact, next steps | 540px |
 | game-plan.jpg | Websites & SEO, Game Plan | 700px |

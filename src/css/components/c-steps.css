@@ -1,0 +1,59 @@
+/* =============================================================================
+   STEPS (homepage "How we work": four steps on one line, a ball on each).
+   Phones and tablets drop the line and keep the ball beside each step.
+   ========================================================================== */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-32);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (--viewport-tablet-down) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  &__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-8);
+    padding-top: var(--space-40);
+
+    @media (--viewport-tablet-down) {
+      padding: 0 0 0 var(--space-40);
+    }
+
+    /* The line runs through the gap to the next step */
+    &::before {
+      content: '';
+      position: absolute;
+      top: 0.625rem;
+      left: 0;
+      width: calc(100% + var(--space-32));
+      height: 0.125rem;
+      background: var(--color-dark);
+
+      @media (--viewport-tablet-down) {
+        display: none;
+      }
+    }
+
+    &:last-child::before {
+      width: 100%;
+    }
+
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 1.375rem;
+      height: 1.375rem;
+      border-radius: var(--radius-round);
+      background: var(--color-accent);
+    }
+  }
+}

@@ -61,7 +61,7 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 
 | Page | Job | Must include | Primary CTA |
 |---|---|---|---|
-| Home | Make the promise, name the three services and Box Score, show proof, show the price range, send to the free audit | Service grid with correct anchors, Box Score section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free audit |
+| Home | Make the promise, name the three services and Box Score, show proof, show the price range, send to the free audit | Trades strip, the four offers with prices and correct anchors, Box Score section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free audit |
 | Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order free audit, Game Plan, Website (then the one-time build), SEO, Box Score. Apps & AI is only linked from the FAQ | Free audit, Game Plan, two service cards, Box Score, FAQ with the full Website and SEO price list | Get a free audit (and per-offer links) |
 | Apps & AI | The three price tiers and what we can build, with the human-in-the-loop promise | Game Plan first, hosting price, no Box Score claims | Get a Game Plan (links preselect `game-plan`) |
 | Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Get a free audit (and a $500 Game Plan) |
@@ -73,7 +73,7 @@ Order the three services Website, SEO, Apps & AI everywhere they are listed toge
 
 1. Update the offer sheet in this file first. Decide the name, price and what is included.
 2. Change `src/services/index.md`: the service card, the detail section, and the "What does it cost?" FAQ answer.
-3. Change `src/index.md`: hero lead, service grid labels and anchors, Box Score section, "How we work" price line.
+3. Change `src/index.md`: hero lead, offer names, prices and anchors, Box Score section, "How we work" price line.
 4. Change `src/apps/index.md` if it touches Apps & AI or hosting.
 5. Change `src/contact/index.md` checkbox labels and values, then every `?need=` link that used the old slug (`grep -rn 'need=' src`).
 6. Change `src/llms.njk`. It mirrors both pricing pages for AI assistants and is easy to forget.
@@ -87,16 +87,16 @@ Box Score, Scouting Report and Game Plan screenshots live in `src/images/product
 
 | Image | Where it appears |
 |---|---|
-| box-score-overview.jpg | Home Box Score section |
-| box-score-leads.jpg | Websites & SEO page, Box Score card |
-| box-score-next-steps.jpg | Websites & SEO page, SEO plan |
+| box-score-overview.jpg | Home, Box Score offer |
+| box-score-leads.jpg | Home Box Score section; Websites & SEO page, Box Score card |
+| box-score-next-steps.jpg | Home Box Score section; Websites & SEO page, SEO plan |
 | scouting-report.jpg | Websites & SEO page, free audit card |
 | scouting-report-score.jpg | Contact page |
 | game-plan.jpg | Websites & SEO page, Game Plan |
 
 ## Workflow: adding a page or a project
 
-- New project: add to `src/_data/projects.js`. `type` is a short label a client would recognize ("SEO website · Location & service pages"). `category` is `web` or `ai`. The first three show on the home page, so order matters.
+- New project: add to `src/_data/projects.js`. `type` is a short label a client would recognize ("SEO website · Location & service pages"). `category` is `web` or `ai`. The first three show on the home page, the first one large, so order matters.
 - New page: frontmatter needs `seoTitle` (under 60 characters, place name at the end), `description` (under 160 characters, uses the canonical service names), and an `intro` section with an eyebrow, an `h1` and one lead paragraph. Add it to the nav in `layout.html` and to `src/llms.njk`.
 
 ## Pre-merge checklist

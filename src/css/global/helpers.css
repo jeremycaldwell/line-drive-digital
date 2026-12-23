@@ -61,7 +61,7 @@
   }
 }
 
-/* Shared pop-in motion (rank chart, chat status). --pop-from sets the
+/* Shared pop-in motion (chat status, About trajectory). --pop-from sets the
    starting scale. */
 @keyframes pop {
   from {
@@ -75,7 +75,7 @@
   }
 }
 
-/* Shared line draw (rank chart, About trajectory). The path needs
+/* Shared line draw (About trajectory). The path needs
    pathLength="1", stroke-dasharray: 1 and stroke-dashoffset: 1 before it
    starts; this draws it to 0. */
 @keyframes draw {

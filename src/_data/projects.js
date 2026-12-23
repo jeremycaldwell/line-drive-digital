@@ -1,4 +1,4 @@
-// Work page projects (also the first three on the homepage).
+// Work page projects (also the first three on the homepage, the first one large).
 // Edit this list to add projects. image is relative to src/. url (optional) adds a
 // link to the live site.
 const imageHtml = require('../../lib/image.js');

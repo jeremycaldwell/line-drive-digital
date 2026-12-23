@@ -25,21 +25,19 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * Animated mockups (floating circles, rank chart, chat, About illustration)
+   * Animated mockups (floating circles, chat, About illustration)
    * and .reveal groups start when script.js adds .is-visible to their panel.
    * Mockup panels (the card, feature or CTA that crops the circles) start
    * when half in view, so the whole scene is on screen. Reveal groups start
    * as soon as their top is 10% up the screen: content is never left hidden
-   * below the fold on load, and tall groups on phones still start. Rank
-   * charts, trajectories, chats and reveal groups are armed (hidden) only
+   * below the fold on load, and tall groups on phones still start.
+   * Trajectories, chats and reveal groups are armed (hidden) only
    * here, so without JS they show. Each reveal child gets an index (--i) for
    * its stagger.
    */
   const panels = new Set(
     [
-      ...document.querySelectorAll(
-        '.decor, .trajectory__sun, .rank, .chat, .reveal',
-      ),
+      ...document.querySelectorAll('.decor, .trajectory__sun, .chat, .reveal'),
     ].map((el) =>
       el.matches('.reveal')
         ? el
@@ -49,7 +47,7 @@ window.addEventListener('DOMContentLoaded', () => {
 
   if (panels.size && 'IntersectionObserver' in window) {
     document
-      .querySelectorAll('.rank, .trajectory, .chat, .reveal')
+      .querySelectorAll('.trajectory, .chat, .reveal')
       .forEach((el) => el.classList.add('is-armed'));
     document.querySelectorAll('.reveal').forEach((group) => {
       [...group.children]
@@ -144,18 +142,16 @@ window.addEventListener('DOMContentLoaded', () => {
    * timing map in variables.css), a new lead arrives at the top every 6s, the
    * others slide down, the oldest drops off, and the new lead's chip moves from
    * "New lead" to its type (form lead, website call or Google call), the three
-   * lead types Box Score tracks. Each lead also shows in the toast on the hero
-   * photo, which stays hidden until the first lead arrives.
+   * lead types Box Score tracks.
    */
   const inbox = document.querySelector('.inbox');
 
   if (inbox && canAnimate) {
     const list = inbox.querySelector('.inbox__list');
     const template = list.querySelector('.inbox__row');
-    const ages = ['Just now', '6 min ago', '22 min ago', '1 hr ago'];
-    // Mostly AC / heat pump jobs, to match the technician in the hero photo,
-    // since they also show in its toast. Google calls come from the Business
-    // Profile, which doesn't report a town.
+    // One per row on the phone
+    const ages = ['Just now', '6 min ago', '22 min ago'];
+    // Google calls come from the Business Profile, which doesn't report a town
     const leads = [
       ['AC tune-up', 'Google search · Sutherlin', 'Form lead'],
       ['Gutter cleaning', 'Google search · Roseburg', 'Website call'],
@@ -166,42 +162,8 @@ window.addEventListener('DOMContentLoaded', () => {
     ];
     let next = 0;
 
-    // Hidden until the first lead arrives (without JS or with reduced motion
-    // it just shows)
-    const toast = document.querySelector('.toast');
-    toast?.classList.add('is-armed');
-
     liveFeed(inbox, 'live inbox', 4100, (later, toggle) => {
       inbox.querySelector('.inbox__period').replaceWith(toggle);
-
-      // The "New lead" toast on the hero photo follows the feed: the first
-      // lead fades it in; after that, the old toast drops away and the new
-      // one pops up.
-      const showToast = (subject, source) => {
-        if (!toast) return;
-        const popIn = () => {
-          toast.getAnimations().forEach((a) => a.cancel());
-          const town = source.split(' · ')[1];
-          toast.querySelector('.toast__title').textContent = 'New lead';
-          toast.querySelector('.toast__meta').textContent = town
-            ? `${subject} · ${town}`
-            : subject;
-          toast.classList.remove('is-armed');
-          toast.animate(
-            { opacity: [0, 1], transform: ['translateY(0.75rem)', 'none'] },
-            { duration: 400, easing: pop },
-          );
-        };
-        if (toast.classList.contains('is-armed')) {
-          popIn();
-          return;
-        }
-        toast.animate(
-          { opacity: [1, 0], transform: ['none', 'translateY(0.5rem)'] },
-          { duration: 200, easing, fill: 'forwards' },
-        );
-        later(300, popIn);
-      };
 
       const addLead = () => {
         const [subject, source, type] = leads[next % leads.length];
@@ -241,8 +203,6 @@ window.addEventListener('DOMContentLoaded', () => {
         });
         later(1600, () => {
           setChip(chip, type, 'success');
-          // The toast shows the lead at the same moment as the chip
-          showToast(subject, source);
         });
         later(6000, addLead);
       };
@@ -252,8 +212,7 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * Homepage search mockup: once its card is half in view (with the rank
-   * chart behind it), the query types itself in, then the result rises in.
+   * Homepage search mockup: once it is half in view, the query types itself in, then the result rises in.
    * Plays once. Without JS or with reduced motion the finished search shows.
    */
   const serp = document.querySelector('.serp');
@@ -286,7 +245,7 @@ window.addEventListener('DOMContentLoaded', () => {
       },
       { threshold: 0.5 },
     );
-    observer.observe(serp.closest('.card') || serp);
+    observer.observe(serp);
   }
 
   /**

@@ -26,7 +26,6 @@
   --color-brown-hover: #4d3628;
   --color-dark: #211006;
   --color-dark-raised: #2b170c;
-  --color-dark-overlay: rgba(33, 16, 6, 0.92);
 
   /* Color: text and lines on dark surfaces */
   --color-on-dark: var(--color-white);
@@ -36,6 +35,8 @@
   --color-on-dark-line: rgba(255, 255, 255, 0.08);
   --color-on-dark-fill: rgba(255, 255, 255, 0.06);
   --color-on-dark-button: rgba(255, 255, 255, 0.1);
+  --color-on-dark-edge: rgba(255, 255, 255, 0.28);
+  --color-device: #161617; /* laptop and phone frames */
 
   /* Color: brand accent */
   --color-accent: #d66733;
@@ -60,6 +61,7 @@
   --space-48: 3rem;
   --space-56: 3.5rem;
   --space-64: 4rem;
+  --space-96: 6rem;
   --hairline: 1px;
 
   /* Font families */
@@ -120,8 +122,8 @@
      Homepage timing map (change one, check the others):
      - 0 to 1.85s    hero headline (typography.css, .heading--enter)
      - 1.9 to 3.9s   logo hit (logo.css)
-     - 4.1s          lead inbox goes live (script.js), toast follows it
-     - in view       rank chart (about 2.4s), then the chat beside it
+     - 4.1s          lead inbox on the hero phone goes live (script.js)
+     - in view       search result (about 2.4s), then the chat beside it
                      (--chat-start, c-chat.css) */
   --motion-ease-out: cubic-bezier(0.2, 0.7, 0.3, 1);
   --motion-ease-pop: cubic-bezier(0.3, 1.6, 0.5, 1);

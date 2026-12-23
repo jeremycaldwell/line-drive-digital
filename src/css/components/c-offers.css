@@ -1,0 +1,101 @@
+/* =============================================================================
+   OFFERS (homepage: the four offers side by side, each with a picture, what
+   it does, its price and a link). Two by two on tablets. Phones swipe
+   sideways, with the next offer peeking in.
+   ========================================================================== */
+
+.offers {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-24);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  @media (--viewport-medium) {
+    gap: var(--space-16);
+  }
+
+  @media (--viewport-tablet-down) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: var(--space-40);
+  }
+
+  @media (--viewport-phone) {
+    display: flex;
+    gap: var(--space-16);
+
+    /* Bleed to the screen edges (cancels the container's 1rem) */
+    margin: 0 -1em;
+    padding: 0 var(--space-16);
+    scroll-padding: 0 var(--space-16);
+    scroll-snap-type: x mandatory;
+    overflow-x: auto;
+  }
+
+  &__item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-8);
+
+    @media (--viewport-phone) {
+      flex: 0 0 80%;
+      scroll-snap-align: start;
+    }
+  }
+
+  &__visual {
+    position: relative;
+    display: flex;
+    box-sizing: border-box;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 19rem;
+    margin-bottom: var(--space-16);
+    padding: var(--space-16);
+    border-radius: var(--radius-24);
+    background: var(--color-oat-hover);
+    overflow: hidden;
+    isolation: isolate;
+
+    &--dark {
+      background: var(--color-dark);
+    }
+
+    & .screenshot {
+      border-radius: var(--radius-12);
+    }
+
+    & .serp {
+      box-sizing: border-box;
+      width: 100%;
+    }
+
+    & .chat {
+      margin: 0;
+      font-size: var(--font-size-13);
+    }
+
+    & .chat__bubble,
+    & .chat__typing {
+      padding: var(--space-8) var(--space-16);
+    }
+  }
+
+  &__text {
+    margin: 0;
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-body);
+    color: var(--color-text-muted);
+  }
+
+  /* Pinned to the bottom with the button, so prices line up across offers */
+  &__price {
+    margin: auto 0 0;
+    padding-bottom: var(--space-16);
+    font-weight: var(--font-weight-semibold);
+    letter-spacing: var(--tracking-body);
+  }
+}

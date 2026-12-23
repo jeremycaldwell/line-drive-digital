@@ -207,7 +207,7 @@
   <body>
     <a href="#main-content" class="visually-hidden skip-link">Skip to main content</a>
     <div class="page">
-      <header class="header">
+      <header class="header{% if page.url == '/' %} header--dark{% endif %}">
         <div class="container header__inner">
           <a href="/" rel="home" class="logo logo--header" aria-label="Line Drive Digital, home">
             {%- if page.url == '/' %}{% include "svg/logo-animated.svg" %}{% else %}{% include "svg/logo.svg" %}{% endif -%}
