@@ -1,6 +1,6 @@
 ---
 layout: layout.html
-seoTitle: "Apps & AI Tools for Local Businesses | Line Drive Digital"
+seoTitle: "Custom Apps & AI Tools in Roseburg, OR | Line Drive Digital"
 title: Apps & AI
 description: "Custom apps, automations and AI tools built around how your business works. Starts with a $500 Game Plan. Fixed prices, nothing sent without your OK."
 ---

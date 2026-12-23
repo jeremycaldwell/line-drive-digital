@@ -153,12 +153,12 @@ window.addEventListener('DOMContentLoaded', () => {
     const list = inbox.querySelector('.inbox__list');
     const template = list.querySelector('.inbox__row');
     const ages = ['Just now', '6 min ago', '22 min ago', '1 hr ago'];
-    // Mostly AC / heat pump jobs, to match the technician in the hero photo,
-    // since they also show in its toast. Google calls come from the Business
+    // Heating and cooling jobs only: they also show in the toast on the sample
+    // heating and cooling site. Google calls come from the Business
     // Profile, which doesn't report a town.
     const leads = [
       ['AC tune-up', 'Google search, Sutherlin', 'Form lead'],
-      ['Gutter cleaning', 'Google search, Roseburg', 'Website call'],
+      ['Furnace repair', 'Google search, Roseburg', 'Website call'],
       ['Phone call', 'Google Business Profile', 'Google call'],
       ['Heat pump repair', 'Google search, Winston', 'Form lead'],
       ['AC unit not cooling', 'Google search, Myrtle Creek', 'Website call'],

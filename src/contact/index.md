@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "Free Scouting Report | Contact Line Drive Digital"
 title: Contact
-description: "Get a free Scouting Report on your website, or start with a $500 Game Plan for your website or your tools."
+description: "Get a free Scouting Report on your website, or start with a $500 Game Plan. Jeremy replies personally. Based in Sutherlin, Oregon."
 ---
 
 <section class="section section--intro">
@@ -173,7 +173,7 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
               <span>A short call to walk through your results.</span>
             </li>
             <li class="numbered-list__item">
-              <span>Then a $500 Game Plan for your site, or a fixed-price proposal if you'd rather go straight to the build.</span>
+              <span>Then a $500 Game Plan for your site, or straight to the build if you'd rather.</span>
             </li>
           </ol>
           {% image "images/product/scouting-report-score.jpg", "Sample Scouting Report for a made-up business: a score of 64 out of 100, needs work", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 27rem" } %}

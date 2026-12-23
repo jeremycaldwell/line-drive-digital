@@ -25,163 +25,162 @@
     <link rel="preload" href="/fonts/outfit-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" media="all" href="/css/styles.css" />
+    {%- if page.url == '/' %}
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@graph": [
-          {%- if page.url == '/' %}
-          {
-            "@type": "WebSite",
-            "@id": "{{ site.url }}/#website",
-            "name": "{{ site.name }}",
-            "url": "{{ site.url }}/",
-            "publisher": { "@id": "{{ site.url }}/#business" }
-          },
-          {%- endif %}
-          {
-            "@type": "ProfessionalService",
-            "@id": "{{ site.url }}/#business",
-            "name": "{{ site.name }}",
-            "description": "{{ site.description }}",
-            "url": "{{ site.url }}/",
-            "email": "{{ site.email }}",
-            "telephone": "{{ site.telephone }}",
-            "openingHours": "{{ site.openingHours }}",
-            "image": "{{ site.url }}/images/brand/social-preview.png",
-            "founder": { "@type": "Person", "name": "{{ site.founder }}" },
-            "areaServed": [{% for place in site.serviceArea %}{ "@type": "Place", "name": "{{ place }}, OR" }{% unless forloop.last %}, {% endunless %}{% endfor %}],
-            "sameAs": ["{{ site.googleMaps }}"],
-            "hasOfferCatalog": {
-              "@type": "OfferCatalog",
-              "name": "Websites, SEO, Apps & AI",
-              "itemListElement": [
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Scouting Report",
-                    "url": "{{ site.url }}/services/#scouting-report",
-                    "description": "Free website check: score out of 100, the top three issues costing you calls, and a comparison with two local competitors."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 0
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Website",
-                    "url": "{{ site.url }}/services/#websites",
-                    "description": "Design, build, hosting, security, backups, content updates, the Scorecard and a check-in every six months. 12-month minimum."
-                  },
-                  "priceSpecification": {
-                    "@type": "UnitPriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 175,
-                    "unitCode": "MON"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "SEO",
-                    "url": "{{ site.url }}/services/#ongoing-seo",
-                    "description": "Each round: one new service or town page, a Google Business Profile refresh and the top fix from the Scorecard list, with 60 days of Scorecard. One payment per round, on request. Bigger rounds quoted before work starts."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "minPrice": 250
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Scorecard",
-                    "url": "{{ site.url }}/services/#scorecard",
-                    "description": "Private dashboard refreshed daily: leads, rankings and traffic, site health, every page checked monthly and what to do next. Included with Website, and for 60 days after each SEO round."
-                  },
-                  "priceSpecification": {
-                    "@type": "UnitPriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 75,
-                    "unitCode": "MON"
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Game Plan",
-                    "url": "{{ site.url }}/services/#game-plan",
-                    "description": "Recommended first step: every page checked, Google Business Profile, Analytics and Search Console set up, three local competitors and the plan for your site or your tools. Credited toward an Apps & AI build within 60 days."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 500
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Quick tool or automation",
-                    "url": "{{ site.url }}/apps/",
-                    "description": "Fixed price, agreed before work starts."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "minPrice": 750,
-                    "maxPrice": 2000
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Custom app",
-                    "url": "{{ site.url }}/apps/",
-                    "description": "Fixed price, agreed before work starts."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "minPrice": 2500,
-                    "maxPrice": 7500
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
-                    "name": "Hosting and support for your tools",
-                    "url": "{{ site.url }}/apps/",
-                    "description": "Hosting and support for tools we build."
-                  },
-                  "priceSpecification": {
-                    "@type": "UnitPriceSpecification",
-                    "priceCurrency": "USD",
-                    "minPrice": 50,
-                    "unitCode": "MON"
-                  }
-                }
-              ]
+        "@type": "WebSite",
+        "@id": "{{ site.url }}/#website",
+        "name": "{{ site.name }}",
+        "url": "{{ site.url }}/",
+        "publisher": { "@id": "{{ site.url }}/#business" }
+      }
+    </script>
+    {%- endif %}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "@id": "{{ site.url }}/#business",
+        "name": "{{ site.name }}",
+        "description": "{{ site.description }}",
+        "url": "{{ site.url }}/",
+        "email": "{{ site.email }}",
+        "telephone": "{{ site.telephone }}",
+        "openingHours": "{{ site.openingHours }}",
+        "image": "{{ site.url }}/images/brand/social-preview.png",
+        "founder": { "@type": "Person", "name": "{{ site.founder }}" },
+        "areaServed": [{% for place in site.serviceArea %}{ "@type": "Place", "name": "{{ place }}, OR" }{% unless forloop.last %}, {% endunless %}{% endfor %}],
+        "sameAs": ["{{ site.googleMaps }}"],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Websites, SEO, Apps & AI",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Scouting Report",
+                "url": "{{ site.url }}/services/#scouting-report",
+                "description": "Free website check: score out of 100, the top three issues costing you calls, and a comparison with two local competitors."
+              },
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "price": 0
+              }
             },
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "{{ site.city }}",
-              "addressRegion": "{{ site.region }}",
-              "addressCountry": "US"
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Website",
+                "url": "{{ site.url }}/services/#websites",
+                "description": "Design, build, hosting, security, backups, content updates, the Scorecard and a check-in every six months. 12-month minimum."
+              },
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "USD",
+                "price": 175,
+                "unitCode": "MON"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "SEO",
+                "url": "{{ site.url }}/services/#ongoing-seo",
+                "description": "Each round: one new service or town page, a Google Business Profile refresh and the top fix from the Scorecard list, with 60 days of Scorecard. One payment per round, on request. Bigger rounds quoted before work starts."
+              },
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 250
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Scorecard",
+                "url": "{{ site.url }}/services/#scorecard",
+                "description": "Private dashboard refreshed daily: leads, rankings and traffic, site health, every page checked monthly and what to do next. Included with Website, and for 60 days after each SEO round."
+              },
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "USD",
+                "price": 75,
+                "unitCode": "MON"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Game Plan",
+                "url": "{{ site.url }}/services/#game-plan",
+                "description": "Recommended first step: every page checked, Google Business Profile, Analytics and Search Console set up, three local competitors and the plan for your site or your tools. Credited toward an Apps & AI build within 60 days."
+              },
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "price": 500
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Quick tool or automation",
+                "url": "{{ site.url }}/apps/",
+                "description": "Fixed price, agreed before work starts."
+              },
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 750,
+                "maxPrice": 2000
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Custom app",
+                "url": "{{ site.url }}/apps/",
+                "description": "Fixed price, agreed before work starts."
+              },
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 2500,
+                "maxPrice": 7500
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Hosting and support for your tools",
+                "url": "{{ site.url }}/apps/",
+                "description": "Hosting and support for tools we build."
+              },
+              "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "priceCurrency": "USD",
+                "minPrice": 50,
+                "unitCode": "MON"
+              }
             }
-          }
-        ]
+          ]
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "{{ site.city }}",
+          "addressRegion": "{{ site.region }}",
+          "addressCountry": "US"
+        }
       }
     </script>
     {%- if env.production and site.googleTagManager %}
@@ -226,12 +225,12 @@
                 {%- include "svg/logo.svg" -%}
               </a>
               <p class="footer__about">
-                Websites, SEO, apps and AI for local businesses. Based in Sutherlin, Oregon.
+                Websites, SEO, apps and AI for local businesses. Based in Sutherlin, serving Roseburg, Oakland, Winston and Douglas County, Oregon.
               </p>
             </div>
             <div class="footer__column">
               <p class="eyebrow eyebrow--muted footer__heading">Services</p>
-              <a href="{{ svc }}#websites" class="footer__link">Website</a>
+              <a href="{{ svc }}#websites" class="footer__link">Websites</a>
               <a href="{{ svc }}#ongoing-seo" class="footer__link">SEO</a>
               <a href="/apps/" class="footer__link">Apps &amp; AI</a>
               <a href="{{ svc }}#scorecard" class="footer__link">Scorecard</a>

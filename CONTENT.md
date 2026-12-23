@@ -47,6 +47,10 @@ The business has two lines of work, each with its own page and first step: **Web
 
 Say **Website**, **SEO**, **Apps & AI** for the three services. Do not say: website management, Local SEO, Ongoing SEO, AI for small business, custom AI tools, AI tools & apps. `npm run lint:content` fails on these.
 
+In footer links use "Websites": the audit tool flags the single word "Website" as a vague link.
+
+Show owners results (leads, calls, booked jobs), never code or technical detail.
+
 Order the three services Website, SEO, Apps & AI everywhere they are listed together, Scorecard after them.
 
 ## What each one can see

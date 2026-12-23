@@ -2,7 +2,7 @@
 layout: layout.html
 seoTitle: "About Jeremy Caldwell | Web Developer in Sutherlin, OR"
 title: About
-description: "Jeremy Caldwell brings 20 years of web development to local businesses in Sutherlin, Roseburg and Southern Oregon."
+description: "Jeremy Caldwell brings 20 years of web development to local businesses in Sutherlin, Roseburg and Southern Oregon. Meet who builds your site."
 ---
 
 <section class="section section--intro">

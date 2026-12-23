@@ -1,6 +1,6 @@
 ---
 layout: layout.html
-seoTitle: "Websites & SEO Pricing | Line Drive Digital"
+seoTitle: "Websites & SEO in Roseburg, OR | Line Drive Digital"
 title: Websites & SEO
 description: "A website we build and run ($175/month) and SEO from $250, both with the Scorecard, your private dashboard. Start with a free Scouting Report."
 ---
@@ -14,7 +14,8 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
       </div>
       <div class="intro__aside">
         <p class="lead">
-          We build and run your website, and get it found on Google. The Scorecard, your private dashboard, shows
+          We build and run websites for local businesses around Roseburg and Sutherlin, and get them found on Google. The
+          Scorecard, your private dashboard, shows
           what it brings in.
         </p>
         <div class="cluster">
@@ -24,23 +25,6 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
       </div>
     </div>
     <div class="showcase showcase--even">
-      <div class="code">
-        <div class="code__header">
-          <p class="label label--on-dark">Sample page code</p>
-          <p class="label label--on-dark">HTML</p>
-        </div>
-        <pre class="code__body" role="img" aria-label="Sample page code: a title, heading and business details written so Google can read them"><code>&lt;<i>title</i>&gt;<b>Water Heater Repair in Roseburg, OR</b>&lt;/<i>title</i>&gt;
-&lt;<i>h1</i>&gt;<b>Water heater repair in Roseburg</b>&lt;/<i>h1</i>&gt;
-&lt;<i>a</i> href=<b>"/book/"</b>&gt;<b>Book online</b>&lt;/<i>a</i>&gt;
-&lt;<i>script</i> type=<b>"application/ld+json"</b>&gt;
-{
-  <i>"@type"</i>: <b>"Plumber"</b>,
-  <i>"name"</i>: <b>"Your Business"</b>,
-  <i>"areaServed"</i>: <b>"Roseburg, OR"</b>,
-  <i>"openingHours"</i>: <b>"Mo-Fr 07:00-17:00"</b>
-}
-&lt;/<i>script</i>&gt;</code></pre>
-      </div>
       <div class="card card--rounded">
         <p class="label">Sample search result</p>
         <div class="card__visual card__visual--fill">
@@ -79,6 +63,25 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <div class="serp__line serp__line--short"></div>
           </div>
         </div>
+      </div>
+      <div class="results">
+        <p class="label label--on-dark">Sample results from a website</p>
+        <p class="results__total"><strong class="results__number">31</strong> calls and requests in November, up from 22 in October</p>
+        <div class="results__chart" role="img" aria-label="Sample chart: leads grow from 11 to 31 over 12 months">
+          <span class="results__bar" style="--leads: 11"></span>
+          <span class="results__bar" style="--leads: 13"></span>
+          <span class="results__bar" style="--leads: 12"></span>
+          <span class="results__bar" style="--leads: 14"></span>
+          <span class="results__bar" style="--leads: 16"></span>
+          <span class="results__bar" style="--leads: 17"></span>
+          <span class="results__bar" style="--leads: 19"></span>
+          <span class="results__bar" style="--leads: 21"></span>
+          <span class="results__bar" style="--leads: 23"></span>
+          <span class="results__bar" style="--leads: 20"></span>
+          <span class="results__bar" style="--leads: 22"></span>
+          <span class="results__bar" style="--leads: 31"></span>
+        </div>
+        <p class="results__months"><span>December</span><span>November</span></p>
       </div>
     </div>
   </div>
@@ -643,6 +646,16 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             One fee, $175/month, covers design, build, hosting, security, backups and content updates. It also includes the
             Scorecard and a check-in every six months. There's a 12-month minimum, and your site stays live as long as
             your subscription is active.
+          </p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">
+            <span>Where do you work?</span>
+            <span class="faq__icon" aria-hidden="true"></span>
+          </summary>
+          <p class="faq__answer">
+            We're based in Sutherlin and work with businesses in Roseburg, Oakland, Winston and the rest of Douglas County
+            and Southern Oregon. We can meet in person or by video.
           </p>
         </details>
         <details class="faq__item">

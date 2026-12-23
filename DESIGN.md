@@ -5,7 +5,6 @@ colors:
   line-drive-orange: "#d66733"
   line-drive-orange-text: "#a64f12"
   line-drive-orange-deep: "#8f430f"
-  line-drive-orange-on-dark: "#f0935f"
   saddle-brown: "#3b281d"
   saddle-brown-hover: "#4d3628"
   dugout: "#211006"
@@ -74,11 +73,6 @@ typography:
     fontSize: "0.8125rem"
     fontWeight: 500
     letterSpacing: "-0.0187rem"
-  code:
-    fontFamily: "ui-monospace, Menlo, Consolas, monospace"
-    fontSize: "0.875rem"
-    fontWeight: 400
-    lineHeight: 1.75
 rounded:
   "4": "0.25rem"
   "12": "0.75rem"
@@ -198,8 +192,6 @@ Warm neutrals with a single orange: oat and brown like worn leather and infield 
 
 **Display Font:** Outfit (with Inter, sans-serif)
 **Body Font:** Inter (with Arial, Helvetica Neue, sans-serif)
-**Mono:** the system's monospace font, in the page code sample only
-
 **Character:** Outfit Bold matches the logo and carries the voice: geometric, heavy, tightly tracked. Inter stays out of the way. Both are self-hosted Latin woff2.
 
 ### Hierarchy
@@ -268,9 +260,9 @@ Friendly and solid: pill shapes, heavy enough to read as a firm next step.
 Two-column copy + visual panel, 24px radius, 3.5rem padding, Oat or Dugout, one column on tablet and below. The main way a page section is presented.
 
 ### Page sections (Home, Websites & SEO, Apps & AI)
-- **Opening:** the page intro (eyebrow, Display headline with orange periods, short lead and two buttons on the right), then a showcase of two mockups that show the work itself: a sample site and the live lead inbox on Home, page code and the search result on Websites & SEO, an automation run and an estimate builder on Apps & AI. One side is Dugout, the other Oat.
+- **Opening:** the page intro (eyebrow, Display headline with orange periods, short lead and two buttons on the right), then a showcase of two mockups that show the work itself: a sample site and the live lead inbox on Home, a Google search and the calls it brings in on Websites & SEO, an automation run and an estimate builder on Apps & AI. One side is Dugout, the other Oat.
 - **Copy:** one short lead per section. Use an eyebrow only where it names the offer or the topic; other headings stand alone.
-- **Browser, code, run and estimate mockups:** built in HTML with site tokens, sample data only, labeled "sample". Code highlighting uses Line Drive Orange on Dark (#f0935f) and white, nothing else. In a run, the orange dot marks the step the owner approves.
+- **Browser, results, run and estimate mockups:** built in HTML with site tokens, sample data only, labeled "sample". Show what the owner gets, never code or technical detail. In a run, the orange dot marks the step the owner approves.
 - **Work:** the lead project in a large Dugout panel, the next two on Oat Hover mats.
 - **Steps:** steps on one line with a Line Drive Orange ball on each: four on Home, the three questions on Websites & SEO.
 - **Split panel:** copy on Oat beside a screenshot that runs off the bottom of an Oat Hover mat.
@@ -306,7 +298,7 @@ Line Drive Orange Text, medium weight, always underlined (thickness 0.0625em, of
 
 ### Don't:
 - **Don't** use all-caps or monospace labels, or dots between words in a label. Use a comma or a short phrase.
-- **Don't** use drop shadows.
+- **Don't** use drop shadows. One exception: a soft text shadow under white text on a photo.
 - **Don't** fill buttons, sections or large areas with Line Drive Orange, or set small text in #d66733.
 - **Don't** add agency gloss: gradients, glassmorphism, or stock team photos.
 - **Don't** go heavy on baseball: no stitching, diamond graphics or jersey fonts. Baseball stays in product names and the occasional heading.

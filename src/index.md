@@ -1,7 +1,7 @@
 ---
 layout: layout.html
 seoTitle: "Websites, SEO & Apps in Sutherlin, OR | Line Drive Digital"
-description: "Websites, SEO, apps and AI that help local businesses in Southern Oregon show up first and book the job."
+description: "Websites, SEO and AI tools for local businesses in Roseburg, Sutherlin and Southern Oregon. Get found, get more calls and see every lead."
 ---
 
 <section class="section section--intro">
@@ -64,7 +64,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
         <ul class="inbox__list">
           <li class="inbox__row">
             <span class="inbox__main">
-              <strong class="inbox__subject">Water heater repair</strong>
+              <strong class="inbox__subject">Heat pump repair</strong>
               <span class="inbox__source">Google search, Roseburg</span>
             </span>
             <span class="inbox__time">2 min ago</span>
@@ -97,7 +97,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
           </li>
           <li class="inbox__row">
             <span class="inbox__main">
-              <strong class="inbox__subject">Roof leak estimate</strong>
+              <strong class="inbox__subject">New furnace estimate</strong>
               <span class="inbox__source">Google search, Winston</span>
             </span>
             <span class="inbox__time">Last night</span>
@@ -366,9 +366,9 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
 <section class="section section--roomy section--oat">
   <div class="container">
     <div class="section-header section-header--aside">
-      <h2 class="heading heading--lg">Clear scope. Fixed price. No surprises.</h2>
+      <h2 class="heading heading--lg">Your path to more booked jobs.</h2>
       <p class="lead">
-        Website $175/month. SEO from $250. Game Plan $500.
+        Four steps, and you know the price before each one. Website $175/month, SEO from $250, Game Plan $500.
         <a href="/services/" class="link">See Websites &amp; SEO pricing <span class="link__arrow" aria-hidden="true">→</span></a>
       </p>
     </div>
@@ -386,7 +386,7 @@ description: "Websites, SEO, apps and AI that help local businesses in Southern 
       <li class="steps__item">
         <p class="text text--muted">Step 3</p>
         <h3 class="heading heading--sm">Play</h3>
-        <p class="text text--muted">We build it at a fixed price. You approve each piece as it lands.</p>
+        <p class="text text--muted">We do the work at the agreed price. You approve each piece as it lands.</p>
       </li>
       <li class="steps__item">
         <p class="text text--muted">Step 4</p>
