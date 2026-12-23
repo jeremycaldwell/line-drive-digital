@@ -1,0 +1,120 @@
+/* =============================================================================
+   SPLIT (panel with copy on one side and a product screenshot running off the
+   bottom of a darker mat on the other). --reverse puts the mat first.
+   ========================================================================== */
+
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  border-radius: var(--radius-24);
+  background: var(--color-oat);
+  overflow: hidden;
+
+  &--reverse {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+
+    & .split__mat {
+      order: -1;
+    }
+  }
+
+  @media (--viewport-tablet-down) {
+    &,
+    &--reverse {
+      grid-template-columns: minmax(0, 1fr);
+    }
+
+    &--reverse .split__mat {
+      order: 0;
+    }
+  }
+
+  /* The main offer: dark panel */
+  &--dark {
+    background: var(--color-dark);
+    color: var(--color-on-dark);
+
+    & .split__mat {
+      background: var(--color-dark-raised);
+    }
+
+    & .plan__unit,
+    & .plan__text,
+    & .plan__note {
+      color: var(--color-on-dark-muted);
+    }
+
+    & .plan__note {
+      border-top-color: var(--color-on-dark-button);
+    }
+
+    & .link {
+      color: var(--color-on-dark);
+    }
+
+    & .button--light {
+      box-shadow: none;
+    }
+  }
+
+  & .plan__note {
+    margin-top: 0;
+  }
+
+  &__copy {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: var(--space-16);
+    padding: var(--space-56);
+
+    @media (--viewport-medium) {
+      padding: var(--space-40);
+    }
+
+    @media (--viewport-tablet-down) {
+      padding: var(--space-32) var(--space-24);
+    }
+  }
+
+  &__mat {
+    position: relative;
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+
+    /* As tall as the copy beside it: the picture never sets the height */
+    min-height: 27rem;
+    contain: size;
+    padding: var(--space-48) var(--space-48) 0;
+    background: var(--color-oat-hover);
+    overflow: hidden;
+    isolation: isolate;
+
+    @media (--viewport-medium) {
+      min-height: 22rem;
+      padding: var(--space-32) var(--space-32) 0;
+    }
+
+    @media (--viewport-tablet-down) {
+      min-height: 0;
+      contain: none;
+      padding: var(--space-24) var(--space-24) 0;
+    }
+  }
+
+  /* A short picture drops to the bottom edge; a tall one runs off it */
+  &__mat > picture {
+    margin-top: auto;
+  }
+
+  & .screenshot {
+    box-sizing: border-box;
+    border-bottom: 0;
+    border-radius: var(--radius-12) var(--radius-12) 0 0;
+  }
+
+  & .screenshot__caption {
+    padding: var(--space-16) 0 var(--space-24);
+  }
+}

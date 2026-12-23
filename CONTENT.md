@@ -19,12 +19,11 @@ These names and numbers are canonical. Use them exactly, on every page.
 | Scouting Report | **Scouting Report**, the free first step for Website and SEO | Free | A quick look at the main pages (up to ten) and what is public online; no logins. Score out of 100, top three issues costing you calls, comparison with two local competitors. No site yet: a look at local competition on Google. | `/services/#scouting-report` | `Scouting Report` / `scouting-report` |
 | Game Plan | **Game Plan** | **$500** one-time. Credited toward an Apps & AI build within 60 days; never toward a website or SEO | The recommended next step, not required. Before a new website: the plan for the build. With a site you keep: what to fix. Doing it yourself: the plan to follow. Every page checked, Google Business Profile, Analytics and Search Console set up with the owner, three local competitors, the pages, services and towns to build or fix first. For Apps & AI: how the business runs, the work worth automating, a rough cost for each idea. | `/services/#game-plan`; `/apps/` for Apps & AI | `Game Plan` / `game-plan` |
 | Website | **Website** | **$175/month**, 12-month minimum | Design, build, hosting, security, backups, content updates, Scorecard, and a check-in every six months: go through the Scorecard together, refresh the site, plan the next round. | `/services/#websites` | `Website` / `website` |
-| Website, own it | **One-time website build** | **$3,500** once, then **$25/month** hosting and maintenance; content updates billed as needed | Same site, you own it. Scorecard included. No six-month check-ins. | `/services/#one-time-build` | `One-time website build` / `one-time-website-build` |
-| SEO | **SEO** | **From $250** a round, once or every month; bigger rounds quoted before work starts; no long-term contract | One round: one new service or town page, a Google Business Profile refresh (post, photos, services, review replies) and the top fix from the Scorecard list. 60 days of Scorecard, counted from the round; a new round restarts the 60 days. After that, $75/month. | `/services/#ongoing-seo` | `SEO` / `seo` |
+| SEO | **SEO** | **From $250** a round, one payment per request, never monthly; bigger rounds quoted before work starts | One round: one new service or town page, a Google Business Profile refresh (post, photos, services, review replies) and the top fix from the Scorecard list. 60 days of Scorecard, counted from the round; a new round restarts the 60 days. After that, $75/month. | `/services/#ongoing-seo` | `SEO` / `seo` |
 | Scorecard | **Scorecard** | **$75/month** on its own; included with Website for as long as the plan runs, and with SEO for 60 days after each round. Not part of Apps & AI | Private dashboard refreshed daily: leads (forms, website calls, Google profile calls), rankings and traffic (AI assistants included), site health, every page checked monthly, ranked "what to do next", monthly report email. Uses the owner's Google accounts, shared by invitation. Without them it still has the site check and speed. | `/services/#scorecard` | `Scorecard` / `scorecard` |
 | Apps & AI | **Apps & AI** | Starts with the **$500** Game Plan (credited toward a build within 60 days); quick tool or automation **$750–$2,000**; custom app **$2,500–$7,500**; hosting and support **from $50/month** | Written plan first, fixed price before work starts, nothing AI writes goes out without the owner's OK. No Scorecard: the dashboard tracks website leads, not tools. | `/apps/` | `Quick tool / automation` / `quick-tool-automation`, `Custom app` / `custom-app` |
 
-The `?need=` value is the contact checkbox value lowercased with runs of non-alphanumerics replaced by `-` (see `src/js/script.js`). Change a checkbox value and every link that uses its slug must change too. The retired slugs `free-audit`, `box-score`, `seo-growth-starter` and `workflow-review` still tick the current offer (see `src/js/script.js`), so older links keep working.
+The `?need=` value is the contact checkbox value lowercased with runs of non-alphanumerics replaced by `-` (see `src/js/script.js`). Change a checkbox value and every link that uses its slug must change too. The retired slugs `free-audit`, `box-score`, `one-time-website-build`, `seo-growth-starter` and `workflow-review` still tick the current offer (see `src/js/script.js`), so older links keep working.
 
 ## Glossary
 
@@ -38,11 +37,19 @@ One name for each step. Never swap them.
 
 The retired names are "Free audit", "Box Score", "SEO Growth Starter" and "workflow review"; `npm run lint:content` fails on them. The old slugs `free-audit` and `box-score` still work in links (see `src/js/script.js`), and `/services/#box-score` still lands on the Scorecard.
 
+SEO is sold one round per request, never as a monthly plan (December 2026). A client who wants more asks for another round.
+
+Websites are sold by subscription only. The one-time build ($3,500, then $25/month) was retired in December 2026; don't bring it back or mention owning the site. `npm run lint:content` fails on it. Its old slug ticks Website and `/services/#one-time-build` lands on Website.
+
 The four steps in "How we work" are **Scout, Plan, Play, Score**: the Scouting Report, the Game Plan, the work, and the Scorecard.
 
 The business has two lines of work, each with its own page and first step: **Websites & SEO** (`/services/`: Website, SEO, Scorecard; starts with the Scouting Report, then the Game Plan) and **Apps & AI** (`/apps/`: starts with the $500 Game Plan). Call the page "Websites & SEO" in nav and links, and use the link text "Websites & SEO pricing". Never "Services & pricing" or "Web services".
 
 Say **Website**, **SEO**, **Apps & AI** for the three services. Do not say: website management, Local SEO, Ongoing SEO, AI for small business, custom AI tools, AI tools & apps. `npm run lint:content` fails on these.
+
+In footer links use "Websites": the audit tool flags the single word "Website" as a vague link.
+
+Show owners results (leads, calls, booked jobs), never code or technical detail.
 
 Order the three services Website, SEO, Apps & AI everywhere they are listed together, Scorecard after them.
 
@@ -71,8 +78,8 @@ Say this the same way everywhere:
 
 | Page | Job | Must include | Primary CTA |
 |---|---|---|---|
-| Home | Make the promise, name the three services and Scorecard, show proof, show the price range, send to the Scouting Report | Service grid with correct anchors, Scorecard section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free Scouting Report |
-| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order Scouting Report, Game Plan, Website (then the one-time build), SEO, Scorecard. Apps & AI is only linked from the FAQ | The three questions, the "What do you need?" list with every price, then a section for each offer, FAQ (Google access, what the score means) | Get a free Scouting Report (and per-offer links) |
+| Home | Make the promise, name the three services and Scorecard, show proof, show the price range, send to the Scouting Report | Priced service tiles with correct anchors, Scorecard section, recent work, the four steps (Scout, Plan, Play, Score), price range in "How we work" | Get a free Scouting Report |
+| Websites & SEO (`/services/`) | Every Website and SEO price and what it buys, in the order Scouting Report, Game Plan, Website, SEO, Scorecard. Apps & AI is only linked from the FAQ | The three questions, the "What do you need?" list with every price, then a section for each offer, FAQ (Google access, what the score means) | Get a free Scouting Report (and per-offer links) |
 | Apps & AI | The three price tiers and what we can build, with the human-in-the-loop promise | Game Plan first, hosting price, no Scorecard claims | Get a Game Plan (links preselect `game-plan`) |
 | Work | Proof, filtered Websites and Apps & AI | Cards from `src/_data/projects.js` | Get a free Scouting Report (and a $500 Game Plan) |
 | About | Who Jeremy is, why a local business should trust a one-person studio, how we work | Scorecard under "Measured" | Get a free Scouting Report (and a $500 Game Plan) |
@@ -83,7 +90,7 @@ Say this the same way everywhere:
 
 1. Update the offer sheet in this file first. Decide the name, price and what is included.
 2. Change `src/services/index.md`: the three-questions card if it has one, its row in the "What do you need?" list, and the detail section.
-3. Change `src/index.md`: hero lead, service grid labels and anchors, Scorecard section, "How we work" price line.
+3. Change `src/index.md`: hero lead, service tile names, prices and anchors, Scorecard section, "How we work" price line.
 4. Change `src/apps/index.md` if it touches Apps & AI or hosting.
 5. Change `src/contact/index.md` checkbox labels and values, then every `?need=` link that used the old slug (`grep -rn 'need=' src`).
 6. Change `src/llms.njk`. It mirrors both pricing pages for AI assistants and is easy to forget.
@@ -97,8 +104,8 @@ Scorecard, Scouting Report and Game Plan screenshots live in `src/images/product
 
 | Image | Where it appears |
 |---|---|
-| scorecard-overview.jpg | Home Scorecard section |
-| scorecard-leads.jpg | Websites & SEO page, Scorecard card |
+| scorecard-overview.jpg | Not on the site right now |
+| scorecard-leads.jpg | Home Scorecard section; Websites & SEO page, Scorecard card |
 | scorecard-next-steps.jpg | Websites & SEO page, SEO plan |
 | scouting-report.jpg | Websites & SEO page, Scouting Report card |
 | scouting-report-score.jpg | Contact page |
@@ -106,8 +113,8 @@ Scorecard, Scouting Report and Game Plan screenshots live in `src/images/product
 
 ## Workflow: adding a page or a project
 
-- New project: add to `src/_data/projects.js`. `type` is a short label a client would recognize ("SEO website · Location & service pages"). `category` is `web` or `ai`. The first three show on the home page, so order matters.
-- New page: frontmatter needs `seoTitle` (under 60 characters, place name at the end), `description` (under 160 characters, uses the canonical service names), and an `intro` section with an eyebrow, an `h1` and one lead paragraph. Add it to the nav in `layout.html` and to `src/llms.njk`.
+- New project: add to `src/_data/projects.js`. `type` is a short label a client would recognize ("SEO website · Location & service pages"). `category` is `web` or `ai`. The first three show on the home page, the first one large, so order matters.
+- New page: frontmatter needs `seoTitle` (under 60 characters, place name at the end), `description` (under 160 characters, uses the canonical service names), and an `intro` section with an `h1` and one lead paragraph. Add it to the nav in `layout.html` and to `src/llms.njk`.
 
 ## Pre-merge checklist
 

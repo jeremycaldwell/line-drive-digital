@@ -29,6 +29,31 @@
     }
   }
 
+  /* Homepage bands: even space above and below, so a tinted band sits right */
+  &--roomy {
+    padding: var(--space-96) 0;
+
+    @media (--viewport-medium) {
+      padding: var(--space-64) 0;
+    }
+
+    @media (--viewport-tablet-down) {
+      padding: var(--space-56) 0;
+    }
+  }
+
+  &--oat {
+    background: var(--color-oat);
+  }
+
+  /* Follows a band of the same color: no double gap */
+  &--flush {
+    padding-top: 0;
+
+    /* Links to this section leave room above its heading */
+    scroll-margin-top: var(--space-40);
+  }
+
   /* Tighter bands for consecutive feature blocks */
   &--band {
     padding: var(--space-40) 0;

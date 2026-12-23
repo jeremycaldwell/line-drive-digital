@@ -1,6 +1,6 @@
 ---
 layout: layout.html
-seoTitle: "Apps & AI Tools for Local Businesses | Line Drive Digital"
+seoTitle: "Custom Apps & AI Tools in Roseburg, OR | Line Drive Digital"
 title: Apps & AI
 description: "Custom apps, automations and AI tools built around how your business works. Starts with a $500 Game Plan. Fixed prices, nothing sent without your OK."
 ---
@@ -9,30 +9,80 @@ description: "Custom apps, automations and AI tools built around how your busine
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Apps &amp; AI</p>
-        <h1 class="heading heading--xl">Tools that take the busywork off your plate<span class="heading__dot">.</span></h1>
+        <p class="eyebrow eyebrow--intro">Apps &amp; AI</p>
+        <h1 class="heading heading--xl">Let software do the busywork<span class="heading__dot">.</span></h1>
       </div>
       <div class="intro__aside">
         <p class="lead">
-          Start with a $500 Game Plan: we find the repetitive work and hand you a written plan. Then we build
-          the quick fix or the custom app that solves it, at a price agreed before any work starts.
+          Custom apps, automations and AI tools built around how your business runs. Fixed price, and nothing AI writes
+          goes out without your OK.
         </p>
-        <div><a href="/contact/?need=game-plan" class="button button--primary">Get a Game Plan</a></div>
+        <div class="cluster">
+          <a href="/contact/?need=game-plan" class="button button--primary">Get a Game Plan</a>
+          <a href="#apps" class="button button--secondary">See prices</a>
+        </div>
+      </div>
+    </div>
+    <div class="showcase showcase--even">
+      <div class="run">
+        <p class="label label--on-dark">Sample after-hours assistant</p>
+        <ol class="run__list reveal">
+          <li class="run__step">
+            <span>Text comes in<span class="run__detail">“Can you come look at my furnace Saturday?”</span></span>
+            <span class="run__time">11:48 pm</span>
+          </li>
+          <li class="run__step">
+            <span>AI reads the request<span class="run__detail">Furnace repair, Sutherlin</span></span>
+            <span class="run__time">11:48 pm</span>
+          </li>
+          <li class="run__step">
+            <span>Calendar checked<span class="run__detail">Saturday 9–11am is open</span></span>
+            <span class="run__time">11:48 pm</span>
+          </li>
+          <li class="run__step">
+            <span>Reply drafted<span class="run__detail">Waiting for your OK</span></span>
+            <span class="run__time">11:49 pm</span>
+          </li>
+          <li class="run__step run__step--you">
+            <span>You approve it<span class="run__detail">Sent, and booked for Saturday 9–11am</span></span>
+            <span class="run__time">6:30 am</span>
+          </li>
+        </ol>
+      </div>
+      <div class="card card--rounded">
+        <div class="decor decor--small decor--top-right" aria-hidden="true"></div>
+        <p class="label">Sample estimate builder</p>
+        <div class="estimate">
+          <p class="estimate__step">1. You type the job notes</p>
+          <div class="estimate__prompt">
+            <p class="estimate__notes">50 gal water heater swap, new shutoff valve, haul away the old one</p>
+            <span class="estimate__send" aria-hidden="true">
+              <svg class="icon icon--bold icon--round" width="18" height="18" viewBox="0 0 24 24"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg>
+            </span>
+          </div>
+          <p class="estimate__step">2. It writes the estimate</p>
+          <div class="estimate__sheet">
+            <p class="estimate__title estimate__part">Estimate: water heater replacement</p>
+            <dl class="estimate__lines">
+            <div class="estimate__line estimate__part"><dt>50 gal water heater</dt><dd>$1,150</dd></div>
+            <div class="estimate__line estimate__part"><dt>Shutoff valve</dt><dd>$45</dd></div>
+            <div class="estimate__line estimate__part"><dt>Labor, 4 hours</dt><dd>$480</dd></div>
+            <div class="estimate__line estimate__part"><dt>Haul away</dt><dd>$75</dd></div>
+            <div class="estimate__line estimate__line--total estimate__part"><dt>Total</dt><dd>$1,750</dd></div>
+            </dl>
+            <p class="estimate__status estimate__part">Ready for you to check and send</p>
+          </div>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-<section id="apps" class="section section--band">
+<section id="apps" class="section section--roomy">
   <div class="container">
-    <div class="section-header">
-      <p class="eyebrow">Pricing</p>
-      <h2 class="heading heading--lg section-header__title">Software that fits the way you work.</h2>
-      <p class="lead section-header__lead">
-        Every business has the task nobody wants to do: the quote typed up at 9pm, the missed call, the spreadsheet that
-        lives in one person's head. We build small, practical tools around those problems: AI where it saves real time,
-        custom-built software everywhere else.
-      </p>
+    <div class="section-header section-header--aside">
+      <h2 class="heading heading--lg">Software that fits the way you work.</h2>
+      <p class="lead">Every build starts with a Game Plan. We find the work worth automating, then agree a price before we start.</p>
     </div>
     <div class="grid grid--3 reveal">
       <div class="plan plan--oat">
@@ -210,31 +260,27 @@ description: "Custom apps, automations and AI tools built around how your busine
   </div>
 </section>
 
-<section class="section section--band-end">
+<section class="section section--roomy section--flush">
   <div class="container">
     <div class="feature feature--dark feature--top">
       <div class="feature__content">
-        <p class="eyebrow eyebrow--on-dark">What we can build</p>
         <h2 class="heading heading--lg">Tell us what slows you down. We'll build the fix.</h2>
         <p class="lead lead--on-dark">
-          Your new tool plugs into what you already use: Google Workspace, your customer list, forms, spreadsheets, email and text
-          messages. Nothing AI writes goes out without your OK.
+          It plugs into what you already use: Google Workspace, your customer list, forms, spreadsheets, email and text
+          messages.
         </p>
         <p class="price price--on-dark">
-          <span class="price__note">Hosting &amp; support for your tools ·</span>
+          <span class="price__note">Hosting and support for your tools,</span>
           <strong class="price__value">from $50/month</strong>
         </p>
-        <div class="cluster">
-          <a href="/work/" class="button button--ghost">See our work</a>
-        </div>
       </div>
       <ul class="tool-list reveal">
         <li class="tool-list__item">
-          <p class="label label--on-dark">After-hours intake</p>
+          <p class="eyebrow eyebrow--on-dark">After-hours intake</p>
           <p class="tool-list__text">Answers questions and qualifies leads while you're off, then drafts the booking for your OK.</p>
         </li>
         <li class="tool-list__item">
-          <p class="label label--on-dark">Paperwork from job notes</p>
+          <p class="eyebrow eyebrow--on-dark">Paperwork from job notes</p>
           <p class="tool-list__text">Field notes turned into invoices, reports and emails.</p>
         </li>
         <li class="tool-list__item tool-list__item--tags">
@@ -256,13 +302,25 @@ description: "Custom apps, automations and AI tools built around how your busine
   </div>
 </section>
 
-<section class="section">
+<section class="section section--roomy section--flush">
+  <div class="container">
+    {%- set app = projects[2] %}
+    <div class="split split--reverse">
+      <div class="split__copy">
+        <h2 class="heading heading--md">{{ app.name | escape }}</h2>
+        <p class="lead">{{ app.description | escape }}</p>
+        <p class="text text--muted">{{ app.type | escape }}. We run our own business on it.</p>
+        <div><a href="/work/" class="button button--light">See our work</a></div>
+      </div>
+      <div class="split__mat">{{ app.imageHtml | safe }}</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--roomy section--oat">
   <div class="container">
     <div class="grid grid--aside-left grid--gap-48">
-      <div class="section-header__group">
-        <p class="eyebrow">FAQ</p>
-        <h2 class="heading heading--lg">Questions we hear a lot.</h2>
-      </div>
+      <h2 class="heading heading--lg">Questions we hear a lot.</h2>
       <div class="faq">
         <details class="faq__item">
           <summary class="faq__question">
@@ -298,14 +356,13 @@ description: "Custom apps, automations and AI tools built around how your busine
   </div>
 </section>
 
-<section class="section">
+<section class="section section--roomy">
   <div class="container">
     <div class="cta reveal">
-      <p class="eyebrow eyebrow--on-dark">Start here · $500</p>
+      <p class="eyebrow eyebrow--on-dark">Start here for $500</p>
       <h2 class="heading heading--lg cta__title">Start with a Game Plan.</h2>
       <p class="lead lead--on-dark cta__text">
-        We meet with you, learn how your business runs, find the repetitive work and hand you a written plan. The $500
-        is credited toward any build within 60 days.
+        We learn how your business runs and hand you a written plan. The $500 is credited toward any build within 60 days.
       </p>
       <p class="cta__person">
         {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}

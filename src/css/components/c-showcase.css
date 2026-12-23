@@ -1,5 +1,7 @@
 /* =============================================================================
-   SHOWCASE (home hero: photo with toast + lead inbox mockup)
+   SHOWCASE (page hero: two product mockups side by side. Home: sample website
+   with toast + lead inbox. Websites & SEO: search result + the calls it brings in.
+   Apps & AI: automation run + estimate.)
    ========================================================================== */
 
 .showcase {
@@ -23,23 +25,28 @@
   }
 }
 
-.showcase__photo {
+.showcase__site {
   position: relative;
   min-height: 26.25rem;
   border-radius: var(--radius-24);
-  background: var(--color-oat);
+  background: var(--color-oat-hover);
   overflow: hidden;
 
   @media (--viewport-tablet-down) {
-    min-height: 20rem;
+    min-height: 23rem;
   }
 }
 
-.showcase__image {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: 65% 40%;
+/* Two text-heavy panels: equal columns, stacked on tablets */
+.showcase--even {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (--viewport-tablet-down) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Crops a decor circle placed in it */
+.showcase .card {
+  position: relative;
 }

@@ -9,7 +9,7 @@ description: "Websites and apps built for local service businesses: service and 
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Our work</p>
+        <p class="eyebrow eyebrow--intro">Our work</p>
         <h1 class="heading heading--xl">Built for local service businesses<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">

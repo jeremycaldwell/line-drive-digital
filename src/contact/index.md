@@ -2,14 +2,14 @@
 layout: layout.html
 seoTitle: "Free Scouting Report | Contact Line Drive Digital"
 title: Contact
-description: "Get a free Scouting Report on your website, or start with a $500 Game Plan for your website or your tools."
+description: "Get a free Scouting Report on your website, or start with a $500 Game Plan. Jeremy replies personally. Based in Sutherlin, Oregon."
 ---
 
 <section class="section section--intro">
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Contact</p>
+        <p class="eyebrow eyebrow--intro">Contact</p>
         <h1 class="heading heading--xl">Let's talk about your next customer<span class="heading__dot">.</span></h1>
       </div>
       <p class="lead">
@@ -96,15 +96,11 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Game Plan" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Game Plan · $500</span>
+                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Game Plan ($500)</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="Website" />
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Website</span>
-              </label>
-              <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="One-time website build" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>One-time website build</span>
               </label>
               <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="SEO" />
@@ -142,7 +138,7 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
       </div>
       <div class="stack reveal">
         <div class="card card--dark card--rounded">
-          <p class="eyebrow eyebrow--on-dark">Reach us directly</p>
+          <h2 class="heading heading--sm">Reach us directly</h2>
           <dl class="contact-list">
             <div>
               <dt class="label label--on-dark">Email</dt>
@@ -168,7 +164,7 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
         </div>
         <div class="card card--rounded card--grow">
           <h2 class="heading heading--sm">What happens next</h2>
-          <p class="eyebrow">Websites &amp; SEO · Free Scouting Report</p>
+          <h3 class="eyebrow">For a free Scouting Report</h3>
           <ol class="numbered-list">
             <li class="numbered-list__item">
               <span>We take a quick look at your main pages, no logins needed: your score out of 100, the top three issues costing you calls, and how you compare with two local competitors. Starting fresh? We check your local competition on Google instead.</span>
@@ -177,11 +173,11 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
               <span>A short call to walk through your results.</span>
             </li>
             <li class="numbered-list__item">
-              <span>Then a $500 Game Plan for your site, or a fixed-price proposal if you'd rather go straight to the build.</span>
+              <span>Then a $500 Game Plan for your site, or straight to the build if you'd rather.</span>
             </li>
           </ol>
           {% image "images/product/scouting-report-score.jpg", "Sample Scouting Report for a made-up business: a score of 64 out of 100, needs work", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 4rem), 27rem" } %}
-          <p class="eyebrow">Apps &amp; AI · $500 Game Plan</p>
+          <h3 class="eyebrow">For a $500 Game Plan</h3>
           <ol class="numbered-list">
             <li class="numbered-list__item">
               <span>We meet, in person or by video, and walk through how your business runs.</span>

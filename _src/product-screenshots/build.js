@@ -53,7 +53,7 @@ ${insight(2, 'Speed', 'Make the site faster on phones', 'Google scores it 71 out
 </div></section>`;
 
 // ------------------------------------------------------------------ Scorecard
-const scInline = `.eyebrow{font-family:var(--font-mono);font-weight:500;font-size:15px;letter-spacing:0.03em;text-transform:uppercase;color:var(--accent-text);margin:0 0 12px;}
+const scInline = `.eyebrow{font-family:var(--font-body);font-weight:600;font-size:15px;color:var(--muted,#595959);margin:0 0 12px;}
 .result-head{padding:16px 0 8px;margin-bottom:8px;align-items:center;}
 .score-ring{flex:none;width:112px;height:112px;border-radius:50%;border:8px solid var(--line);display:flex;align-items:center;justify-content:center;font-family:var(--font-head);font-weight:700;font-size:40px;letter-spacing:-0.02em;color:var(--ink);}
 .score-card .grade-pill{font-family:var(--font-body);font-size:12px;font-weight:700;letter-spacing:0.03em;text-transform:uppercase;padding:4px 10px;}
@@ -62,7 +62,7 @@ const scInline = `.eyebrow{font-family:var(--font-mono);font-weight:500;font-siz
 .stage-results{display:block;}`;
 const scPage = (kind, body, extraCss = '') => `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="core.css"><style>${scInline}${extraCss}</style></head><body class="report-view">
 <div class="wrap"><div class="stage-results">
-<div class="result-head"><div><p class="eyebrow">${kind}</p><h2 class="biz-name">Your Business</h2><p class="biz-url"><a class="site-link">yourbusiness.com</a>  ·  Roseburg, OR  ·  Sample data</p></div></div>
+<div class="result-head"><div><p class="eyebrow">${kind}</p><h2 class="biz-name">Your Business</h2><p class="biz-url"><a class="site-link">yourbusiness.com</a>, Roseburg, OR (sample data)</p></div></div>
 ${body}</div></div></body></html>`;
 
 const score = `<div class="score-card card"><div class="score-ring" style="border-color:#6B5100;"><span>64</span></div><div class="score-side"><span class="grade-pill" style="color:#6B5100;background:#F6EFD6;">Needs work</span><p>A clean, mobile-friendly site, but Google has little to rank it for: every service shares one page, there are no town pages, and your reviews don't appear on the site.</p></div></div>`;
@@ -90,11 +90,11 @@ const shots = [
   // Websites & SEO, SEO plan (~535px slot)
   { out: 'scorecard-next-steps', width: 760, html: bsPage(improve, '.insights{grid-template-columns:1fr 1fr}') },
   // Websites & SEO, Scouting Report card (~540px slot), and Contact sidebar
-  { out: 'scouting-report', width: 700, html: scPage('Scouting Report  ·  December 1, 2026', score + costing) },
+  { out: 'scouting-report', width: 700, html: scPage('Scouting Report, December 1, 2026', score + costing) },
   // Contact sidebar (~420px slot)
-  { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report  ·  December 1, 2026', score) },
+  { out: 'scouting-report-score', width: 540, html: scPage('Scouting Report, December 1, 2026', score) },
   // Websites & SEO, Game Plan column (~470px slot)
-  { out: 'game-plan', width: 700, html: scPage('Game Plan  ·  December 1, 2026', competitors, '.comp-table td.name{white-space:nowrap}') },
+  { out: 'game-plan', width: 700, html: scPage('Game Plan, December 1, 2026', competitors, '.comp-table td.name{white-space:nowrap}') },
 ];
 
 // ------------------------------------------------------------------- render

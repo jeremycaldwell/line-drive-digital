@@ -1,0 +1,78 @@
+/* =============================================================================
+   RUN (one run of a sample automation, step by step, Apps & AI)
+   ========================================================================== */
+
+.run {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-width: 0;
+  padding: var(--space-32);
+  border-radius: var(--radius-24);
+  background: var(--color-dark);
+  color: var(--color-on-dark);
+
+  @media (--viewport-tablet-down) {
+    padding: var(--space-24);
+  }
+
+  &__list {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__step {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1rem minmax(0, 1fr) auto;
+    gap: 0 var(--space-16);
+    padding-bottom: var(--space-24);
+    font-size: var(--font-size-16);
+    line-height: var(--leading-snug);
+    letter-spacing: var(--tracking-body);
+
+    /* Dot, and the line down to the next step */
+    &::before {
+      content: '';
+      width: 0.625rem;
+      height: 0.625rem;
+      margin: 0.3em auto 0;
+      border-radius: var(--radius-round);
+      background: var(--color-on-dark-subtle);
+    }
+
+    &:not(:last-child)::after {
+      content: '';
+      position: absolute;
+      top: 1.25rem;
+      bottom: 0;
+      left: 0.5rem;
+      width: var(--hairline);
+      background: var(--color-on-dark-button);
+    }
+
+    &:last-child {
+      padding-bottom: 0;
+    }
+
+    /* The owner's OK: the one step a person takes */
+    &--you::before {
+      background: var(--color-accent);
+    }
+  }
+
+  &__detail {
+    display: block;
+    margin-top: var(--space-4);
+    font-size: var(--font-size-14);
+    color: var(--color-on-dark-subtle);
+  }
+
+  &__time {
+    font-size: var(--font-size-12);
+    color: var(--color-on-dark-subtle);
+  }
+}

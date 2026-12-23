@@ -36,6 +36,7 @@
 @import url('./components/c-feature.css');
 @import url('./components/c-cta.css');
 @import url('./components/c-showcase.css');
+@import url('./components/c-browser.css');
 @import url('./components/c-toast.css');
 @import url('./components/c-inbox.css');
 @import url('./components/c-live-toggle.css');
@@ -43,6 +44,13 @@
 @import url('./components/c-serp.css');
 @import url('./components/c-chat.css');
 @import url('./components/c-rank.css');
+@import url('./components/c-results.css');
+@import url('./components/c-run.css');
+@import url('./components/c-estimate.css');
+@import url('./components/c-split.css');
+@import url('./components/c-detail.css');
+@import url('./components/c-case.css');
+@import url('./components/c-steps.css');
 @import url('./components/c-prose.css');
 @import url('./components/c-checklist.css');
 @import url('./components/c-price.css');

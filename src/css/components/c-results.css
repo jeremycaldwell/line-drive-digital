@@ -1,0 +1,65 @@
+/* =============================================================================
+   RESULTS (what a site brings in: sample leads on a dark panel, Websites & SEO)
+   ========================================================================== */
+
+.results {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+  min-width: 0;
+  padding: var(--space-40);
+  border-radius: var(--radius-24);
+  background: var(--color-dark);
+  color: var(--color-on-dark);
+
+  @media (--viewport-tablet-down) {
+    padding: var(--space-24);
+  }
+
+  &__total {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-4) var(--space-16);
+    margin: 0;
+    font-size: var(--font-size-18);
+    color: var(--color-on-dark-muted);
+  }
+
+  &__number {
+    font-family: var(--font-display);
+    font-size: var(--font-size-82);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--leading-none);
+    letter-spacing: -0.04em;
+    color: var(--color-on-dark);
+  }
+
+  /* One bar per month; the latest is the orange one */
+  &__chart {
+    display: flex;
+    flex: 1;
+    align-items: flex-end;
+    gap: var(--space-8);
+    min-height: 7rem;
+  }
+
+  &__bar {
+    flex: 1;
+    height: calc(var(--leads) / 31 * 100%);
+    border-radius: var(--radius-4) var(--radius-4) 0 0;
+    background: var(--color-on-dark-fill-strong);
+
+    &:last-child {
+      background: var(--color-accent);
+    }
+  }
+
+  &__months {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    font-size: var(--font-size-13);
+    color: var(--color-on-dark-subtle);
+  }
+}

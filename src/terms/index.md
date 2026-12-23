@@ -8,7 +8,7 @@ description: "Terms for using the Line Drive Digital website."
   <div class="container">
     <div class="intro">
       <div>
-        <p class="eyebrow intro__eyebrow">Terms</p>
+        <p class="eyebrow eyebrow--intro">Terms</p>
         <h1 class="heading heading--xl">Terms of use</h1>
       </div>
       <p class="lead">The rules for using this website. Project work is covered by a separate written agreement.</p>

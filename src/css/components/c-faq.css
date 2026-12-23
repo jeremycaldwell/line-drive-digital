@@ -40,6 +40,11 @@
     background: var(--color-oat);
     font-size: var(--font-size-18);
 
+    /* Oat on an oat band would disappear */
+    .section--oat & {
+      background: var(--color-white);
+    }
+
     &::after {
       content: '+';
     }

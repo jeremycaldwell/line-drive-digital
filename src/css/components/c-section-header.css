@@ -21,6 +21,19 @@
     max-width: 40rem;
   }
 
+  /* Heading on the left, lead beside its last line */
+  &--aside {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    align-items: end;
+    gap: var(--space-48);
+
+    @media (--viewport-tablet-down) {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-16);
+    }
+  }
+
   /* Heading on the left, action button on the right */
   &--split {
     flex-flow: row wrap;

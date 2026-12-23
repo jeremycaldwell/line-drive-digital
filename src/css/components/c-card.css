@@ -73,6 +73,12 @@
     min-height: 13.75rem;
     margin-top: var(--space-24);
 
+    /* Fills a card that is as tall as the panel beside it */
+    &--fill {
+      flex: 1;
+      margin-top: 0;
+    }
+
     /* No decor circle on phones, so no need to reserve space for it */
     @media (--viewport-tablet-down) {
       min-height: 0;
