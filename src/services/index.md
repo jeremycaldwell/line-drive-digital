@@ -14,7 +14,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
       </div>
       <div class="intro__aside">
         <p class="lead">
-          We build and run your website, then work your Google rankings. The Scorecard, your private dashboard, shows
+          We build and run your website, and get it found on Google. The Scorecard, your private dashboard, shows
           what it brings in.
         </p>
         <div class="cluster">
@@ -461,9 +461,9 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
       <div class="section-header section-header--aside">
         <h2 class="heading heading--lg">SEO</h2>
         <div class="detail__intro">
-          <p class="heading heading--sm">Get found, and keep climbing.</p>
+          <p class="heading heading--sm">Get found, one round at a time.</p>
           <p class="lead">
-            SEO works on the site you have today or on one we build you. Buy one round, or one every month. Each round
+            SEO works on the site you have today or on one we build you. Ask for a round when you want one. Each round
             gets you the three things below, and your Scorecard shows what they brought in.
           </p>
         </div>
@@ -476,7 +476,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
           </p>
           <p class="plan__text">One new page, a Google Business Profile refresh and the top fix, plus 60 days of Scorecard.</p>
           <div><a href="/contact/?need=seo" class="button button--primary">Talk about SEO</a></div>
-          <p class="plan__note">With a round every month, your Scorecard never runs out. After a single round, keep it for $75/month. Need more in a round? We quote it before work starts. No long-term contract.</p>
+          <p class="plan__note">One payment per round, never a monthly fee. After the 60 days, keep your Scorecard for $75/month if you like. Need more in a round? We quote it before work starts.</p>
         </div>
         <figure class="split__mat">
           {% image "images/product/scorecard-next-steps.jpg", "Sample Scorecard list of what to do next, led by adding a Roseburg service page", { class: "screenshot screenshot--framed", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
@@ -687,7 +687,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">SEO</a>: we run your site and keep working your list. You pay for each one, and the Scorecard is part of your website plan, so you never pay for it twice. Need a custom tool too? See <a href="/apps/" class="link">Apps &amp; AI</a>.
+            Yes. The most common pairing is a <a href="#websites" class="link">website</a> plus <a href="#ongoing-seo" class="link">SEO</a>: we run your site, and you ask for a round whenever you want more from it. You pay for each one, and the Scorecard is part of your website plan, so you never pay for it twice. Need a custom tool too? See <a href="/apps/" class="link">Apps &amp; AI</a>.
           </p>
         </details>
         <details class="faq__item">
@@ -696,7 +696,7 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            SEO is measured in months, not days. We set honest expectations up front, and your Scorecard shows your progress every month.
+            SEO is measured in months, not days. We set honest expectations up front, and your Scorecard shows your progress.
           </p>
         </details>
       </div>
