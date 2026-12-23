@@ -252,17 +252,17 @@ window.addEventListener('DOMContentLoaded', () => {
   }
 
   /**
-   * Homepage search mockup: once its card is half in view (with the rank
-   * chart behind it), the query types itself in, then the result rises in.
-   * Plays once. Without JS or with reduced motion the finished search shows.
+   * Mockups that type: once one is half in view, its text types itself in,
+   * then .is-visible reveals the result. Plays once. The text's height is held
+   * so nothing below moves. Without JS or with reduced motion the finished
+   * mockup shows.
    */
-  const serp = document.querySelector('.serp');
-
-  if (serp && canAnimate && 'IntersectionObserver' in window) {
-    const text = serp.querySelector('.serp__text');
-    const query = text.textContent;
+  const typeIn = (mockup, text, speed) => {
+    if (!mockup || !canAnimate || !('IntersectionObserver' in window)) return;
+    const words = text.textContent;
+    text.style.minHeight = `${text.offsetHeight}px`;
     text.textContent = '';
-    serp.classList.add('is-armed', 'is-typing');
+    mockup.classList.add('is-armed', 'is-typing');
 
     const observer = new IntersectionObserver(
       ([entry]) => {
@@ -271,23 +271,35 @@ window.addEventListener('DOMContentLoaded', () => {
         let typed = 0;
         const type = () => {
           typed += 1;
-          text.textContent = query.slice(0, typed);
-          if (typed < query.length) {
-            setTimeout(type, 70);
+          text.textContent = words.slice(0, typed);
+          if (typed < words.length) {
+            setTimeout(type, speed);
             return;
           }
           // A short pause after the last letter, as if pressing Enter
           setTimeout(() => {
-            serp.classList.remove('is-typing');
-            serp.classList.add('is-visible');
+            text.style.minHeight = '';
+            mockup.classList.remove('is-typing');
+            mockup.classList.add('is-visible');
           }, 350);
         };
         setTimeout(type, 300);
       },
       { threshold: 0.5 },
     );
-    observer.observe(serp.closest('.card') || serp);
-  }
+    observer.observe(mockup.closest('.card') || mockup);
+  };
+
+  // Search result (Home, Websites & SEO)
+  const serp = document.querySelector('.serp');
+  typeIn(serp, serp?.querySelector('.serp__text'), 70);
+
+  // Estimate builder (Apps & AI): job notes in, a priced estimate out
+  const estimate = document.querySelector('.estimate');
+  estimate
+    ?.querySelectorAll('.estimate__part')
+    .forEach((part, i) => part.style.setProperty('--i', i));
+  typeIn(estimate, estimate?.querySelector('.estimate__notes'), 35);
 
   /**
    * Work page filters: toggle buttons (aria-pressed) that show one category.

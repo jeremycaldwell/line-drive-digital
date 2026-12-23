@@ -1,5 +1,8 @@
 /* =============================================================================
-   ESTIMATE (job notes in, a priced estimate out: sample tool, Apps & AI)
+   ESTIMATE (sample tool, Apps & AI: type job notes, get a priced estimate)
+   With JS, script.js arms it: the notes type themselves in, the send button
+   presses, then the estimate fills in line by line. Plays once. Without JS or
+   with reduced motion the finished estimate shows.
    ========================================================================== */
 
 .estimate {
@@ -10,13 +13,80 @@
   line-height: var(--leading-snug);
   letter-spacing: var(--tracking-body);
 
-  &__notes {
+  &__step {
     margin: 0;
-    padding: var(--space-16);
-    border-radius: var(--radius-12) var(--radius-12) var(--radius-12)
-      var(--radius-4);
-    background: var(--color-dark);
-    color: var(--color-on-dark);
+    font-weight: var(--font-weight-semibold);
+
+    &:not(:first-child) {
+      margin-top: var(--space-8);
+    }
+  }
+
+  /* Looks and reads like a text box with a send button */
+  &__prompt {
+    display: flex;
+    align-items: flex-end;
+    gap: var(--space-16);
+    padding: var(--space-8) var(--space-8) var(--space-8) var(--space-16);
+    border: var(--hairline) solid var(--color-field-line);
+    border-radius: var(--radius-24);
+    background: var(--color-white);
+  }
+
+  &__notes {
+    flex: 1;
+    align-self: center;
+    margin: 0;
+    font-size: var(--font-size-16);
+  }
+
+  &__send {
+    display: inline-flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: var(--radius-round);
+    background: var(--color-brown);
+    color: var(--color-white);
+  }
+
+  &__status {
+    margin: var(--space-8) 0 0;
+    font-size: var(--font-size-13);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-success);
+  }
+
+  /* Blinking caret while typing */
+  &.is-typing &__notes::after {
+    content: '';
+    display: inline-block;
+    width: 0.0625rem;
+    height: 1em;
+    margin-left: var(--space-2);
+    vertical-align: text-bottom;
+    background: var(--color-text);
+    animation: serp-caret 1s steps(1) infinite;
+  }
+
+  /* The estimate waits for the notes, then fills in one line at a time */
+  &.is-armed &__part {
+    opacity: 0;
+  }
+
+  &.is-armed.is-visible &__send {
+    --pop-from: 0.8;
+
+    animation: pop 0.35s var(--motion-ease-pop);
+  }
+
+  &.is-armed.is-visible &__part {
+    --rise: 0.5rem;
+
+    animation: rise 0.4s calc(0.4s + var(--i) * 0.22s) var(--motion-ease-out)
+      forwards;
   }
 
   &__sheet {

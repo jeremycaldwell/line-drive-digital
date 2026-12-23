@@ -53,16 +53,24 @@ description: "Custom apps, automations and AI tools built around how your busine
         <div class="decor decor--small decor--top-right" aria-hidden="true"></div>
         <p class="label">Sample estimate builder</p>
         <div class="estimate">
-          <p class="estimate__notes">50 gal water heater swap, new shutoff valve, haul away the old one</p>
+          <p class="estimate__step">1. You type the job notes</p>
+          <div class="estimate__prompt">
+            <p class="estimate__notes">50 gal water heater swap, new shutoff valve, haul away the old one</p>
+            <span class="estimate__send" aria-hidden="true">
+              <svg class="icon icon--bold icon--round" width="18" height="18" viewBox="0 0 24 24"><path d="M12 19V5"></path><path d="M6 11l6-6 6 6"></path></svg>
+            </span>
+          </div>
+          <p class="estimate__step">2. It writes the estimate</p>
           <div class="estimate__sheet">
-            <p class="estimate__title">Estimate: water heater replacement</p>
+            <p class="estimate__title estimate__part">Estimate: water heater replacement</p>
             <dl class="estimate__lines">
-            <div class="estimate__line"><dt>50 gal water heater</dt><dd>$1,150</dd></div>
-            <div class="estimate__line"><dt>Shutoff valve</dt><dd>$45</dd></div>
-            <div class="estimate__line"><dt>Labor, 4 hours</dt><dd>$480</dd></div>
-            <div class="estimate__line"><dt>Haul away</dt><dd>$75</dd></div>
-            <div class="estimate__line estimate__line--total"><dt>Total</dt><dd>$1,750</dd></div>
+            <div class="estimate__line estimate__part"><dt>50 gal water heater</dt><dd>$1,150</dd></div>
+            <div class="estimate__line estimate__part"><dt>Shutoff valve</dt><dd>$45</dd></div>
+            <div class="estimate__line estimate__part"><dt>Labor, 4 hours</dt><dd>$480</dd></div>
+            <div class="estimate__line estimate__part"><dt>Haul away</dt><dd>$75</dd></div>
+            <div class="estimate__line estimate__line--total estimate__part"><dt>Total</dt><dd>$1,750</dd></div>
             </dl>
+            <p class="estimate__status estimate__part">Ready for you to check and send</p>
           </div>
         </div>
       </div>
