@@ -74,6 +74,11 @@ typography:
     fontSize: "0.8125rem"
     fontWeight: 500
     letterSpacing: "-0.0187rem"
+  code:
+    fontFamily: "ui-monospace, Menlo, Consolas, monospace"
+    fontSize: "0.875rem"
+    fontWeight: 400
+    lineHeight: 1.75
 rounded:
   "4": "0.25rem"
   "12": "0.75rem"

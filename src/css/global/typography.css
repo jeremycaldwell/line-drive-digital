@@ -33,6 +33,7 @@
   &--muted {
     font-family: var(--font-sans);
     font-size: var(--font-size-15);
+    line-height: var(--leading-snug);
     letter-spacing: var(--tracking-body);
   }
 
