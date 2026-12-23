@@ -5,7 +5,7 @@
 .header {
   border-bottom: var(--hairline) solid var(--color-oat);
 
-  /* Sits on the homepage's dark hero */
+  /* Sits on a page's dark hero (darkHeader: true in its front matter) */
   &--dark {
     border-bottom-color: transparent;
     background: var(--color-dark);

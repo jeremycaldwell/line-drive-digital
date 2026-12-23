@@ -49,6 +49,9 @@
   /* Follows a band of the same color: no double gap */
   &--flush {
     padding-top: 0;
+
+    /* Links to this section leave room above its heading */
+    scroll-margin-top: var(--space-40);
   }
 
   /* Tighter bands for consecutive feature blocks */

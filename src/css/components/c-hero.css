@@ -1,6 +1,6 @@
 /* =============================================================================
-   HERO (homepage opening: dark band with the promise on the left and a scene
-   on the right; the header above it uses .header--dark)
+   HERO (page opening: dark band with the promise on the left and a scene on
+   the right; the page sets darkHeader: true so the header matches)
    ========================================================================== */
 
 .hero {

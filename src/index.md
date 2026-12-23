@@ -1,5 +1,6 @@
 ---
 layout: layout.html
+darkHeader: true
 seoTitle: "Websites, SEO & Apps in Sutherlin, OR | Line Drive Digital"
 description: "Websites, SEO, apps and AI that help local businesses in Southern Oregon show up first and book the job."
 ---

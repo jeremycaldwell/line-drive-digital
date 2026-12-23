@@ -1,5 +1,6 @@
 /* =============================================================================
-   STEPS (homepage "How we work": four steps on one line, a ball on each).
+   STEPS (steps on one line, a ball on each: "How we work" on the homepage,
+   the three questions on Websites & SEO).
    Phones and tablets drop the line and keep the ball beside each step.
    ========================================================================== */
 
@@ -13,6 +14,24 @@
 
   @media (--viewport-tablet-down) {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  &--3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    @media (--viewport-tablet-down) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  /* Price and link pinned to the bottom, so they line up across steps */
+  &__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-16);
+    margin-top: auto;
+    padding-top: var(--space-16);
   }
 
   &__item {

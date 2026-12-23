@@ -107,7 +107,7 @@ Scorecard, Scouting Report and Game Plan screenshots live in `src/images/product
 ## Workflow: adding a page or a project
 
 - New project: add to `src/_data/projects.js`. `type` is a short label a client would recognize ("SEO website · Location & service pages"). `category` is `web` or `ai`. The first three show on the home page, the first one large, so order matters.
-- New page: frontmatter needs `seoTitle` (under 60 characters, place name at the end), `description` (under 160 characters, uses the canonical service names), and an `intro` section with an eyebrow, an `h1` and one lead paragraph. Add it to the nav in `layout.html` and to `src/llms.njk`.
+- New page: frontmatter needs `seoTitle` (under 60 characters, place name at the end), `description` (under 160 characters, uses the canonical service names), and an `intro` section with an `h1` and one lead paragraph (see DESIGN.md for the dark hero). Add it to the nav in `layout.html` and to `src/llms.njk`.
 
 ## Pre-merge checklist
 

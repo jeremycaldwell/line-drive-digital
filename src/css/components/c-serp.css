@@ -62,6 +62,13 @@
     }
   }
 
+  /* On the hero phone the screen itself is the card */
+  .phone & {
+    max-width: none;
+    padding: var(--space-16) var(--space-16) var(--space-32);
+    border-radius: 0;
+  }
+
   &__title {
     display: block;
     font-weight: var(--font-weight-semibold);

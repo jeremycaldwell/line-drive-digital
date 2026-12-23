@@ -29,6 +29,38 @@
     }
   }
 
+  /* The main offer: dark panel */
+  &--dark {
+    background: var(--color-dark);
+    color: var(--color-on-dark);
+
+    & .split__mat {
+      background: var(--color-dark-raised);
+    }
+
+    & .plan__unit,
+    & .plan__text,
+    & .plan__note {
+      color: var(--color-on-dark-muted);
+    }
+
+    & .plan__note {
+      border-top-color: var(--color-on-dark-button);
+    }
+
+    & .link {
+      color: var(--color-on-dark);
+    }
+
+    & .button--light {
+      box-shadow: none;
+    }
+  }
+
+  & .plan__note {
+    margin-top: 0;
+  }
+
   &__copy {
     display: flex;
     flex-direction: column;
@@ -47,22 +79,33 @@
 
   &__mat {
     position: relative;
+    display: flex;
     box-sizing: border-box;
-    height: 27rem;
+    flex-direction: column;
+
+    /* As tall as the copy beside it: the picture never sets the height */
+    min-height: 27rem;
+    contain: size;
     padding: var(--space-48) var(--space-48) 0;
     background: var(--color-oat-hover);
     overflow: hidden;
     isolation: isolate;
 
     @media (--viewport-medium) {
-      height: 22rem;
+      min-height: 22rem;
       padding: var(--space-32) var(--space-32) 0;
     }
 
     @media (--viewport-tablet-down) {
-      height: auto;
+      min-height: 0;
+      contain: none;
       padding: var(--space-24) var(--space-24) 0;
     }
+  }
+
+  /* A short picture drops to the bottom edge; a tall one runs off it */
+  &__mat > picture {
+    margin-top: auto;
   }
 
   & .screenshot {
