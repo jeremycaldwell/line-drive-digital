@@ -1,0 +1,96 @@
+/* =============================================================================
+   RANK (homepage SEO card: search rank climbing to #1)
+   Once its panel scrolls into view (script.js adds .is-visible), the line
+   draws itself, each rank dot pops in as the line reaches it, then the ball
+   lands on #1 and the badge appears. Hidden until then (and without JS).
+   ========================================================================== */
+
+.rank {
+  position: absolute;
+  right: -1.5rem;
+  bottom: -2.5rem;
+  width: 17rem;
+  height: auto;
+  z-index: -1;
+  pointer-events: none;
+  overflow: visible;
+
+  /* Columns stack on phones and the chart would sit behind text */
+  @media (--viewport-tablet-down) {
+    display: none;
+  }
+
+  &__grid {
+    stroke: var(--color-oat-input);
+    stroke-width: 2;
+    stroke-dasharray: 4 6;
+  }
+
+  &__line {
+    fill: none;
+    stroke: var(--color-accent);
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-dasharray: 1;
+  }
+
+  &__dot,
+  &__ball,
+  &__badge {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  &__dot {
+    fill: var(--color-accent);
+    stroke: var(--color-oat);
+    stroke-width: 3;
+  }
+
+  &__ball {
+    fill: var(--color-accent);
+    stroke: var(--color-oat);
+    stroke-width: 4;
+  }
+
+  &__badge rect {
+    fill: var(--color-dark);
+  }
+
+  &__badge text {
+    fill: var(--color-white);
+    font: var(--font-weight-bold) 15px / 1 var(--font-display);
+    text-anchor: middle;
+  }
+}
+
+/* Hidden until its card is in view (script.js arms it, so without JS the
+   finished chart shows) */
+.rank.is-armed {
+  opacity: 0;
+}
+
+.is-visible .rank.is-armed {
+  /* Wait for the search mockup in front to finish typing and show its result
+     (about 2.4s, see script.js) so the two never play at once */
+  --rank-start: 2.4s;
+
+  opacity: 1;
+
+  .rank__line {
+    stroke-dashoffset: 1;
+    animation: draw 1.5s calc(var(--rank-start) + 0.2s)
+      cubic-bezier(0.5, 0, 0.3, 1) forwards;
+  }
+
+  /* Each dot pops in as the line reaches it */
+  .rank__dot,
+  .rank__ball,
+  .rank__badge {
+    --pop-from: 0;
+
+    animation: pop 0.4s calc(var(--rank-start) + 0.45s + var(--i) * 0.3s)
+      var(--motion-ease-pop) both;
+  }
+}

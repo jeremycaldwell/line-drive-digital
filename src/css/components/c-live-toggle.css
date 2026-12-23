@@ -14,8 +14,8 @@
   padding: var(--space-4) var(--space-8);
   border: 0;
   border-radius: var(--radius-pill);
-  background: var(--color-oat-hover);
-  color: var(--color-text);
+  background: var(--color-on-dark-button);
+  color: var(--color-on-dark);
   font: inherit;
   font-size: var(--font-size-13);
   cursor: pointer;
@@ -29,7 +29,7 @@
   }
 
   &:focus-visible {
-    outline: 2px solid var(--color-brown);
+    outline: 2px solid var(--color-accent);
     outline-offset: 2px;
   }
 
@@ -43,7 +43,7 @@
   }
 
   &.is-paused::before {
-    background: var(--color-text-subtle);
+    background: var(--color-on-dark-subtle);
     animation: none;
   }
 }

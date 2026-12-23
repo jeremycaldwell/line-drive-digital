@@ -1,45 +1,32 @@
 /* =============================================================================
-   INBOX (sample lead inbox on the hero phone; script.js makes it live)
+   INBOX (sample lead inbox mockup)
    ========================================================================== */
 
 .inbox {
   display: flex;
   flex-direction: column;
-  gap: var(--space-8);
-  padding: var(--space-24) var(--space-8) var(--space-16);
-  color: var(--color-text);
+  gap: var(--space-16);
+  min-width: 0;
+  padding: var(--space-32);
+  border-radius: var(--radius-24);
+  background: var(--color-dark);
+
+  @media (--viewport-tablet-down) {
+    padding: var(--space-24) var(--space-16);
+  }
+
+  color: var(--color-on-dark);
 
   &__header {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-4);
-    padding: 0 var(--space-8);
-  }
-
-  &__title {
-    margin: 0;
-    font-size: var(--font-size-16);
-    font-weight: var(--font-weight-semibold);
-    letter-spacing: var(--tracking-lead);
-
-    /* One line on the narrower phone */
-    @media (--viewport-medium) {
-      font-size: var(--font-size-14);
-    }
-
-    @media (--viewport-phone) {
-      font-size: var(--font-size-14);
-    }
-  }
-
-  /* Same height as the Pause button that replaces it, so nothing shifts */
-  &__period {
-    display: inline-flex;
     align-items: center;
-    min-height: 1.5rem;
+    justify-content: space-between;
+    gap: var(--space-16);
+  }
+
+  &__period {
     font-size: var(--font-size-13);
-    color: var(--color-text-muted);
+    color: var(--color-on-dark-muted);
   }
 
   &__list {
@@ -49,40 +36,69 @@
     margin: 0;
     padding: 0;
     border-radius: var(--radius-12);
-    background: var(--color-oat-input);
+    background: var(--color-on-dark-line);
     list-style: none;
     overflow: hidden;
   }
 
-  /* Subject and source on their own lines, then time and status side by side */
   &__row {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    flex-shrink: 0;
+
+    /* Fixed equal columns so subject, time and status line up across rows
+       (an auto-width status column made every row's time sit differently) */
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     align-items: center;
-    gap: var(--space-4) var(--space-8);
-    padding: var(--space-8);
-    background: var(--color-oat);
+    gap: var(--space-16);
+    padding: var(--space-16);
+    background: var(--color-dark-raised);
     font-size: var(--font-size-14);
     letter-spacing: var(--tracking-body);
+
+    /* Phone: subject + source on the left, status chip on the right, time below */
+    @media (--viewport-tablet-down) {
+      grid-template-columns: minmax(0, 1fr) auto;
+      grid-template-areas:
+        'main status'
+        'time status';
+      gap: var(--space-4) var(--space-16);
+    }
   }
 
-  &__main {
-    grid-column: 1 / -1;
+  &__row .chip {
+    justify-self: end;
+  }
+
+  @media (--viewport-tablet-down) {
+    &__main {
+      grid-area: main;
+    }
+
+    &__time {
+      grid-area: time;
+    }
+
+    &__row .chip {
+      grid-area: status;
+    }
   }
 
   &__subject {
     display: block;
-    font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-medium);
   }
 
   &__source,
-  &__time {
-    font-size: var(--font-size-12);
-    color: var(--color-text-muted);
+  &__time,
+  &__footnote {
+    font-size: var(--font-size-13);
+    color: var(--color-on-dark-subtle);
   }
 
   &__source {
     display: block;
+  }
+
+  &__footnote {
+    margin: 0;
   }
 }

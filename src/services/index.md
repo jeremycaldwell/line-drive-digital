@@ -1,52 +1,83 @@
 ---
 layout: layout.html
-darkHeader: true
 seoTitle: "Websites & SEO Pricing | Line Drive Digital"
 title: Websites & SEO
 description: "A website we build and run ($175/month) and SEO from $250, both with the Scorecard, your private dashboard. Start with a free Scouting Report."
 ---
 
-<section class="hero">
-  <div class="container hero__inner">
-    <div class="hero__copy">
-      <h1 class="heading heading--lg">Two ways we bring you more work<span class="heading__dot">.</span></h1>
-      <p class="lead lead--on-dark">
-        A website we build and run for you, and SEO that gets you found. Pick one or combine them. Both come with
-        the Scorecard, your private dashboard, so you always see what you're getting. It all starts with a free Scouting Report.
-      </p>
-      <div class="cluster">
-        <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
-        <a href="#pricing" class="button button--ghost">See every price</a>
+<section class="section section--intro">
+  <div class="container">
+    <div class="intro">
+      <div>
+        <p class="eyebrow intro__eyebrow">Websites &amp; SEO</p>
+        <h1 class="heading heading--xl"><span class="heading__line">Get found<span class="heading__dot">.</span></span> <span class="heading__line">Get the call<span class="heading__dot">.</span></span></h1>
+      </div>
+      <div class="intro__aside">
+        <p class="lead">
+          We build and run your website, then work your Google rankings. The Scorecard, your private dashboard, shows
+          what it brings in.
+        </p>
+        <div class="cluster">
+          <a href="/contact/?need=scouting-report" class="button button--primary">Get a free Scouting Report</a>
+          <a href="#pricing" class="button button--secondary">See every price</a>
+        </div>
       </div>
     </div>
-    <div class="scene">
-      {% image "images/home/hvac-technician.jpg", "", { class: "scene__photo", sizes: "(max-width: 56.25rem) calc(100vw - 2rem), 40rem", priority: true } %}
-      <div class="laptop">
-        {% image "images/work/mg-creative-concrete.jpg", "M&amp;G Creative Concrete website, built by Line Drive Digital", { class: "laptop__screen", sizes: "(max-width: 56.25rem) 80vw, 34rem", priority: true } %}
-        <div class="laptop__base"></div>
+    <div class="showcase showcase--even">
+      <div class="code">
+        <div class="code__header">
+          <p class="label label--on-dark">What we build · sample</p>
+          <p class="label label--on-dark">HTML</p>
+        </div>
+        <pre class="code__body" role="img" aria-label="Sample page code: a title, heading and business details written so Google can read them"><code>&lt;<i>title</i>&gt;<b>Water Heater Repair in Roseburg, OR</b>&lt;/<i>title</i>&gt;
+&lt;<i>h1</i>&gt;<b>Water heater repair in Roseburg</b>&lt;/<i>h1</i>&gt;
+&lt;<i>a</i> href=<b>"/book/"</b>&gt;<b>Book online</b>&lt;/<i>a</i>&gt;
+&lt;<i>script</i> type=<b>"application/ld+json"</b>&gt;
+{
+  <i>"@type"</i>: <b>"Plumber"</b>,
+  <i>"name"</i>: <b>"Your Business"</b>,
+  <i>"areaServed"</i>: <b>"Roseburg, OR"</b>,
+  <i>"openingHours"</i>: <b>"Mo-Fr 07:00-17:00"</b>
+}
+&lt;/<i>script</i>&gt;</code></pre>
       </div>
-      <div class="phone">
-        <p class="label phone__label">Google search · sample</p>
-        <div class="serp">
-          <div class="serp__query">
-            <svg class="icon icon--bold"
-              width="14"
-              height="14"
-              viewBox="0 0 24 24"
-              aria-hidden="true"
-            >
-              <circle cx="11" cy="11" r="6"></circle>
-              <path d="M20 20l-4.5-4.5"></path>
-            </svg>
-            <span class="serp__text">plumber near me</span>
+      <div class="card card--rounded">
+        <p class="label">What customers find · sample</p>
+        <div class="card__visual card__visual--fill">
+          <svg class="rank" viewBox="0 0 272 200" aria-hidden="true">
+            <path class="rank__grid" d="M0 40H272M0 90H272M0 140H272M0 190H272"></path>
+            <path class="rank__line" pathLength="1" d="M14 186L70 150L118 164L170 104L214 82L250 34"></path>
+            <circle class="rank__dot" style="--i: 0" cx="70" cy="150" r="7"></circle>
+            <circle class="rank__dot" style="--i: 1" cx="118" cy="164" r="7"></circle>
+            <circle class="rank__dot" style="--i: 2" cx="170" cy="104" r="7"></circle>
+            <circle class="rank__dot" style="--i: 3" cx="214" cy="82" r="7"></circle>
+            <circle class="rank__ball" style="--i: 4" cx="250" cy="34" r="13"></circle>
+            <g class="rank__badge" style="--i: 5">
+              <rect x="194" y="2" width="40" height="26" rx="13"></rect>
+              <text x="214" y="20">#1</text>
+            </g>
+          </svg>
+          <div class="serp">
+            <div class="serp__query">
+              <svg class="icon icon--bold"
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+              >
+                <circle cx="11" cy="11" r="6"></circle>
+                <path d="M20 20l-4.5-4.5"></path>
+              </svg>
+              <span class="serp__text">water heater repair roseburg</span>
+            </div>
+            <div>
+              <strong class="serp__title">Water Heater Repair in Roseburg, OR</strong>
+              <span class="serp__url">yourbusiness.com/roseburg</span>
+              <span class="serp__desc">Same-week water heater repair and replacement. Call or book online.</span>
+            </div>
+            <div class="serp__line"></div>
+            <div class="serp__line serp__line--short"></div>
           </div>
-          <div>
-            <strong class="serp__title">Your Business — Plumbing &amp; Drains</strong>
-            <span class="serp__url">yourbusiness.com/roseburg</span>
-            <span class="serp__desc">Same-week service across Roseburg. Call now.</span>
-          </div>
-          <div class="serp__line"></div>
-          <div class="serp__line serp__line--short"></div>
         </div>
       </div>
     </div>
@@ -121,14 +152,6 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
           <span class="options__need">A website, handled for me</span>
           <span class="options__offer">Website</span>
           <span class="options__price">$175 / month <span class="options__terms">12-month minimum</span></span>
-          <span class="options__arrow" aria-hidden="true">→</span>
-        </a>
-      </li>
-      <li>
-        <a href="#one-time-build" class="options__item">
-          <span class="options__need">A website I own</span>
-          <span class="options__offer">One-time website build</span>
-          <span class="options__price">$3,500 once <span class="options__terms">then $25 / month</span></span>
           <span class="options__arrow" aria-hidden="true">→</span>
         </a>
       </li>
@@ -290,7 +313,8 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
 
 <section id="websites" class="section section--roomy section--flush">
   <div class="container">
-    <div class="detail">
+    <!-- id="one-time-build" is a retired offer's anchor; kept so old links still land here -->
+    <div id="one-time-build" class="detail">
       <div class="section-header section-header--aside">
         <h2 class="heading heading--lg">Website</h2>
         <div class="detail__intro">
@@ -315,7 +339,6 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
             <a href="/contact/?need=website" class="button button--light">Talk about your site</a>
             <a href="/work/" class="button button--ghost">See sites we've built</a>
           </div>
-          <p class="plan__note">Prefer to own it? <a href="#one-time-build" class="link">See the one-time build</a>.</p>
         </div>
         <div class="split__mat">
           {% image "images/work/vance-fabrication.jpg", "Vance Fabrication website, built by Line Drive Digital", { class: "screenshot", sizes: "(max-width: 56.25rem) calc(100vw - 5rem), 36rem" } %}
@@ -428,27 +451,6 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
           </span>
         </li>
       </ul>
-    </div>
-  </div>
-</section>
-
-<section id="one-time-build" class="section section--roomy section--flush">
-  <div class="container">
-    <div class="feature">
-      <div class="feature__content">
-        <h2 class="heading heading--md">One-time website build</h2>
-        <p class="plan__text">
-          The same site we build on the monthly plan, and it's yours. Then $25/month for hosting and maintenance.
-          Content updates are billed as needed. The Scorecard is included.
-        </p>
-      </div>
-      <div class="stack">
-        <p class="plan__price">
-          <strong class="plan__amount">$3,500</strong>
-          <span class="plan__unit">once</span>
-        </p>
-        <div><a href="/contact/?need=one-time-website-build" class="button button--light">Ask about owning it</a></div>
-      </div>
     </div>
   </div>
 </section>
@@ -634,13 +636,13 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
       <div class="faq">
         <details class="faq__item">
           <summary class="faq__question">
-            <span>Monthly or one-time: which website option is right for me?</span>
+            <span>How does the monthly website plan work?</span>
             <span class="faq__icon" aria-hidden="true"></span>
           </summary>
           <p class="faq__answer">
-            The monthly plan keeps your upfront cost low and bundles everything into one predictable fee. The one-time
-            option costs more upfront, but the website is yours and your monthly cost drops to $25 for hosting and
-            maintenance. We'll help you pick when we go through your Scouting Report.
+            One fee, $175/month, covers design, build, hosting, security, backups and content updates. It also includes the
+            Scorecard and a check-in every six months. There's a 12-month minimum, and your site stays live as long as
+            your subscription is active.
           </p>
         </details>
         <details class="faq__item">
@@ -702,13 +704,21 @@ description: "A website we build and run ($175/month) and SEO from $250, both wi
   </div>
 </section>
 
-<section class="closing">
-  {% image "images/team/jeremy.jpg", "Jeremy Caldwell, who runs Line Drive Digital", { class: "closing__photo", sizes: "(max-width: 56.25rem) 100vw, 43vw" } %}
-  <div class="closing__copy">
-    <div class="decor decor--large decor--bottom-right" aria-hidden="true"></div>
-    <h2 class="heading heading--lg">Start with a free Scouting Report.</h2>
-    <p class="lead lead--on-dark">Send us your site. We'll send back your score and what to fix first.</p>
-    <p class="closing__person">Jeremy replies personally. No obligation.</p>
-    <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
+<section class="section section--roomy">
+  <div class="container">
+    <div class="cta reveal">
+      <p class="eyebrow eyebrow--on-dark">Not sure where to start?</p>
+      <h2 class="heading heading--lg cta__title">Start with a free Scouting Report.</h2>
+      <p class="lead lead--on-dark cta__text">
+        Send us your site. We'll send back your score and what to fix first.
+      </p>
+      <p class="cta__person">
+        {% image "images/team/jeremy.jpg", "", { class: "cta__avatar", sizes: "3rem" } %}
+        <span>Jeremy replies personally. No obligation.</span>
+      </p>
+      <div class="cluster cluster--center cta__actions">
+        <a href="/contact/?need=scouting-report" class="button button--light">Get a free Scouting Report</a>
+      </div>
+    </div>
   </div>
 </section>

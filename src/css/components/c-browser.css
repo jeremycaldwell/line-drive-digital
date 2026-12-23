@@ -1,0 +1,104 @@
+/* =============================================================================
+   BROWSER (a sample client website in a browser window, home hero)
+   The window runs off the right and bottom of its panel.
+   ========================================================================== */
+
+.browser {
+  position: absolute;
+  inset: var(--space-32) 0 0 var(--space-32);
+  display: flex;
+  flex-direction: column;
+  border: var(--hairline) solid var(--color-field-line);
+  border-right: 0;
+  border-bottom: 0;
+  border-radius: var(--radius-16) 0 0;
+  background: var(--color-white);
+  color: var(--color-text);
+  overflow: hidden;
+
+  @media (--viewport-tablet-down) {
+    inset: var(--space-16) 0 0 var(--space-16);
+  }
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    gap: var(--space-16);
+    padding: var(--space-8) var(--space-16);
+    border-bottom: var(--hairline) solid var(--color-oat-line);
+  }
+
+  &__dots {
+    display: flex;
+    gap: var(--space-4);
+
+    & span {
+      width: 0.5rem;
+      height: 0.5rem;
+      border-radius: var(--radius-round);
+      background: var(--color-oat-input);
+    }
+  }
+
+  &__address {
+    font-family: var(--font-mono);
+    font-size: var(--font-size-12);
+    color: var(--color-text-muted);
+  }
+
+  &__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--space-16) var(--space-24);
+    font-size: var(--font-size-13);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  /* The page itself: photo with the headline over its dark side */
+  &__page {
+    position: relative;
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-16);
+    padding: var(--space-32) var(--space-24);
+    background: var(--color-dark);
+    color: var(--color-on-dark);
+    isolation: isolate;
+  }
+
+  &__photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+
+    /* Wider than the window, so the technician stands clear of the headline */
+    width: 135%;
+    max-width: none;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 35%;
+    opacity: 0.6;
+  }
+
+  &__title {
+    max-width: 16rem;
+    font-family: var(--font-display);
+    font-size: var(--font-size-36);
+    font-weight: var(--font-weight-bold);
+    line-height: var(--leading-tight);
+    letter-spacing: -0.03em;
+  }
+
+  &__action {
+    padding: var(--space-8) var(--space-16);
+    border-radius: var(--radius-pill);
+    background: var(--color-white);
+    color: var(--color-text);
+    font-size: var(--font-size-14);
+    font-weight: var(--font-weight-semibold);
+  }
+}

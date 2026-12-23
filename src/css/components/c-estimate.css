@@ -1,0 +1,51 @@
+/* =============================================================================
+   ESTIMATE (job notes in, a priced estimate out: sample tool, Apps & AI)
+   ========================================================================== */
+
+.estimate {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  font-size: var(--font-size-14);
+  line-height: var(--leading-snug);
+  letter-spacing: var(--tracking-body);
+
+  &__notes {
+    margin: 0;
+    padding: var(--space-16);
+    border-radius: var(--radius-12) var(--radius-12) var(--radius-12)
+      var(--radius-4);
+    background: var(--color-dark);
+    color: var(--color-on-dark);
+  }
+
+  &__sheet {
+    padding: var(--space-24);
+    border-radius: var(--radius-12);
+    background: var(--color-white);
+  }
+
+  &__title {
+    margin: 0 0 var(--space-16);
+    font-size: var(--font-size-16);
+    font-weight: var(--font-weight-semibold);
+  }
+
+  &__lines {
+    margin: 0;
+  }
+
+  &__line {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-16);
+    padding: var(--space-8) 0;
+    border-top: var(--hairline) solid var(--color-oat-line);
+    font-variant-numeric: tabular-nums;
+
+    &--total {
+      font-size: var(--font-size-16);
+      font-weight: var(--font-weight-semibold);
+    }
+  }
+}

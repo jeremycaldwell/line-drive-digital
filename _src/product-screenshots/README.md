@@ -18,9 +18,9 @@ Needs Google Chrome (set `CHROME` to its path if it isn't in /Applications) and 
 
 | Image | Where it appears | Layout width |
 |---|---|---|
-| scorecard-overview.jpg | Home, Scorecard offer | 720px |
+| scorecard-overview.jpg | Not on the site right now | 720px |
 | scorecard-leads.jpg | Home, Scorecard section; Websites & SEO, Scorecard card | 700px |
-| scorecard-next-steps.jpg | Home, Scorecard section; Websites & SEO, SEO plan | 760px |
+| scorecard-next-steps.jpg | Websites & SEO, SEO plan | 760px |
 | scouting-report.jpg | Websites & SEO, Scouting Report card | 700px |
 | scouting-report-score.jpg | Contact, next steps | 540px |
 | game-plan.jpg | Websites & SEO, Game Plan | 700px |

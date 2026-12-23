@@ -5,6 +5,7 @@ colors:
   line-drive-orange: "#d66733"
   line-drive-orange-text: "#a64f12"
   line-drive-orange-deep: "#8f430f"
+  line-drive-orange-on-dark: "#f0935f"
   saddle-brown: "#3b281d"
   saddle-brown-hover: "#4d3628"
   dugout: "#211006"
@@ -149,7 +150,7 @@ components:
 
 **Creative North Star: "The Straight Line"**
 
-A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight; the homepage and Websites & SEO open and close on full-width Dugout bands. The only loud color is Line Drive Orange, the logo's "ball". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.
+A line drive gets where it's going fast, with no wasted motion. The system works the same way: the shortest visual path from a headline to a price to a button. Pages are white, set in large Outfit Bold headings with tight negative tracking, and grouped into warm oat panels. Each page has one or two dark Dugout panels for weight. The only loud color is Line Drive Orange, the logo's "ball". It shows up as the period at the end of a heading, as a circle cropped off the edge of a panel, and in the mono eyebrows above headings.
 
 Density is generous but not airy. Big type, short paragraphs, and every section ends in an action. Product mockups (lead inbox, chat, rank chart, Scorecard screenshots) are built in the same materials as the page, so proof looks like part of the site, not pasted in. Motion is brief and finite: a heading slides in, a circle floats once and settles, a mockup goes live.
 
@@ -212,7 +213,7 @@ Warm neutrals with a single orange: oat and brown like worn leather and infield 
 
 ## Layout
 
-One centered container, 80rem max width, with 2rem side padding (1rem on tablet and below). Sections stack with space below only: 4rem on desktop, 3.5rem on medium screens, 3rem on tablet and below. Page intros get extra top space. The homepage and Websites & SEO use roomier bands (`section--roomy`, 6rem above and below; 4rem on medium screens, 3.5rem on tablet and below) and a two-column section header with the heading on the left and the lead on the right. Consecutive feature panels use tighter "band" spacing (2.5rem, 2rem on tablet).
+One centered container, 80rem max width, with 2rem side padding (1rem on tablet and below). Sections stack with space below only: 4rem on desktop, 3.5rem on medium screens, 3rem on tablet and below. Page intros get extra top space. The homepage, Websites & SEO and Apps & AI use roomier bands (`section--roomy`, 6rem above and below; 4rem on medium screens, 3.5rem on tablet and below) and a two-column section header with the heading on the left and the lead on the right. Consecutive feature panels use tighter "band" spacing (2.5rem, 2rem on tablet).
 
 Breakpoints are three custom media queries: phone (≤37.5rem), tablet-down (≤56.25rem) and medium (56.3125–75rem). On tablet and below, two-column features and grids collapse to one column, panel padding drops to 1.5rem, decor circles hide and the nav collapses behind a menu toggle.
 
@@ -260,18 +261,15 @@ Friendly and solid: pill shapes, heavy enough to read as a firm next step.
 ### Feature panel
 Two-column copy + visual panel, 24px radius, 3.5rem padding, Oat or Dugout, one column on tablet and below. The main way a page section is presented.
 
-### Homepage and Websites & SEO sections
-- **Hero:** full-width Dugout band under a matching dark header (set `darkHeader: true` in the page's front matter). Copy on the left; on the right a Southern Oregon photo with a client site on a flat laptop and a mockup on a phone: the live lead inbox on the homepage, a Google search over the technician photo on Websites & SEO. Homepage headline at Display size; other pages at Headline size. The devices have no shadow: the phone gets a hairline edge instead. The main action is the Light button, the second one is Ghost.
-- **Trades strip:** Oat Hover band under the hero naming the trades we serve.
-- **Offers:** the four offers side by side, each with a picture on a 24px mat, one line of copy, its price and a button. Two by two on tablets, a sideways swipe on phones.
-- **Split panel:** copy on Oat beside a product screenshot that runs off the bottom of an Oat Hover mat. Alternate sides when stacked.
+### Page sections (Home, Websites & SEO, Apps & AI)
+- **Opening:** the page intro (eyebrow, Display headline with orange periods, short lead and two buttons on the right), then a showcase of two mockups that show the work itself: a sample site and the live lead inbox on Home, page code and the search result on Websites & SEO, an automation run and an estimate builder on Apps & AI. One side is Dugout, the other Oat.
+- **Copy:** one short lead per section. Headings after the opening stand alone, without an eyebrow, except as labels inside cards and panels.
+- **Browser, code, run and estimate mockups:** built in HTML with site tokens, sample data only, labeled "sample". Code highlighting uses Line Drive Orange on Dark (#f0935f) and white, nothing else. In a run, the orange dot marks the step the owner approves.
 - **Work:** the lead project in a large Dugout panel, the next two on Oat Hover mats.
-- **Steps:** steps on one line with a Line Drive Orange ball on each: four on the homepage, the three questions on Websites & SEO.
+- **Steps:** steps on one line with a Line Drive Orange ball on each: four on Home, the three questions on Websites & SEO.
+- **Split panel:** copy on Oat beside a screenshot that runs off the bottom of an Oat Hover mat.
 - **Price list:** the "What do you need?" rows on an Oat band.
 - **Offer detail:** the offer's name as the heading with its promise and lead on the right, a split panel with the price, action and picture, then what you get as a checklist grid. Website, the main offer, gets the dark panel.
-- **Closing:** full-width Dugout band with Jeremy's photo beside the free Scouting Report offer.
-
-Headings on these pages stand alone, without an eyebrow above them.
 
 ### Inputs / Fields
 - **Style:** white input, 1px Field Line border, 12px radius, 1rem padding, at least 3.25rem tall, 1rem text. Label above in 0.875rem medium; optional hint in Ink Muted.
@@ -285,7 +283,7 @@ Headings on these pages stand alone, without an eyebrow above them.
 A Line Drive Orange circle (12.5–17.5rem) placed partly off a panel's corner and clipped by its rounded edge. When the panel scrolls into view it floats up 1rem and back once (2 × 2.4s, ease-in-out), then stops. It is hidden on tablet and below and does not move under reduced motion.
 
 ### Live mockups (signature)
-Sample product UI (lead inbox, chat, estimate, rank chart, search result) built in HTML in the site's own tokens. The lead inbox sits on the hero phone: white screen, Oat rows, 12px list corners and hairline row gaps. Mono uppercase labels caption them. Each is labeled as sample data.
+Sample product UI (lead inbox, chat, estimate, rank chart, search result) built in HTML in the site's own tokens. Inboxes and chats sit on Dugout with 24px corners, 12px inner lists and hairline row gaps. Mono uppercase labels caption them. Each is labeled as sample data.
 
 ### Text link
 Line Drive Orange Text, medium weight, always underlined (thickness 0.0625em, offset 0.2em). An optional trailing arrow nudges 0.25rem right on hover or focus.

@@ -103,10 +103,6 @@ description: "Get a free Scouting Report on your website, or start with a $500 G
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>Website</span>
               </label>
               <label class="toggle">
-                <input class="toggle__input" type="checkbox" name="needs" value="One-time website build" />
-                <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>One-time website build</span>
-              </label>
-              <label class="toggle">
                 <input class="toggle__input" type="checkbox" name="needs" value="SEO" />
                 <span class="button button--light button--small"><svg class="toggle__check icon icon--bold icon--round" width="14" height="14" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg>SEO</span>
               </label>

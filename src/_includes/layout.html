@@ -88,20 +88,6 @@
                   "@type": "Offer",
                   "itemOffered": {
                     "@type": "Service",
-                    "name": "One-time website build",
-                    "url": "{{ site.url }}/services/#one-time-build",
-                    "description": "The same site, yours to own, then $25/month for hosting and maintenance. Scorecard included."
-                  },
-                  "priceSpecification": {
-                    "@type": "PriceSpecification",
-                    "priceCurrency": "USD",
-                    "price": 3500
-                  }
-                },
-                {
-                  "@type": "Offer",
-                  "itemOffered": {
-                    "@type": "Service",
                     "name": "SEO",
                     "url": "{{ site.url }}/services/#ongoing-seo",
                     "description": "Each round: one new service or town page, a Google Business Profile refresh and the top fix from the Scorecard list, with 60 days of Scorecard. Bigger rounds quoted before work starts, no long-term contract."
@@ -207,7 +193,7 @@
   <body>
     <a href="#main-content" class="visually-hidden skip-link">Skip to main content</a>
     <div class="page">
-      <header class="header{% if darkHeader %} header--dark{% endif %}">
+      <header class="header">
         <div class="container header__inner">
           <a href="/" rel="home" class="logo logo--header" aria-label="Line Drive Digital, home">
             {%- if page.url == '/' %}{% include "svg/logo-animated.svg" %}{% else %}{% include "svg/logo.svg" %}{% endif -%}

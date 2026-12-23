@@ -1,0 +1,52 @@
+/* =============================================================================
+   SHOWCASE (page hero: two product mockups side by side. Home: sample website
+   with toast + lead inbox. Websites & SEO: page code + search result.
+   Apps & AI: automation run + estimate.)
+   ========================================================================== */
+
+.showcase {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: var(--space-16);
+  margin-top: var(--space-56);
+
+  @media (--viewport-medium) {
+    margin-top: var(--space-40);
+  }
+
+  /* Tablets: photo and inbox stay side by side, split evenly */
+  @media (--viewport-tablet-down) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    margin-top: var(--space-32);
+  }
+
+  @media (--viewport-phone) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.showcase__site {
+  position: relative;
+  min-height: 26.25rem;
+  border-radius: var(--radius-24);
+  background: var(--color-oat-hover);
+  overflow: hidden;
+
+  @media (--viewport-tablet-down) {
+    min-height: 23rem;
+  }
+}
+
+/* Two text-heavy panels: equal columns, stacked on tablets */
+.showcase--even {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+
+  @media (--viewport-tablet-down) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Crops a decor circle placed in it */
+.showcase .card {
+  position: relative;
+}
